@@ -160,16 +160,6 @@ svg.inline-text {
 	vertical-align: bottom;
 }
 
-line, polyline {
-	stroke: white;
-	stroke-width: 1%;
-	fill: transparent;
-}
-
-line.auxiliary, polyline.auxiliary {
-	stroke-dasharray: 2.5%;
-}
-
 math {
 	overflow-wrap: break-word;
 }
