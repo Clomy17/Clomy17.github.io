@@ -106,6 +106,166 @@
 			<h2>軌道体</h2>
 			<section>
 				<h3><math><msup><mi>𝑇</mi><mn>2</mn></msup></math> のメモ</h3>
+				<article id="Eisenstein級数" class="dfn">
+					<h4>Eisenstein級数</h4>
+					<ul>
+						<li><math><mi>𝜏</mi><mo>∈</mo><mi>ℂ</mi></math></li>
+						<li>
+							<math><mi>𝑘</mi><mo>∈</mo><msub><mi>ℕ</mi><mrow><mo>≥</mo><mn>2</mn></mrow></msub></math>
+						</li>
+					</ul>
+					<p>を与える．</p>
+					<ul>
+						<li>
+							<dfn>Eisenstein級数</dfn><span lang="en">(Eisenstein series)</span>とは，以下の <math>
+								<math>
+									<mi>ℍ</mi>
+									<mo>≔</mo>
+									<mrow>
+										<mi>ℝ</mi>
+										<mo>+</mo>
+										<mrow>
+											<mi>𝑖</mi>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℝ</mi>
+												<mrow>
+													<mo>&gt;</mo><mn>0</mn>
+												</mrow>
+											</msub>
+										</mrow>
+									</mrow>
+								</math>
+							</math> 上絶対収束する級数のこと：
+							<math display="block">
+								<mrow>
+									<msub>
+										<mi>𝐺</mi>
+										<mrow>
+											<mn>2</mn><mo>&it;</mo><mi>𝑘</mi>
+										</mrow>
+									</msub>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝜏</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>≔</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>∑</mo>
+										<mrow>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑚</mi><mo>,</mo><mi>𝑛</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mo>∈</mo>
+											<mrow>
+												<msup>
+													<mi>ℤ</mi><mn>2</mn>
+												</msup>
+												<mo>∖</mo>
+												<mrow>
+													<mo>{</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mn>0</mn><mo>,</mo><mn>0</mn>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+													<mo>}</mo>
+												</mrow>
+											</mrow>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mfrac>
+										<mn>1</mn>
+										<msup>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑚</mi>
+													<mo>+</mo>
+													<mrow>
+														<mi>𝑛</mi><mo>&it;</mo><mi>𝜏</mi>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mrow>
+												<mn>2</mn><mo>&it;</mo><mi>𝑘</mi>
+											</mrow>
+										</msup>
+									</mfrac>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<dfn>モジュラー不変量</dfn><span lang="en">(modular invariant)</span>とは，以下のこと：
+							<ul>
+								<li>
+									<math>
+										<msub>
+											<mi>𝑔</mi><mn>2</mn>
+										</msub>
+										<mo>≔</mo>
+										<mrow>
+											<mn>60</mn>
+											<mo>&it;</mo>
+											<msub>
+												<mi>𝐺</mi><mn>4</mn>
+											</msub>
+										</mrow>
+									</math>
+								</li>
+								<li>
+									<math>
+										<msub>
+											<mi>𝑔</mi><mn>3</mn>
+										</msub>
+										<mo>≔</mo>
+										<mrow>
+											<mn>140</mn>
+											<mo>&it;</mo>
+											<msub>
+												<mi>𝐺</mi><mn>5</mn>
+											</msub>
+										</mrow>
+									</math>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<dfn>モジュラー判別式</dfn><span lang="en">(modular discriminant)</span>とは，以下のこと：
+							<math display="block">
+								<mi>𝛥</mi>
+								<mo>≔</mo>
+								<mrow>
+									<msubsup>
+										<mi>𝑔</mi><mn>2</mn><mn>3</mn>
+									</msubsup>
+									<mo>−</mo>
+									<mrow>
+										<mn>27</mn>
+										<mo>&it;</mo>
+										<msubsup>
+											<mi>𝑔</mi><mn>3</mn><mn>2</mn>
+										</msubsup>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+					</ul>
+				</article>
+				<article class="proof">
+					<h4>絶対収束することの証明</h4>
+					<p class="future-work"></p>
+				</article>
 				<article id="二重周期函数" class="dfn">
 					<h4>二重周期函数</h4>
 					<ul>
@@ -389,6 +549,7 @@
 						</ul>
 						<p>を与えると，以下が成り立つ：</p>
 						<ul>
+							<li><math><mo>℘</mo></math> は一様絶対収束．</li>
 							<li><math><mi>℘</mi></math> は<a href="#楕円函数">楕円函数</a></li>
 							<li>
 								<math>
@@ -422,9 +583,19 @@
 									</mrow>
 								</math>
 							</li>
-							<li>任意の<a href="#楕円函数">楕円函数</a>は，<math><mi>℘</mi><mo>,</mo><msup><mi>℘</mi><mo>′</mo></msup></math> の有理函数で表される．</li>
+							<li><a href="#楕円函数">楕円函数</a>の集合は，有理数体 <math><mi>ℂ</mi><mo>&af;</mo><mrow><mo>(</mo><mrow><mi>℘</mi><mo>,</mo><msup><mi>℘</mi><mo>′</mo></msup></mrow><mo>)</mo></mrow></math> ．</li>
 						</ul>
 					</article>
+				</article>
+				<p>（<math><mo>℘</mo></math> は <math><mi>𝓅</mi></math> とは別の文字だし，読みも「ペー」．）</p>
+				<article class="proof">
+					<h4>証明</h4>
+					<ul>
+						<li class="future-work"></li>
+						<li><a href="#二重周期函数">二重周期性</a>や有理型性は明らか．</li>
+						<li>
+						</li>
+					</ul>
 				</article>
 				<article id="トーラス上の実線型変換" class="thm">
 					<h4><math><msup><mi>𝑇</mi><mn>2</mn></msup></math> 上の <math><mi>ℝ</mi></math>-線型変換</h4>
@@ -3181,7 +3352,7 @@
 								<path class="fundamental-domain" d="M192 0V81.15A128 128 60 0 0 64 81.15V0Z" fill="#444"/>
 								<g class="axis" stroke="#eee" stroke-width="2" marker-end="url(#鏃-トーラス-反線型)">
 									<line x1="0" y1="192" x2="256" y2="192" />
-									<line x1="128" y1="192" x2="128" y2="0"/>
+									<line x1="128" y1="192" x2="128" y2="0" />
 								</g>
 								<g class="tau-conjugate-allowed-line" stroke="green" stroke-width="4" fill="none">
 									<line x1="64" y1="0" x2="64" y2="81.15"/>
@@ -3190,6 +3361,9 @@
 									<line x1="64" y1="155.04" x2="64" y2="192"/>
 									<line x1="192" y1="155.04" x2="192" y2="192"/>
 									<path d="M256 192A42.67 42.67 0 0 0 192 155.04A42.67 42.67 0 0 0 128 192A42.67 42.67 0 0 0 64 155.04A42.67 42.67 0 0 0 0 192M213.33 192A42.67 42.67 0 0 0 210.29 176.16M173.71 176.16A42.67 42.67 0 0 0 170.67 192M85.33 192A42.67 42.67 0 0 0 82.29 176.16M45.71 176.16A42.67 42.67 0 0 0 42.67 192"/>
+								</g>
+								<g class="tau-conjugate-allowed-line-2" stroke="violet" stroke-width="4" fill="none">
+									<line x1="128" y1="0" x2="128" y2="192"/>
 								</g>
 								<g class="conjugate-allowed-line" stroke="#0cc" stroke-width="4" fill="none">
 									<path d="M256 64A128 128 0 0 0 192 81.15A128 128 0 0 0 64 81.15A128 128 0 0 0 0 64"/>
@@ -4080,59 +4254,59 @@
 						</g>
 						<g class="points">
 							<g class="point-original" data-k="0" fill="#eee">
-								<circle data-m="-3" data-n="-2" cx="-38.67" cy="387.98" r="6"/>
-								<circle data-m="-2" data-n="-2" cx="89.33" cy="387.98" r="6"/>
-								<circle data-m="-2" data-n="-1" cx="25.33" cy="277.13" r="6"/>
-								<circle data-m="-2" data-n="0" cx="-38.67" cy="166.28" r="6"/>
-								<circle data-m="-1" data-n="-2" cx="217.33" cy="387.98" r="6"/>
-								<circle data-m="-1" data-n="-1" cx="153.33" cy="277.13" r="6"/>
-								<circle data-m="-1" data-n="0" cx="89.33" cy="166.28" r="6"/>
-								<circle data-m="-1" data-n="1" cx="25.33" cy="55.42" r="6"/>
-								<circle data-m="0" data-n="-2" cx="345.33" cy="387.98" r="6"/>
-								<circle data-m="0" data-n="-1" cx="281.33" cy="277.13" r="6"/>
-								<circle data-m="0" data-n="0" cx="217.33" cy="166.28" r="6"/>
-								<circle data-m="0" data-n="1" cx="153.33" cy="55.42" r="6"/>
-								<circle data-m="1" data-n="-1" cx="409.33" cy="277.13" r="6"/>
-								<circle data-m="1" data-n="0" cx="345.33" cy="166.28" r="6"/>
-								<circle data-m="1" data-n="1" cx="281.33" cy="55.42" r="6"/>
-								<circle data-m="2" data-n="1" cx="409.33" cy="55.42" r="6"/>
+								<circle data-m="-1" data-n="1" cx="24" cy="60.04" r="6"/>
+								<circle data-m="0" data-n="1" cx="152" cy="60.04" r="6"/>
+								<circle data-m="1" data-n="1" cx="280" cy="60.04" r="6"/>
+								<circle data-m="2" data-n="1" cx="408" cy="60.04" r="6"/>
+								<circle data-m="-2" data-n="0" cx="-40" cy="170.90" r="6"/>
+								<circle data-m="-1" data-n="0" cx="88" cy="170.90" r="6"/>
+								<circle data-m="0" data-n="0" cx="216" cy="170.90" r="6"/>
+								<circle data-m="1" data-n="0" cx="344" cy="170.90" r="6"/>
+								<circle data-m="-2" data-n="-1" cx="24" cy="281.75" r="6"/>
+								<circle data-m="-1" data-n="-1" cx="152" cy="281.75" r="6"/>
+								<circle data-m="0" data-n="-1" cx="280" cy="281.75" r="6"/>
+								<circle data-m="1" data-n="-1" cx="408" cy="281.75" r="6"/>
+								<circle data-m="-3" data-n="-2" cx="-40" cy="392.60" r="6"/>
+								<circle data-m="-2" data-n="-2" cx="88" cy="392.60" r="6"/>
+								<circle data-m="-1" data-n="-2" cx="216" cy="387.98" r="6"/>
+								<circle data-m="0" data-n="-2" cx="344" cy="392.60" r="6"/>
 							</g>
 							<g class="point-orbit" fill="#eee">
 								<g data-k="1">
-									<circle data-m="-3" data-n="-2" cx="41.33" cy="397.22" r="6"/>
-									<circle data-m="-2" data-n="-2" cx="169.33" cy="397.22" r="6"/>
-									<circle data-m="-2" data-n="-1" cx="105.33" cy="286.37" r="6"/>
-									<circle data-m="-2" data-n="0" cx="41.33" cy="175.51" r="6"/>
-									<circle data-m="-1" data-n="-2" cx="297.33" cy="397.22" r="6"/>
-									<circle data-m="-1" data-n="-1" cx="233.33" cy="286.37" r="6"/>
-									<circle data-m="-1" data-n="0" cx="169.33" cy="175.51" r="6"/>
-									<circle data-m="-1" data-n="1" cx="105.33" cy="64.66" r="6"/>
-									<circle data-m="0" data-n="-2" cx="425.33" cy="397.22" r="6"/>
-									<circle data-m="0" data-n="-1" cx="361.33" cy="286.37" r="6"/>
-									<circle data-m="0" data-n="0" cx="297.33" cy="175.51" r="6"/>
-									<circle data-m="0" data-n="1" cx="233.33" cy="64.66" r="6"/>
-									<circle data-m="1" data-n="-1" cx="489.33" cy="286.37" r="6"/>
-									<circle data-m="1" data-n="0" cx="425.33" cy="175.51" r="6"/>
-									<circle data-m="1" data-n="1" cx="361.33" cy="64.66" r="6"/>
-									<circle data-m="2" data-n="1" cx="489.33" cy="64.66" r="6"/>
+									<circle data-m="-1" data-n="1" cx="104" cy="60.04" r="6"/>
+									<circle data-m="0" data-n="1" cx="232" cy="60.04" r="6"/>
+									<circle data-m="1" data-n="1" cx="360" cy="60.04" r="6"/>
+									<circle data-m="2" data-n="1" cx="488" cy="60.04" r="6"/>
+									<circle data-m="-2" data-n="0" cx="40" cy="170.90" r="6"/>
+									<circle data-m="-1" data-n="0" cx="168" cy="170.90" r="6"/>
+									<circle data-m="0" data-n="0" cx="296" cy="170.90" r="6"/>
+									<circle data-m="1" data-n="0" cx="424" cy="170.90" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="104" cy="281.75" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="232" cy="281.75" r="6"/>
+									<circle data-m="0" data-n="-1" cx="360" cy="281.75" r="6"/>
+									<circle data-m="1" data-n="-1" cx="488" cy="281.75" r="6"/>
+									<circle data-m="-3" data-n="-2" cx="40" cy="392.60" r="6"/>
+									<circle data-m="-2" data-n="-2" cx="168" cy="392.60" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="296" cy="392.60" r="6"/>
+									<circle data-m="0" data-n="-2" cx="424" cy="392.60" r="6"/>
 								</g>
 								<g data-k="2">
-									<circle data-m="-3" data-n="-2" cx="9.33" cy="323.32" r="6"/>
-									<circle data-m="-2" data-n="-2" cx="137.33" cy="323.32" r="6"/>
-									<circle data-m="-2" data-n="-1" cx="73.33" cy="212.46" r="6"/>
-									<circle data-m="-2" data-n="0" cx="9.33" cy="101.61" r="6"/>
-									<circle data-m="-1" data-n="-2" cx="265.33" cy="323.32" r="6"/>
-									<circle data-m="-1" data-n="-1" cx="201.33" cy="212.46" r="6"/>
-									<circle data-m="-1" data-n="0" cx="137.33" cy="101.61" r="6"/>
-									<circle data-m="-1" data-n="1" cx="73.33" cy="-9.24" r="6"/>
-									<circle data-m="0" data-n="-2" cx="393.33" cy="323.32" r="6"/>
-									<circle data-m="0" data-n="-1" cx="329.33" cy="212.46" r="6"/>
-									<circle data-m="0" data-n="0" cx="265.33" cy="101.61" r="6"/>
-									<circle data-m="0" data-n="1" cx="201.33" cy="-9.24" r="6"/>
-									<circle data-m="1" data-n="-1" cx="457.33" cy="212.46" r="6"/>
-									<circle data-m="1" data-n="0" cx="393.33" cy="101.61" r="6"/>
-									<circle data-m="1" data-n="1" cx="329.33" cy="-9.24" r="6"/>
-									<circle data-m="2" data-n="1" cx="457.33" cy="-9.24" r="6"/>
+									<circle data-m="-1" data-n="1" cx="64" cy="-9.24" r="6"/>
+									<circle data-m="0" data-n="1" cx="192" cy="-9.24" r="6"/>
+									<circle data-m="1" data-n="1" cx="320" cy="-9.24" r="6"/>
+									<circle data-m="2" data-n="1" cx="448" cy="-9.24" r="6"/>
+									<circle data-m="-2" data-n="0" cx="0" cy="101.61" r="6"/>
+									<circle data-m="-1" data-n="0" cx="128" cy="101.61" r="6"/>
+									<circle data-m="0" data-n="0" cx="256" cy="101.61" r="6"/>
+									<circle data-m="1" data-n="0" cx="384" cy="101.61" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="64" cy="212.46" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="192" cy="212.46" r="6"/>
+									<circle data-m="0" data-n="-1" cx="320" cy="212.46" r="6"/>
+									<circle data-m="1" data-n="-1" cx="448" cy="212.46" r="6"/>
+									<circle data-m="-3" data-n="-2" cx="0" cy="323.32" r="6"/>
+									<circle data-m="-2" data-n="-2" cx="128" cy="323.32" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="256" cy="323.32" r="6"/>
+									<circle data-m="0" data-n="-2" cx="384" cy="323.32" r="6"/>
 								</g>
 							</g>
 						</g>
@@ -4426,7 +4600,7 @@
 								<path d="M0 0L4 2L0 4Z" fill="#fff"/>
 							</marker>
 						</defs>
-						<g class="lattice" transform="matrix(128 0 64 -110.85 64 184.75)"></g>
+						<g class="lattice" transform="matrix(128 0 64 -110.85 192 184.75)"></g>
 						<path class="fundamental-domain" d="M192 184.8H256V147.8L224 129.33Z" fill="#444"/>
 						<path class="fundamental-domain-torus" d="M192 110.85L128 147.8V221.7L192 258.65L256 221.7V147.8Z" fill="none" stroke="#eee" stroke-width="2"/>
 						<path class="grid-line" d="M192 36.95L128 0L64 36.95V110.85L0 147.8V221.7L64 258.65V332.55L128 369.5L192 332.55L256 369.5L320 332.55V258.65L384 221.7V147.8L320 110.85V36.95L256 0ZV110.85M64 110.85L128 147.8M64 258.65L128 221.7M192 332.55V258.65M320 258.65L256 221.7M320 110.85L256 147.8M0 0L64 36.95M0 369.5L64 332.55M384 369.5L320 332.55M384 0L320 36.95" fill="none" stroke="#eee" stroke-opacity=".64" stroke-width="2"/>
@@ -4456,71 +4630,113 @@
 						</g>
 						<g class="points">
 							<g class="point-original" data-k="0" fill="#eee">
-								<circle data-m="-1" data-n="-1" cx="65.459" cy="255.381" r="6"/>
-								<circle data-k="0" data-m="-1" data-n="0" cx="107.234" cy="183.024" r="6"/>
-								<circle data-k="0" data-m="-1" data-n="1" cx="149.009" cy="110.668" r="6"/>
-								<circle data-k="0" data-m="0" data-n="-1" cx="149.008" cy="255.381" r="6"/>
-								<circle data-k="0" data-m="0" data-n="0" cx="190.784" cy="183.024" r="6"/>
-								<circle data-k="0" data-m="0" data-n="1" cx="232.559" cy="110.668" r="6"/>
-								<circle data-k="0" data-m="1" data-n="-1" cx="232.558" cy="255.381" r="6"/>
-								<circle data-k="0" data-m="1" data-n="0" cx="274.334" cy="183.024" r="6"/>
-								<circle data-k="0" data-m="1" data-n="1" cx="316.108" cy="110.668" r="6"/>
+								<circle data-m="-3" data-n="1" cx="-88" cy="60.04" r="6"/>
+								<circle data-m="-2" data-n="1" cx="40" cy="60.04" r="6"/>
+								<circle data-m="-1" data-n="1" cx="168" cy="60.04" r="6"/>
+								<circle data-m="0" data-n="1" cx="296" cy="60.04" r="6"/>
+								<circle data-m="-2" data-n="0" cx="-24" cy="170.90" r="6"/>
+								<circle data-m="-1" data-n="0" cx="104" cy="170.90" r="6"/>
+								<circle data-m="0" data-n="0" cx="232" cy="170.90" r="6"/>
+								<circle data-m="1" data-n="0" cx="360" cy="170.90" r="6"/>
+								<circle data-m="-2" data-n="-1" cx="-88" cy="281.75" r="6"/>
+								<circle data-m="-1" data-n="-1" cx="40" cy="281.75" r="6"/>
+								<circle data-m="0" data-n="-1" cx="168" cy="281.75" r="6"/>
+								<circle data-m="1" data-n="-1" cx="296" cy="281.75" r="6"/>
+								<circle data-m="-1" data-n="-2" cx="-24" cy="392.60" r="6"/>
+								<circle data-m="0" data-n="-2" cx="104" cy="392.60" r="6"/>
+								<circle data-m="1" data-n="-2" cx="232" cy="392.60" r="6"/>
+								<circle data-m="2" data-n="-2" cx="360" cy="392.60" r="6"/>
 							</g>
 							<g class="point-orbit" fill="#eee">
 								<g data-k="1">
-									<circle data-m="-1" data-n="-1" cx="107.233" cy="229.332" r="6"/>
-									<circle data-m="-1" data-n="0" cx="149.008" cy="156.976" r="6"/>
-									<circle data-m="-1" data-n="1" cx="190.784" cy="84.619" r="6"/>
-									<circle data-m="0" data-n="-1" cx="190.784" cy="229.332" r="6"/>
-									<circle data-m="0" data-n="0" cx="232.559" cy="156.976" r="6"/>
-									<circle data-m="0" data-n="1" cx="274.334" cy="84.619" r="6"/>
-									<circle data-m="1" data-n="-1" cx="274.333" cy="229.332" r="6"/>
-									<circle data-m="1" data-n="0" cx="316.108" cy="156.976" r="6"/>
-									<circle data-m="1" data-n="1" cx="357.884" cy="84.619" r="6"/>
+									<circle data-m="-3" data-n="1" cx="8" cy="32.33" r="6"/>
+									<circle data-m="-2" data-n="1" cx="136" cy="32.33" r="6"/>
+									<circle data-m="-1" data-n="1" cx="264" cy="32.33" r="6"/>
+									<circle data-m="0" data-n="1" cx="392" cy="32.33" r="6"/>
+									<circle data-m="-2" data-n="0" cx="72" cy="143.18" r="6"/>
+									<circle data-m="-1" data-n="0" cx="200" cy="143.18" r="6"/>
+									<circle data-m="0" data-n="0" cx="328" cy="143.18" r="6"/>
+									<circle data-m="1" data-n="0" cx="456" cy="143.18" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="8" cy="254.03" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="136" cy="254.03" r="6"/>
+									<circle data-m="0" data-n="-1" cx="264" cy="254.03" r="6"/>
+									<circle data-m="1" data-n="-1" cx="392" cy="254.03" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="72" cy="364.88" r="6"/>
+									<circle data-m="0" data-n="-2" cx="200" cy="364.88" r="6"/>
+									<circle data-m="1" data-n="-2" cx="328" cy="364.88" r="6"/>
+									<circle data-m="2" data-n="-2" cx="456" cy="364.88" r="6"/>
 								</g>
 								<g data-k="2">
-									<circle data-m="-1" data-n="-1" cx="63.788" cy="252.486" r="6"/>
-									<circle data-m="-1" data-n="0" cx="105.563" cy="180.13" r="6"/>
-									<circle data-m="-1" data-n="1" cx="147.338" cy="107.773" r="6"/>
-									<circle data-m="0" data-n="-1" cx="147.338" cy="252.486" r="6"/>
-									<circle data-m="0" data-n="0" cx="189.113" cy="180.13" r="6"/>
-									<circle data-m="0" data-n="1" cx="230.887" cy="107.773" r="6"/>
-									<circle data-m="1" data-n="-1" cx="230.887" cy="252.486" r="6"/>
-									<circle data-m="1" data-n="0" cx="272.663" cy="180.13" r="6"/>
-									<circle data-m="1" data-n="1" cx="314.438" cy="107.773" r="6"/>
+									<circle data-m="-3" data-n="1" cx="-32" cy="46.19" r="6"/>
+									<circle data-m="-2" data-n="1" cx="96" cy="46.19" r="6"/>
+									<circle data-m="-1" data-n="1" cx="224" cy="46.19" r="6"/>
+									<circle data-m="0" data-n="1" cx="352" cy="46.19" r="6"/>
+									<circle data-m="-2" data-n="0" cx="32" cy="157.04" r="6"/>
+									<circle data-m="-1" data-n="0" cx="160" cy="157.04" r="6"/>
+									<circle data-m="0" data-n="0" cx="288" cy="157.04" r="6"/>
+									<circle data-m="1" data-n="0" cx="416" cy="157.04" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="-32" cy="267.89" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="96" cy="267.89" r="6"/>
+									<circle data-m="0" data-n="-1" cx="224" cy="267.89" r="6"/>
+									<circle data-m="1" data-n="-1" cx="352" cy="267.89" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="32" cy="378.74" r="6"/>
+									<circle data-m="0" data-n="-2" cx="160" cy="378.74" r="6"/>
+									<circle data-m="1" data-n="-2" cx="288" cy="378.74" r="6"/>
+									<circle data-m="2" data-n="-2" cx="416" cy="378.74" r="6"/>
 								</g>
 								<g data-k="3">
-									<circle data-m="-1" data-n="-1" cx="103.892" cy="229.332" r="6"/>
-									<circle data-m="-1" data-n="0" cx="145.667" cy="156.976" r="6"/>
-									<circle data-m="-1" data-n="1" cx="187.442" cy="84.619" r="6"/>
-									<circle data-m="0" data-n="-1" cx="187.442" cy="229.332" r="6"/>
-									<circle data-m="0" data-n="0" cx="229.217" cy="156.976" r="6"/>
-									<circle data-m="0" data-n="1" cx="270.992" cy="84.619" r="6"/>
-									<circle data-m="1" data-n="-1" cx="270.991" cy="229.332" r="6"/>
-									<circle data-m="1" data-n="0" cx="312.767" cy="156.976" r="6"/>
-									<circle data-m="1" data-n="1" cx="354.542" cy="84.619" r="6"/>
+									<circle data-m="-3" data-n="1" cx="24" cy="-23.09" r="6"/>
+									<circle data-m="-2" data-n="1" cx="152" cy="-23.09" r="6"/>
+									<circle data-m="-1" data-n="1" cx="280" cy="-23.09" r="6"/>
+									<circle data-m="0" data-n="1" cx="408" cy="-23.09" r="6"/>
+									<circle data-m="-2" data-n="0" cx="88" cy="87.76" r="6"/>
+									<circle data-m="-1" data-n="0" cx="216" cy="87.76" r="6"/>
+									<circle data-m="0" data-n="0" cx="344" cy="87.76" r="6"/>
+									<circle data-m="1" data-n="0" cx="472" cy="87.76" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="24" cy="198.61" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="152" cy="198.61" r="6"/>
+									<circle data-m="0" data-n="-1" cx="280" cy="198.61" r="6"/>
+									<circle data-m="1" data-n="-1" cx="408" cy="198.61" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="88" cy="309.46" r="6"/>
+									<circle data-m="0" data-n="-2" cx="216" cy="309.46" r="6"/>
+									<circle data-m="1" data-n="-2" cx="344" cy="309.46" r="6"/>
+									<circle data-m="2" data-n="-2" cx="472" cy="309.46" r="6"/>
 								</g>
 								<g data-k="4">
-									<circle data-m="-1" data-n="-1" cx="62.117" cy="255.381" r="6"/>
-									<circle data-m="-1" data-n="0" cx="103.892" cy="183.024" r="6"/>
-									<circle data-m="-1" data-n="1" cx="145.667" cy="110.668" r="6"/>
-									<circle data-m="0" data-n="-1" cx="145.667" cy="255.381" r="6"/>
-									<circle data-m="0" data-n="0" cx="187.442" cy="183.024" r="6"/>
-									<circle data-m="0" data-n="1" cx="229.217" cy="110.668" r="6"/>
-									<circle data-m="1" data-n="-1" cx="229.216" cy="255.381" r="6"/>
-									<circle data-m="1" data-n="0" cx="270.992" cy="183.024" r="6"/>
-									<circle data-m="1" data-n="1" cx="312.767" cy="110.668" r="6"/>
+									<circle data-m="-3" data-n="1" cx="-72" cy="4.62" r="6"/>
+									<circle data-m="-2" data-n="1" cx="56" cy="4.62" r="6"/>
+									<circle data-m="-1" data-n="1" cx="184" cy="4.62" r="6"/>
+									<circle data-m="0" data-n="1" cx="312" cy="4.62" r="6"/>
+									<circle data-m="-2" data-n="0" cx="-8" cy="115.47" r="6"/>
+									<circle data-m="-1" data-n="0" cx="120" cy="115.47" r="6"/>
+									<circle data-m="0" data-n="0" cx="248" cy="115.47" r="6"/>
+									<circle data-m="1" data-n="0" cx="376" cy="115.47" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="-72" cy="226.32" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="56" cy="226.32" r="6"/>
+									<circle data-m="0" data-n="-1" cx="184" cy="226.32" r="6"/>
+									<circle data-m="1" data-n="-1" cx="312" cy="226.32" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="-8" cy="337.17" r="6"/>
+									<circle data-m="0" data-n="-2" cx="120" cy="337.17" r="6"/>
+									<circle data-m="1" data-n="-2" cx="248" cy="337.17" r="6"/>
+									<circle data-m="2" data-n="-2" cx="376" cy="337.17" r="6"/>
 								</g>
 								<g data-k="5">
-									<circle data-m="-1" data-n="-1" cx="105.562" cy="232.227" r="6"/>
-									<circle data-m="-1" data-n="0" cx="147.338" cy="159.87" r="6"/>
-									<circle data-m="-1" data-n="1" cx="189.113" cy="87.514" r="6"/>
-									<circle data-m="0" data-n="-1" cx="189.113" cy="232.227" r="6"/>
-									<circle data-m="0" data-n="0" cx="230.887" cy="159.87" r="6"/>
-									<circle data-m="0" data-n="1" cx="272.663" cy="87.514" r="6"/>
-									<circle data-m="1" data-n="-1" cx="272.663" cy="232.227" r="6"/>
-									<circle data-m="1" data-n="0" cx="314.438" cy="159.87" r="6"/>
-									<circle data-m="1" data-n="1" cx="356.212" cy="87.514" r="6"/>
+									<circle data-m="-3" data-n="1" cx="-32" cy="-9.24" r="6"/>
+									<circle data-m="-2" data-n="1" cx="96" cy="-9.24" r="6"/>
+									<circle data-m="-1" data-n="1" cx="224" cy="-9.24" r="6"/>
+									<circle data-m="0" data-n="1" cx="352" cy="-9.24" r="6"/>
+									<circle data-m="-2" data-n="0" cx="32" cy="101.61" r="6"/>
+									<circle data-m="-1" data-n="0" cx="160" cy="101.61" r="6"/>
+									<circle data-m="0" data-n="0" cx="288" cy="101.61" r="6"/>
+									<circle data-m="1" data-n="0" cx="416" cy="101.61" r="6"/>
+									<circle data-m="-2" data-n="-1" cx="-32" cy="212.46" r="6"/>
+									<circle data-m="-1" data-n="-1" cx="96" cy="212.46" r="6"/>
+									<circle data-m="0" data-n="-1" cx="224" cy="212.46" r="6"/>
+									<circle data-m="1" data-n="-1" cx="352" cy="212.46" r="6"/>
+									<circle data-m="-1" data-n="-2" cx="32" cy="323.32" r="6"/>
+									<circle data-m="0" data-n="-2" cx="160" cy="323.32" r="6"/>
+									<circle data-m="1" data-n="-2" cx="288" cy="323.32" r="6"/>
+									<circle data-m="2" data-n="-2" cx="416" cy="323.32" r="6"/>
 								</g>
 							</g>
 						</g>
@@ -4608,162 +4824,53 @@
 					</svg>
 					<figcaption><math><msup><mi>𝑇</mi><mn>2</mn></msup><mo>∕</mo><msub><mi>ℤ</mi><mn>6</mn></msub></math> ．各点をドラッグできます．<svg class="inline-text" viewBox="0 0 12 24" width="12" height="24"><circle class="fixed-z2" cx="6" cy="12" r="6" fill="#ff7979"/></svg> は <math><msub><mi>ℤ</mi><mn>2</mn></msub></math> 固定点．<svg class="inline-text" viewBox="0 0 12 24" width="12" height="24"><circle class="fixed-z3" cx="6" cy="12" r="6" fill="#55c8ff"/></svg> は <math><msub><mi>ℤ</mi><mn>3</mn></msub></math> 固定点．<svg class="inline-text" viewBox="0 0 12 24" width="12" height="24"><circle class="fixed-z6" cx="6" cy="12" r="6" fill="#bb9af7"/></svg> は <math><msub><mi>ℤ</mi><mn>6</mn></msub></math> 固定点．</figcaption>
 				</figure>
-				<!--<figure>
-					<svg viewBox="70 56.667 280 226.667" width="600" data-n="6" role="img" aria-label="𝑇2∕ℤ6 の可動点と固定点．">
-						<defs>
-							<clipPath id="clip6"><polygon points="84.675,242.356 251.775,242.356 335.325,97.644 168.225,97.644"/></clipPath>
-							<marker id="arrow6" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-								<path d="M0 0L4 2L0 4Z" fill="#fff"/>
-							</marker>
-						</defs>
-						<g class="lattice" transform="matrix(83.55 0 41.775 -72.356 147.338 206.178)">
-							<path class="fundamental-domain" d="M0 0H.5L.333 .333L0 .5Z" fill="#444" stroke="#fff" stroke-width=".018" stroke-dasharray=".075 .05"/>
-							<path class="grid-line" d="M0 -.5V1.5 M1 -.5V1.5 M-.5 0H1.5 M-.5 1H1.5" fill="none" stroke="#eee" stroke-opacity=".64" stroke-width=".018"/>
-							<path class="auxiliary-line" d="M-.5 -.5L-.333 -.333M-.5 0L-.333 -.333L0 -.5M-.333 .667L-.5 .5L.5 -.5L.667 -.333M-.5 1L-.333 .667L0 .5M.5 0L.667 -.333L1 -.5M-.5 1.5L1.5 -.5M.333 .333L.667 .667M0 1.5L.333 1.333L.667 .667L1.333.333L1.5 0M0.333 1.333L0.5 1.5L1.5 0.5L1.333 0.333M1.5 1.5L1.333 1.333M1 1.5L1.333 1.333L1.5 1" fill="none" stroke="#fff" stroke-opacity=".64" stroke-width=".018" stroke-dasharray=".075 .05"/>
-						</g>
-						<line x1="147.338" y1="206.178" x2="230.887" y2="206.178" class="arrow" stroke="#eee" stroke-width="2" marker-end="url(#arrow6)"/>
-						<line x1="147.338" y1="206.178" x2="189.113" y2="133.822" class="arrow" stroke="#eee" stroke-width="2" marker-end="url(#arrow6)"/>
-						<text class="vertex" x="136.338" y="223.178">0</text>
-						<text class="vertex" x="237.887" y="223.178">1</text>
-						<text class="vertex" x="177.113" y="123.822">𝜏</text>
-						<g class="points" clip-path="url(#clip6)">
-							<g class="point-original" fill="#eee">
-								<circle data-k="0" data-m="-1" data-n="-1" cx="65.459" cy="255.381" r="4"/>
-								<circle data-k="0" data-m="-1" data-n="0" cx="107.234" cy="183.024" r="4"/>
-								<circle data-k="0" data-m="-1" data-n="1" cx="149.009" cy="110.668" r="4"/>
-								<circle data-k="0" data-m="0" data-n="-1" cx="149.008" cy="255.381" r="4"/>
-								<circle data-k="0" data-m="0" data-n="0" cx="190.784" cy="183.024" r="4"/>
-								<circle data-k="0" data-m="0" data-n="1" cx="232.559" cy="110.668" r="4"/>
-								<circle data-k="0" data-m="1" data-n="-1" cx="232.558" cy="255.381" r="4"/>
-								<circle data-k="0" data-m="1" data-n="0" cx="274.334" cy="183.024" r="4"/>
-								<circle data-k="0" data-m="1" data-n="1" cx="316.108" cy="110.668" r="4"/>
-							</g>
-							<g class="point-orbit" fill="#eee">
-								<circle data-k="1" data-m="-1" data-n="-1" cx="107.233" cy="229.332" r="4"/>
-								<circle data-k="1" data-m="-1" data-n="0" cx="149.008" cy="156.976" r="4"/>
-								<circle data-k="1" data-m="-1" data-n="1" cx="190.784" cy="84.619" r="4"/>
-								<circle data-k="1" data-m="0" data-n="-1" cx="190.784" cy="229.332" r="4"/>
-								<circle data-k="1" data-m="0" data-n="0" cx="232.559" cy="156.976" r="4"/>
-								<circle data-k="1" data-m="0" data-n="1" cx="274.334" cy="84.619" r="4"/>
-								<circle data-k="1" data-m="1" data-n="-1" cx="274.333" cy="229.332" r="4"/>
-								<circle data-k="1" data-m="1" data-n="0" cx="316.108" cy="156.976" r="4"/>
-								<circle data-k="1" data-m="1" data-n="1" cx="357.884" cy="84.619" r="4"/>
-								<circle data-k="2" data-m="-1" data-n="-1" cx="63.788" cy="252.486" r="4"/>
-								<circle data-k="2" data-m="-1" data-n="0" cx="105.563" cy="180.13" r="4"/>
-								<circle data-k="2" data-m="-1" data-n="1" cx="147.338" cy="107.773" r="4"/>
-								<circle data-k="2" data-m="0" data-n="-1" cx="147.338" cy="252.486" r="4"/>
-								<circle data-k="2" data-m="0" data-n="0" cx="189.113" cy="180.13" r="4"/>
-								<circle data-k="2" data-m="0" data-n="1" cx="230.887" cy="107.773" r="4"/>
-								<circle data-k="2" data-m="1" data-n="-1" cx="230.887" cy="252.486" r="4"/>
-								<circle data-k="2" data-m="1" data-n="0" cx="272.663" cy="180.13" r="4"/>
-								<circle data-k="2" data-m="1" data-n="1" cx="314.438" cy="107.773" r="4"/>
-								<circle data-k="3" data-m="-1" data-n="-1" cx="103.892" cy="229.332" r="4"/>
-								<circle data-k="3" data-m="-1" data-n="0" cx="145.667" cy="156.976" r="4"/>
-								<circle data-k="3" data-m="-1" data-n="1" cx="187.442" cy="84.619" r="4"/>
-								<circle data-k="3" data-m="0" data-n="-1" cx="187.442" cy="229.332" r="4"/>
-								<circle data-k="3" data-m="0" data-n="0" cx="229.217" cy="156.976" r="4"/>
-								<circle data-k="3" data-m="0" data-n="1" cx="270.992" cy="84.619" r="4"/>
-								<circle data-k="3" data-m="1" data-n="-1" cx="270.991" cy="229.332" r="4"/>
-								<circle data-k="3" data-m="1" data-n="0" cx="312.767" cy="156.976" r="4"/>
-								<circle data-k="3" data-m="1" data-n="1" cx="354.542" cy="84.619" r="4"/>
-								<circle data-k="4" data-m="-1" data-n="-1" cx="62.117" cy="255.381" r="4"/>
-								<circle data-k="4" data-m="-1" data-n="0" cx="103.892" cy="183.024" r="4"/>
-								<circle data-k="4" data-m="-1" data-n="1" cx="145.667" cy="110.668" r="4"/>
-								<circle data-k="4" data-m="0" data-n="-1" cx="145.667" cy="255.381" r="4"/>
-								<circle data-k="4" data-m="0" data-n="0" cx="187.442" cy="183.024" r="4"/>
-								<circle data-k="4" data-m="0" data-n="1" cx="229.217" cy="110.668" r="4"/>
-								<circle data-k="4" data-m="1" data-n="-1" cx="229.216" cy="255.381" r="4"/>
-								<circle data-k="4" data-m="1" data-n="0" cx="270.992" cy="183.024" r="4"/>
-								<circle data-k="4" data-m="1" data-n="1" cx="312.767" cy="110.668" r="4"/>
-								<circle data-k="5" data-m="-1" data-n="-1" cx="105.562" cy="232.227" r="4"/>
-								<circle data-k="5" data-m="-1" data-n="0" cx="147.338" cy="159.87" r="4"/>
-								<circle data-k="5" data-m="-1" data-n="1" cx="189.113" cy="87.514" r="4"/>
-								<circle data-k="5" data-m="0" data-n="-1" cx="189.113" cy="232.227" r="4"/>
-								<circle data-k="5" data-m="0" data-n="0" cx="230.887" cy="159.87" r="4"/>
-								<circle data-k="5" data-m="0" data-n="1" cx="272.663" cy="87.514" r="4"/>
-								<circle data-k="5" data-m="1" data-n="-1" cx="272.663" cy="232.227" r="4"/>
-								<circle data-k="5" data-m="1" data-n="0" cx="314.438" cy="159.87" r="4"/>
-								<circle data-k="5" data-m="1" data-n="1" cx="356.212" cy="87.514" r="4"/>
-							</g>
-						</g>
-						<g class="fixed-points" clip-path="url(#clip6)">
-							<g class="fixed-z2" fill="#ff7979">
-								<circle cx="63.788" cy="278.534" r="4"/>
-								<circle cx="105.563" cy="206.178" r="4"/>
-								<circle cx="147.338" cy="133.822" r="4"/>
-								<circle cx="189.113" cy="61.466" r="4"/>
-								<circle cx="147.338" cy="278.534" r="4"/>
-								<circle cx="189.113" cy="206.178" r="4"/>
-								<circle cx="230.888" cy="133.822" r="4"/>
-								<circle cx="272.663" cy="61.466" r="4"/>
-								<circle cx="230.888" cy="278.534" r="4"/>
-								<circle cx="272.663" cy="206.178" r="4"/>
-								<circle cx="314.438" cy="133.822" r="4"/>
-								<circle cx="356.213" cy="61.466" r="4"/>
-								<circle cx="42.900" cy="242.356" r="4"/>
-								<circle cx="84.675" cy="170.000" r="4"/>
-								<circle cx="126.450" cy="97.644" r="4"/>
-								<circle cx="126.450" cy="242.356" r="4"/>
-								<circle cx="168.225" cy="170.000" r="4"/>
-								<circle cx="210.000" cy="97.644" r="4"/>
-								<circle cx="210.000" cy="242.356" r="4"/>
-								<circle cx="251.775" cy="170.000" r="4"/>
-								<circle cx="293.550" cy="97.644" r="4"/>
-								<circle cx="293.550" cy="242.356" r="4"/>
-								<circle cx="335.325" cy="170.000" r="4"/>
-								<circle cx="377.101" cy="97.644" r="4"/>
-								<circle cx="84.675" cy="242.356" r="4"/>
-								<circle cx="126.450" cy="170.000" r="4"/>
-								<circle cx="168.225" cy="97.644" r="4"/>
-								<circle cx="168.225" cy="242.356" r="4"/>
-								<circle cx="210.000" cy="170.000" r="4"/>
-								<circle cx="251.775" cy="97.644" r="4"/>
-								<circle cx="251.775" cy="242.356" r="4"/>
-								<circle cx="293.550" cy="170.000" r="4"/>
-								<circle cx="335.325" cy="97.644" r="4"/>
-							</g>
-							<g class="fixed-z3" fill="#55c8ff">
-								<circle cx="63.788" cy="254.415" r="4"/>
-								<circle cx="105.563" cy="182.059" r="4"/>
-								<circle cx="147.338" cy="109.703" r="4"/>
-								<circle cx="147.338" cy="254.415" r="4"/>
-								<circle cx="189.113" cy="182.059" r="4"/>
-								<circle cx="230.888" cy="109.703" r="4"/>
-								<circle cx="230.888" cy="254.415" r="4"/>
-								<circle cx="272.663" cy="182.059" r="4"/>
-								<circle cx="314.438" cy="109.703" r="4"/>
-								<circle cx="105.563" cy="230.297" r="4"/>
-								<circle cx="147.338" cy="157.941" r="4"/>
-								<circle cx="189.113" cy="85.585" r="4"/>
-								<circle cx="189.113" cy="230.297" r="4"/>
-								<circle cx="230.888" cy="157.941" r="4"/>
-								<circle cx="272.663" cy="85.585" r="4"/>
-								<circle cx="272.663" cy="230.297" r="4"/>
-								<circle cx="314.438" cy="157.941" r="4"/>
-								<circle cx="356.213" cy="85.585" r="4"/>
-							</g>
-							<g class="fixed-z6" fill="#bb9af7">
-								<circle cx="22.013" cy="278.534" r="4"/>
-								<circle cx="63.788" cy="206.178" r="4"/>
-								<circle cx="105.563" cy="133.822" r="4"/>
-								<circle cx="147.338" cy="61.466" r="4"/>
-								<circle cx="105.563" cy="278.534" r="4"/>
-								<circle cx="147.338" cy="206.178" r="4"/>
-								<circle cx="189.113" cy="133.822" r="4"/>
-								<circle cx="230.888" cy="61.466" r="4"/>
-								<circle cx="189.113" cy="278.534" r="4"/>
-								<circle cx="230.888" cy="206.178" r="4"/>
-								<circle cx="272.663" cy="133.822" r="4"/>
-								<circle cx="314.438" cy="61.466" r="4"/>
-								<circle cx="272.663" cy="278.534" r="4"/>
-								<circle cx="314.438" cy="206.178" r="4"/>
-								<circle cx="356.213" cy="133.822" r="4"/>
-								<circle cx="397.988" cy="61.466" r="4"/>
-							</g>
-						</g>
-					</svg>
-					<figcaption><math><msup><mi>𝑇</mi><mn>2</mn></msup><mo>∕</mo><msub><mi>ℤ</mi><mn>6</mn></msub></math> ．各点をドラッグできます．<svg class="inline-text" viewBox="0 0 10 24" width="10" height="24"><circle class="fixed-z2" cx="5" cy="12" r="4" fill="#ff7979"/></svg> は <math><msub><mi>ℤ</mi><mn>2</mn></msub></math> 固定点．<svg class="inline-text" viewBox="0 0 10 24" width="10" height="24"><circle class="fixed-z3" cx="5" cy="12" r="4" fill="#55c8ff"/></svg> は <math><msub><mi>ℤ</mi><mn>3</mn></msub></math> 固定点．<svg class="inline-text" viewBox="0 0 10 24" width="10" height="24"><circle class="fixed-z6" cx="5" cy="12" r="4" fill="#bb9af7"/></svg> は <math><msub><mi>ℤ</mi><mn>6</mn></msub></math> 固定点．</figcaption>
-				</figure>-->
+				<!--<script>
+					for (const svg of document.querySelectorAll('svg.orbifold:not([data-n="2"])')) {
+					}
+						const N = Number(svg.dataset.n);
+						const clampx = {3:1.5, 4:1, 6:1.5}[N];
+						const clampy = {3:1.4434, 4:1, 6:1.4434}[N];
+						const theta = { 3: 0, 4: 0, 6: 0}[N];
+
+						const circles = [...svg.querySelectorAll('.points circle')];
+						const getPosition = circle => ({
+							x: Number(circle.getAttribute("cx")),
+							y: Number(circle.getAttribute("cy"))
+						});
+						// k=0 ... N-1 ごとにcirclesを管理．
+
+						svg.addEventListener("pointermove", event => {
+							if (!drag || event.pointerId !== drag.id)
+								return;
+
+							const pointer = getPointer(event);
+
+							// ドラッグ対象の中心を viewBox 内に制限
+							const x = clamp(
+								pointer.x - drag.offsetX,
+								viewBox.x,
+								viewBox.x + viewBox.width
+							);
+
+							const y = clamp(
+								pointer.y - drag.offsetY,
+								viewBox.y,
+								viewBox.y + viewBox.height
+							);
+
+							const dx = x - drag.x;
+							const dy = y - drag.y;
+
+							// すべての円を連動させる
+							drag.points.forEach(p => {
+								const d = rotate(dx, dy, p.k - drag.k);
+
+								p.element.setAttribute("cx", p.x + d.x);
+								p.element.setAttribute("cy", p.y + d.y);
+							});
+						});
+				</script>
+				-->
 				<script>
 					const rotate = (p, k, c) => {
 						for (let i = 0; i < k; i++) p = { u: -p.v, v: p.u + c * p.v };
@@ -4775,14 +4882,12 @@
 					};
 					const clamp = x => Math.max(-2 + 1e-8, Math.min(2 - 1e-8, x));
 					const frac = x => x - Math.floor(x);
-				</script>
-				<script>
 					for (const svg of document.querySelectorAll('svg.orbifold:not([data-n="2"])')) {
 						const N = Number(svg.dataset.n);
 						const c = { 3: -1, 4: 0, 6: 1 }[N];
 						const lattice = svg.querySelector('.lattice');
 						const circles = [...svg.querySelectorAll('.points circle')];
-						let z = { 3: {u: 1/4, v: 1/6}, 4: {u: 1/4, v: 1/8}, 6: {u: 1/4, v: 1/8} }[N];
+						let z = { 3: {u: 1/4, v: 1/8}, 4: {u: 1/4, v: 1/8}, 6: {u: 1/4, v: 1/8} }[N];
 						let drag = null;
 					
 						const position = el => {
@@ -4856,10 +4961,6 @@
 					
 						svg.style.touchAction = "none";
 						svg.style.overflow = "hidden";
-					
-						points.forEach(circle => {
-							circle.style.cursor = "grab";
-						});
 					
 						// 円の回転指数 k を取得
 						const getK = circle =>
