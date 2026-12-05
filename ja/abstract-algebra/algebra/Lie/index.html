@@ -6900,6 +6900,22 @@
 									</mrow>
 									<mo>≔</mo>
 									<mrow>
+										<mi>ker</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>ad</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo><mi>𝑋</mi><mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
 										<mo>{</mo>
 										<mrow>
 											<mi>𝑥</mi><mo>∈</mo><mi>𝔤</mi>
@@ -17367,11 +17383,56 @@
 						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
 						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
 						<li><math><mi>𝔤</mi></math> の<a href="#トーラス">分裂トーラス</a> <math><msub><mi>𝔤</mi><mn>0</mn></msub></math></li>
+						<li><math><mi>𝔤</mi></math> の<a href="#ルート">ルート</a>の集合 <math><mi>𝛷</mi></math></li>
 					</ul>
 					<p>を与えると，以下が成り立つ：</p>
 					<ul>
 						<li>
 							<ul>
+								<li>
+									<math>
+										<msub>
+											<mi>𝔤</mi>
+											<mrow>
+												<mi>𝜆</mi><mo>=</mo><mn>0</mn>
+											</mrow>
+										</msub>
+										<mo>=</mo>
+										<mrow>
+											<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
+										</mrow>
+									</math> は <math><msub><mi>𝔤</mi><mn>0</mn></msub></math> の<a href="#中心">中心化Lie代数</a> <math>
+										<mrow>
+											<msub>
+												<mi>𝑍</mi><mi>𝔤</mi>
+											</msub>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<msub>
+													<mi>𝔤</mi><mn>0</mn>
+												</msub>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>≔</mo>
+										<mrow>
+											<mi>ker</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>ad</mi>
+													<mo>&af;</mo>
+													<msub>
+														<mi>𝔤</mi><mn>0</mn>
+													</msub>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</math> に等しい．
+								</li>
 								<li>
 									<math>
 										<msub>
@@ -17584,11 +17645,44 @@
 						</li>
 					</ul>
 				</article>
+							<math>
+								<mrow>
+									<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
+								</mrow>
+								<mo>≔</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>⋃</mo>
+										<mrow>
+											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>ker</mi><mo>&af;</mo><mi>𝛼</mi>
+									</mrow>
+								</mrow>
+							</math> とすると，<math>
+								<mrow>
+									<mo>[</mo>
+									<mrow>
+										<mrow>
+											<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
+										</mrow>
+										<mo>,</mo>
+										<mi>𝔤</mi>
+									</mrow>
+									<mo>]</mo>
+								</mrow>
+								<mo>=</mo>
+								<mn>0</mn>
+							</math>
 				<article class="proof">
 					<h4>証明</h4>
 					<ul>
 						<li>
 							<ul>
+								<li><a href="#中心">中心化Lie代数の定義</a>より明らか．</li>
 								<li><a href="#可換">可換Lie代数の定義（の一つ）</a>より自明．</li>
 								<li><a href="#中心">中心化Lie代数の定義</a>と，<a href="#分裂トーラスはトーラス">極大トーラスがトーラスで，トーラスが可換であること</a>より自明．</li>
 							</ul>
@@ -47551,12 +47645,27 @@
 						</math>
 					</li>
 				</ul>
-				<article id="極大トーラスが極大分裂トーラスとなる有限次元無中心半単純Lie代数の性質" class="lem">
+				<article id="極大トーラスが極大分裂トーラスとなる有限次元無中心半単純lie代数の性質" class="lem">
 					<h4>極大トーラスが極大分裂トーラスとなる有限次元無中心半単純Lie代数の性質</h4>
 					<ul>
 						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
 						<li><math><mi>𝕂</mi></math> 上の<a href="#有限次元無中心半単純Lie代数">有限次元無中心半単純Lie代数</a> <math><mi>𝔤</mi></math> であって，<a href="#極大トーラス">極大トーラス</a>かつ<a href="#トーラス">極大分裂トーラス</a> <math><mi>𝔥</mi></math> を持つもの．</li>
 						<li><math><mi>𝔥</mi></math> に関する <math><mi>𝔤</mi></math> の<a href="#ルート">ルート</a>の集合 <math><mi>𝛷</mi></math></li>
+						<li>
+							<math>
+								<msub>
+									<mi>𝛷</mi><mi>re</mi>
+								</msub>
+								<mo>≔</mo>
+								<mrow>
+									<mi>𝛷</mi>
+									<mo>∖</mo>
+									<mrow>
+										<mo>{</mo><mn>0</mn><mo>}</mo>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
 						<li>
 							<math><mi>𝔤</mi></math> の<a href="#ルート">ルート空間分解</a>
 							<math>
@@ -47580,6 +47689,83 @@
 					</ul>
 					<p>を与えると，以下が成り立つ：</p>
 					<ul>
+						<li>
+							<math>
+								<msup>
+									<mi>𝔥</mi><mo>∗</mo>
+								</msup>
+								<mo>=</mo>
+								<mrow>
+									<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<mi>𝛷</mi>
+								<mo>=</mo>
+								<mrow>
+									<mo>−</mo><mi>𝛷</mi>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<mrow>
+									<mo>∃</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>𝑣</mi>
+										<mo>∈</mo>
+										<msup>
+											<mi>𝔥</mi><mo>∗</mo>
+										</msup>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mn>0</mn>
+									<mo>∉</mo>
+									<mrow>
+										<mi>𝜅</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>𝛷</mi><mi>re</mi>
+												</msub>
+												<mo>,</mo>
+												<mi>𝑣</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<msub>
+									<mi>𝔤</mi><mi>𝛼</mi>
+								</msub>
+								<mo>⊕</mo>
+								<msub>
+									<mi>𝔤</mi>
+									<mrow>
+										<mo>−</mo><mi>𝛼</mi>
+									</mrow>
+								</msub>
+								<mo>⊕</mo>
+								<mrow>
+									<mi>𝕂</mi>
+									<mo>&it;</mo>
+									<msub>
+										<mi>𝑡</mi><mi>𝛼</mi>
+									</msub>
+								</mrow>
+							</math> が <a href="#2次元特殊線型Lie代数の性質"><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>,</mo><mi>𝕂</mi></mrow><mo>)</mo></mrow></math></a> と<a href="#同型">Lie代数同型</a>．
+						</li>
 						<li>
 							<math>
 								<mo>∀</mo>
@@ -47607,507 +47793,313 @@
 								<mn>1</mn>
 							</math>
 						</li>
+						<li>𝛼-string through 𝛽</li>
 						<li>
 							<math>
-								<mi>𝛷</mi>
-								<mo>=</mo>
 								<mrow>
-									<mo>−</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-						</li>
-						<li>
-							<math>
-								<msup>
-									<mi>𝔥</mi><mo>∗</mo>
-								</msup>
-								<mo>=</mo>
-								<mrow>
-									<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-						</li>
-					</ul>
-				</article>
-				<article id="有限次元無中心半単純Lie代数のルート空間分解" class="thm">
-					<h4>有限次元無中心半単純Lie代数のルート空間分解</h4>
-					<ul>
-						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝕂</mi></math> 上の有限次元<a href="#無中心単純Lie代数">無中心半単純Lie代数</a> <math><mi>𝔤</mi></math>であって，<a href="#極大トーラス">極大トーラス</a>かつ<a href="#トーラス">極大分裂トーラス</a> <math><mi>𝔥</mi></math> を持つもの．</li>
-						<li><math><mi>𝔥</mi></math> に関する <math><mi>𝔤</mi></math> の<a href="#ルート">ルート</a>の集合 <math><mi>𝛷</mi></math></li>
-						<li>
-							<math><mi>𝔤</mi></math> の<a href="#ルート">ルート空間分解</a>
-							<math>
-								<mi>𝔤</mi>
-								<mo>=</mo>
-								<mrow>
-									<munder intent=":largeop">
-										<mo>⨁</mo>
-										<mrow>
-											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-										</mrow>
-									</munder>
-									<mo>&af;</mo>
-									<msub>
-										<mi>𝔤</mi><mi>𝛼</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-					</ul>
-					<p>を与えると，以下が成り立つ：</p>
-					<ul>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mi>𝛼</mi>
-									<mo>∈</mo>
-									<mrow>
-										<mi>𝛷</mi><mo>∖</mo><mn>0</mn>
-									</mrow>
-								</mrow>
-							</math> に対し，
-							<math>
-								<mrow>
-									<mi>ad</mi>
+									<mi>𝛽</mi>
 									<mo>&af;</mo>
 									<mrow>
-										<mo>(</mo><mi>𝑥</mi><mo>)</mo>
+										<mo>(</mo>
+										<msub>
+											<mi>ℎ</mi><mi>𝛼</mi>
+										</msub>
+										<mo>)</mo>
 									</mrow>
 								</mrow>
 								<mo>∈</mo>
-								<mrow>
-									<mi>𝔤𝔩</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo><mi>𝔤</mi><mo>)</mo>
-									</mrow>
-								</mrow>
-							</math> は<a href="../../module/linear-algebra/index.html#冪零">冪零変換</a>．
-						</li>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mrow>
-										<mi>𝛼</mi><mo>,</mo><mi>𝛽</mi>
-									</mrow>
-									<mo>∈</mo>
-									<mrow>
-										<mi>𝛷</mi><mo>∖</mo><mn>0</mn>
-									</mrow>
-								</mrow>
-							</math> に対し，
-							<math>
-								<mrow>
-									<mi>𝛼</mi><mo>+</mo><mi>𝛽</mi>
-								</mrow>
-								<mo>≠</mo>
-								<mn>0</mn>
-							</math> ならば，<math><mi>𝜅</mi></math> について
-							<math>
-								<msub>
-									<mi>𝔤</mi><mi>𝛼</mi>
-								</msub>
-							</math>と
-							<math>
-								<msub>
-									<mi>𝔤</mi><mi>𝛽</mi>
-								</msub>
-							</math> は直交する：
-							<math>
-								<msub>
-									<mrow>
-										<mi>𝜅</mi><mo>|</mo>
-									</mrow>
-									<mrow>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-										<mo>⊗</mo>
-										<msub>
-											<mi>𝔤</mi><mi>𝛽</mi>
-										</msub>
-									</mrow>
-								</msub>
-								<mo>=</mo>
-								<mn>0</mn>
+								<mi>ℤ</mi>
 							</math>
 						</li>
 						<li>
-							<math><mi>𝜅</mi></math> に関する <math><msub><mi>𝔤</mi><mi>𝛼</mi></msub></math> の直交補空間は
 							<math>
-								<msup>
-									<msub>
-										<mi>𝔤</mi><mi>𝛼</mi>
-									</msub>
-									<mo>⊥</mo>
-								</msup>
-								<mo>=</mo>
+								<msub>
+									<mi>𝛷</mi><mi>+</mi>
+								</msub>
+								<mo>≔</mo>
 								<mrow>
-									<munder intent=":largeop">
-										<mo>⨁</mo>
+									<mo>{</mo>
+									<mrow>
 										<mrow>
-											<mi>𝛽</mi>
-											<mo>∈</mo>
-											<mrow>
-												<mi>𝛷</mi>
-												<mo>∖</mo>
-												<mrow>
-													<mo>{</mo>
-													<mrow>
-														<mo>−</mo><mi>𝛼</mi>
-													</mrow>
-													<mo>}</mo>
-												</mrow>
-											</mrow>
+											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
 										</mrow>
-									</munder>
-									<mo>&af;</mo>
-									<msub>
-										<mi>𝔤</mi><mi>𝛽</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-						<li>
-							<math>
-								<msub>
-									<mrow>
-										<mi>𝜅</mi><mo>|</mo>
-									</mrow>
-									<mrow>
-										<mi>𝔥</mi><mo>⊗</mo><mi>𝔥</mi>
-									</mrow>
-								</msub>
-							</math> は<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>．ゆえに，<a href="../../module/linear-algebra/index.html#線型同型">線型同型</a>
-							<math>
-								<mrow>
-									<mi>𝔥</mi>
-									<mo>→</mo>
-									<msup>
-										<mi>𝔥</mi><mo>∗</mo>
-									</msup>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mi>ℎ</mi>
-									<mo>↦</mo>
-									<mrow>
-										<mo>(</mo>
+										<mo>|</mo>
 										<mrow>
-											<mi>𝑥</mi>
-											<mo>↦</mo>
 											<mrow>
 												<mi>𝜅</mi>
 												<mo>&af;</mo>
 												<mrow>
 													<mo>(</mo>
 													<mrow>
-														<mi>ℎ</mi><mo>,</mo><mi>𝑥</mi>
+														<mi>𝛼</mi><mo>,</mo><mi>𝑣</mi>
 													</mrow>
 													<mo>)</mo>
 												</mrow>
 											</mrow>
+											<mo>&gt;</mo>
+											<mn>0</mn>
 										</mrow>
-										<mo>)</mo>
 									</mrow>
+									<mo>}</mo>
 								</mrow>
-							</math> が存在し，その逆写像を
-							<math>
+							</math> とすると，<math>
+								<msub>
+									<mi>𝛷</mi><mi>re</mi>
+								</msub>
+								<mo>=</mo>
 								<mrow>
-									<msup>
-										<mi>𝔥</mi><mo>∗</mo>
-									</msup>
-									<mo>→</mo>
-									<mi>𝔥</mi>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mi>𝛼</mi>
-									<mo>↦</mo>
 									<msub>
-										<mi>𝑡</mi><mi>𝛼</mi>
+										<mi>𝛷</mi><mi>+</mi>
+									</msub>
+									<mo>∪</mo>
+									<msub>
+										<mi>𝛷</mi><mi>−</mi>
 									</msub>
 								</mrow>
 							</math>
-							とすると，以下を満たす：
-							<math>
-								<mrow>
-									<mi>𝛼</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo><mi>-</mi><mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<msub>
-												<mi>𝑡</mi><mi>𝛼</mi>
-											</msub>
-											<mo>,</mo>
-											<mi>-</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-							</math>
-						</li>
 						<li>
-							<math>
-								<msup>
-									<mi>𝔥</mi><mo>∗</mo>
-								</msup>
-								<mo>=</mo>
-								<mrow>
-									<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-						</li>
-						<li><math><mo>∀</mo><mo>&af;</mo><mrow><mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi></mrow></math> に対し，<math><mrow><mo>−</mo><mi>𝛼</mi></mrow><mo>∈</mo><mi>𝛷</mi></math></li>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-							に対し，
-							<math>
-								<mrow>
-									<mo>[</mo>
-									<mrow>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-										<mo>,</mo>
-										<msub>
-											<mi>𝔤</mi>
-											<mrow>
-												<mo>−</mo><mi>𝛼</mi>
-											</mrow>
-										</msub>
-									</mrow>
-									<mo>]</mo>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mi>𝕂</mi>
-									<mo>&it;</mo>
-									<msub>
-										<mi>𝑡</mi><mi>𝛼</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-							に対し，
-							<math>
-								<mrow>
-									<mi>𝛼</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<msub>
-											<mi>𝑡</mi><mi>𝛼</mi>
-										</msub>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<msub>
-												<mi>𝑡</mi><mi>𝛼</mi>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝑡</mi><mi>𝛼</mi>
-											</msub>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>≠</mo>
-								<mn>0</mn>
-							</math>
-						</li>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-								</mrow>
-							</math>
-							および
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<msub>
-										<mi>𝑥</mi><mi>𝛼</mi>
-									</msub>
-									<mo>∈</mo>
-									<mrow>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-										<mo>∖</mo>
-										<mrow>
-											<mo>{</mo><mn>0</mn><mo>}</mo>
-										</mrow>
-									</mrow>
-								</mrow>
-							</math>
-							に対し，
 							<math>
 								<mo>∃</mo>
 								<mo>&af;</mo>
 								<mrow>
 									<msub>
-										<mi>𝑦</mi><mi>𝛼</mi>
-									</msub>
-									<mo>∈</mo>
-									<msub>
-										<mi>𝔤</mi>
 										<mrow>
-											<mo>−</mo><mi>𝛼</mi>
+											<mo>{</mo>
+											<msub>
+												<mi>𝛼</mi><mi>𝑖</mi>
+											</msub>
+											<mo>}</mo>
+										</mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
 										</mrow>
 									</msub>
+									<mo>⊆</mo>
+									<msub>
+										<mi>𝛷</mi><mi>+</mi>
+									</msub>
 								</mrow>
-							</math> となり，
+							</math> に対し，<math>
+								<msub>
+									<mi>𝛷</mi><mi>+</mi>
+								</msub>
+								<mo>⊂</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>⨁</mo>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<msub>
+											<mi>ℕ</mi><mn>0</mn>
+										</msub>
+										<mo>&it;</mo>
+										<msub>
+											<mi>𝛼</mi><mi>𝑖</mi>
+										</msub>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math><mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi></math> に対し，
 							<math>
 								<msub>
-									<mi>ℎ</mi><mi>𝛼</mi>
+									<mi>ℎ</mi><mi>𝑖</mi>	
 								</msub>
 								<mo>≔</mo>
 								<mrow>
-									<mo>[</mo>
-									<mrow>
+									<mfrac>
+										<mn>2</mn>
+										<mrow>
+											<mi>𝜅</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<msub>
+														<mi>𝑡</mi>
+														<msub>
+															<mi>𝛼</mi><mi>𝑖</mi>
+														</msub>
+													</msub>
+													<mo>,</mo>
+													<msub>
+														<mi>𝑡</mi>
+														<msub>
+															<mi>𝛼</mi><mi>𝑖</mi>
+														</msub>
+													</msub>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mfrac>
+									<mo>&it;</mo>
+									<msub>
+										<mi>𝑡</mi>
 										<msub>
-											<mi>𝑥</mi><mi>𝛼</mi>
+											<mi>𝛼</mi><mi>𝑖</mi>
 										</msub>
-										<mo>,</mo>
-										<msub>
-											<mi>𝑦</mi><mi>𝛼</mi>
-										</msub>
-									</mrow>
-									<mo>]</mo>
-								</mrow>
-								<mo>∈</mo>
-								<mi>𝔥</mi>
-							</math> とおき，これらを<a href="#2次元特殊線型Lie代数の標準基底"><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>,</mo><mi>𝕂</mi></mrow><mo>)</mo></mrow></math> の標準基底</a>へ写す写像
-							<math display="block">
-								<mrow>
-									<msub>
-										<mi>𝑥</mi><mi>𝛼</mi>
-									</msub>
-									<mo>↦</mo>
-									<msub>
-										<mi>ℎ</mi><mo>+</mo>
 									</msub>
 								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<msub>
-										<mi>𝑦</mi><mi>𝛼</mi>
-									</msub>
-									<mo>↦</mo>
-									<msub>
-										<mi>ℎ</mi><mo>−</mo>
-									</msub>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<msub>
-										<mi>ℎ</mi><mi>𝛼</mi>
-									</msub>
-									<mo>↦</mo>
-									<mi>ℎ</mi>
-								</mrow>
-							</math>
-							を線型に拡張した<a href="../../module/linear-algebra/index.html#線型写像">線型写像</a>
-							<math>
-								<mrow>
-									<mi>span</mi>
-									<mo>&af;</mo>
+							</math> とすると，<math>
+								<mi>𝐴</mi>
+								<mo>≔</mo>
+								<msub>
 									<mrow>
-										<mo>{</mo>
+										<mo>(</mo>
 										<mrow>
 											<msub>
-												<mi>𝑥</mi><mi>𝛼</mi>
+												<mi>𝛼</mi><mi>𝑗</mi>
 											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>ℎ</mi><mi>𝛼</mi>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝑦</mi><mi>𝛼</mi>
-											</msub>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><msub><mi>ℎ</mi><mi>𝑖</mi></msub><mo>)</mo>
+											</mrow>
 										</mrow>
-										<mo>}</mo>
+										<mo>)</mo>
 									</mrow>
-								</mrow>
-								<mo>→</mo>
-								<mrow>
-									<mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>,</mo><mi>𝕂</mi></mrow><mo>)</mo></mrow>
-								</mrow>
-							</math>
-							は<a href="#同型">Lie代数同型</a>．
+									<mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>,</mo><mi>𝑗</mi>
+										</mrow>
+										<mo>∈</mo>
+										<mi>𝑛</mi>
+									</mrow>
+								</msub>
+							</math> は<a href="#Cartan行列">Cartan行列</a>
 						</li>
 						<li>
 							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
+								<mo>(</mo>
 								<mrow>
-									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-								</mrow>
-							</math> に対し，
-							<math>
-								<mrow>
-									<mi>dim</mi>
-									<mo>&af;</mo>
+									<mi>𝔥</mi>
+									<mo>,</mo>
 									<msub>
-										<mi>𝔤</mi><mi>𝛼</mi>
+										<mrow>
+											<mo>{</mo>
+											<msub>
+												<mi>ℎ</mi><mi>𝑖</mi>
+											</msub>
+											<mo>}</mo>
+										</mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
+										</mrow>
+									</msub>
+									<mo>,</mo>
+									<msub>
+										<mrow>
+											<mo>{</mo>
+											<msub>
+												<mi>𝛼</mi><mi>𝑖</mi>
+											</msub>
+											<mo>}</mo>
+										</mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
+										</mrow>
 									</msub>
 								</mrow>
-								<mo>=</mo>
-								<mn>1</mn>
-							</math> となる．
+								<mo>)</mo>
+							</math> は <math><mi>𝐴</mi></math> に関する<a href="#基本ルートデータ">基本ルートデータ</a>．
+						</li>
+					</ul>
+				</article>
+				<article class="proof">
+					<h4>証明</h4>
+					<ul>
+						<li>
+							<math>
+								<mrow>
+									<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
+								</mrow>
+								<mo>≔</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>⋃</mo>
+										<mrow>
+											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>ker</mi><mo>&af;</mo><mi>𝛼</mi>
+									</mrow>
+								</mrow>
+							</math> とする．
+						</li>
+						<li>
+							<math>
+								<mrow>
+									<mi>𝑙</mi>
+									<mo>≔</mo>
+									<mrow>
+										<mi>dim</mi><mo>&af;</mo><mi>𝔥</mi>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mi>𝑟</mi>
+									<mo>=</mo>
+									<mrow>
+										<mi>dim</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> とすると，<math><mi>𝔤</mi></math> が<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>なので．<math><mi>𝑙</mi><mo>,</mo><mi>𝑟</mi></math> は有限．<math>
+								<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
+							</math> の<a href="../../module/linear-algebra/index.html#基底">基底</a> <math>
+								<msub>
+									<mrow>
+										<mo>{</mo>
+										<msup>
+											<mi>𝜀</mi><mi>𝑖</mi>
+										</msup>
+										<mo>}</mo>
+									</mrow>
+									<mrow>
+										<mi>𝑖</mi><mo>∈</mo><mi>𝑟</mi>
+									</mrow>
+								</msub>
+							</math> を固定し，<math><mi>𝔥</mi></math> の基底を <math>
+								<msub>
+									<mrow>
+										<mo>{</mo>
+										<msup>
+											<mi>𝜀</mi><mi>𝑖</mi>
+										</msup>
+										<mo>}</mo>
+									</mrow>
+									<mrow>
+										<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+									</mrow>
+								</msub>
+							</math> となるように取る．
 						</li>
 					</ul>
 				</article>
 				<article id="有限次元無中心単純Lie代数の分類" class="thm">
 					<h4>有限次元無中心単純Lie代数の分類</h4>
-					<p>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math> を与えると，任意の <math><mi>𝕂</mi></math> 上の有限次元<a href="#無中心単純Lie代数">無中心半単純Lie代数</a>であって<a href="#トーラス">極大トーラス</a>かつ<a href="#トーラス">極大分裂トーラス</a>となるもの <math><mi>𝔥</mi></math> を持つものに対し，<a href="#対称化可能Cartan行列">対称化可能Cartan行列</a> <math><mi>𝐴</mi></math> が存在し，<math><mi>𝐴</mi></math> に対する<a href="#Kac-Moody代数">Kac-Moody代数</a>と<a href="#同型">Lie代数同型</a>．</p>
+					<ul>
+						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math> を与えると，任意の <math><mi>𝕂</mi></math> 上の有限次元<a href="#無中心単純Lie代数">無中心半単純Lie代数</a>であって<a href="#トーラス">極大トーラス</a>が<a href="#トーラス">極大分裂トーラス</a>となるものに対し，（<a href="#対称化可能Cartan行列">対称化可能</a>）<a href="#Cartan行列">Cartan行列</a> <math><mi>𝐴</mi></math> が存在し，<math><mi>𝐴</mi></math> に関する<a href="#Kac-Moody代数">Kac-Moody代数</a>と<a href="#同型">Lie代数同型</a>．</li>
+						<li>標数 <math><mn>0</mn></math> の代数閉体 <math><mi>𝕂</mi></math> を与えると，任意の <math><mi>𝕂</mi></math> 上の有限次元<a href="#無中心単純Lie代数">無中心半単純Lie代数</a>に対し，（<a href="#対称化可能Cartan行列">対称化可能</a>）<a href="#Cartan行列">Cartan行列</a> <math><mi>𝐴</mi></math> が存在し，<math><mi>𝐴</mi></math> に関する<a href="#Kac-Moody代数">Kac-Moody代数</a>と<a href="#同型">Lie代数同型</a>．</li>
+					</ul>
 				</article>
 				<article class="proof">
 					<h4>証明</h4>
-					<p>後者の主張は，<a href="#有限次元Kac-Moody代数">有限次元Kac-Moody代数</a>の条件の一つより明らか．前者を示す．</p>
-					<p class="future-work">
-					</p>
+					<p><a href="#極大トーラスが極大分裂トーラスとなる有限次元無中心半単純Lie代数の性質">極大トーラスが極大分裂トーラスとなる有限次元無中心半単純Lie代数の性質</a>より，<a href="#基本ルートデータ">基本ルートデータ</a>を持ち，<a href="#Chevalley関係式">Chevalley関係式</a>と<a href="#Serre関係式">Serre関係式</a>を満たすので，<a href="#Kac-Moody代数">Kac-Moody代数</a>と<a href="#同型">同型</a>となる．一般に，<a href="#有限次元Kac-Moody代数">有限次元Kac-Moody代数のCartan行列は対称化可能</a>．</p>
 				</article>
 				<p class="future-work">それぞれの <a href="#X型Cartan行列"><math><msub><mi>𝑋</mi><mi>𝑙</mi></msub></math> 型Cartan行列</a> に対する<a href="#Kac-Moody代数">Kac-Moody代数</a>の詳細は，専用のページを設ける（予定）</p>
 				<table>
