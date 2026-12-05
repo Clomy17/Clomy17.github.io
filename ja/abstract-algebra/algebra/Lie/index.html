@@ -17394,28 +17394,17 @@
 										<msub>
 											<mi>𝔤</mi>
 											<mrow>
-												<mi>𝜆</mi><mo>=</mo><mn>0</mn>
+												<mn>0</mn>
+												<mo>∈</mo>
+												<msup>
+													<msub>
+														<mi>𝔤</mi><mn>0</mn>
+													</msub>
+													<mo>∗</mo>
+												</msup>
 											</mrow>
 										</msub>
 										<mo>=</mo>
-										<mrow>
-											<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
-										</mrow>
-									</math> は <math><msub><mi>𝔤</mi><mn>0</mn></msub></math> の<a href="#中心">中心化Lie代数</a> <math>
-										<mrow>
-											<msub>
-												<mi>𝑍</mi><mi>𝔤</mi>
-											</msub>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo>
-												<msub>
-													<mi>𝔤</mi><mn>0</mn>
-												</msub>
-												<mo>)</mo>
-											</mrow>
-										</mrow>
-										<mo>≔</mo>
 										<mrow>
 											<mi>ker</mi>
 											<mo>&af;</mo>
@@ -17431,6 +17420,18 @@
 												<mo>)</mo>
 											</mrow>
 										</mrow>
+									</math> は <math><msub><mi>𝔤</mi><mn>0</mn></msub></math> の<a href="#中心">中心化Lie代数</a> <math>
+										<msub>
+											<mi>𝑍</mi><mi>𝔤</mi>
+										</msub>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>)</mo>
+										</mrow>
 									</math> に等しい．
 								</li>
 								<li>
@@ -17442,34 +17443,42 @@
 										<msub>
 											<mi>𝔤</mi>
 											<mrow>
-												<mi>𝜆</mi><mo>=</mo><mn>0</mn>
+												<mn>0</mn>
+												<mo>∈</mo>
+												<msup>
+													<msub>
+														<mi>𝔤</mi><mn>0</mn>
+													</msub>
+													<mo>∗</mo>
+												</msup>
 											</mrow>
 										</msub>
 									</math>
 								</li>
 								<li>
-									以下は同値：
-									<ul>
-										<li>
-											<math>
-												<msub>
-													<mi>𝔤</mi><mn>0</mn>
-												</msub>
-												<mo>=</mo>
-												<msub>
-													<mi>𝔤</mi>
-													<mrow>
-														<mi>𝜆</mi><mo>=</mo><mn>0</mn>
-													</mrow>
-												</msub>
-											</math>
-										</li>
-										<li><math><msub><mi>𝔤</mi><mn>0</mn></msub></math> の<a href="#中心">中心化Lie代数</a>は自分自身</li>
-									</ul>
-									特に，このとき <math><msub><mi>𝔤</mi><mn>0</mn></msub></math> は<a href="#トーラス">極大分裂トーラス</a>かつ<a href="#トーラス">極大トーラス</a>
+									<math>
+										<msub>
+											<mi>𝔤</mi><mn>0</mn>
+										</msub>
+										<mo>=</mo>
+										<msub>
+											<mi>𝔤</mi>
+											<mrow>
+												<mn>0</mn>
+												<mo>∈</mo>
+												<msup>
+													<msub>
+														<mi>𝔤</mi><mn>0</mn>
+													</msub>
+													<mo>∗</mo>
+												</msup>
+											</mrow>
+										</msub>
+									</math> ならば，<math><msub><mi>𝔤</mi><mn>0</mn></msub></math> は<a href="#トーラス">極大分裂トーラス</a>かつ<a href="#トーラス">極大トーラス</a>
 								</li>
 							</ul>
 						</li>
+						<li><math><mi>ker</mi><mo>&af;</mo><mi>𝛷</mi></math> は <math><mi>𝔤</mi></math> の<a href="#可換">可換</a><a href="#イデアル">イデアル</a>．</li>
 						<li>
 							任意の <math><mi>𝔤</mi></math> の<a href="#イデアル">イデアル</a> に対し，<a href="#商Lie代数">商Lie代数</a> <math><mi>𝔤</mi><mo>∕</mo><mi>𝔦</mi></math> は
 							<math>
@@ -17645,24 +17654,18 @@
 						</li>
 					</ul>
 				</article>
+				<article class="proof">
+					<h4>証明</h4>
+					<ul>
+						<li>
+							<ul>
+								<li><a href="#中心">中心化Lie代数の定義</a>の一つ．</li>
+								<li><a href="#可換">可換Lie代数の定義（の一つ）</a>より自明．</li>
+								<li><a href="#中心">中心化Lie代数の定義</a>と，<a href="#分裂トーラスはトーラス">極大トーラスがトーラスで，トーラスが可換であること</a>より自明．</li>
+							</ul>
+						</li>
+						<li>
 							<math>
-								<mrow>
-									<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
-								</mrow>
-								<mo>≔</mo>
-								<mrow>
-									<munder intent=":largeop">
-										<mo>⋃</mo>
-										<mrow>
-											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-										</mrow>
-									</munder>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>ker</mi><mo>&af;</mo><mi>𝛼</mi>
-									</mrow>
-								</mrow>
-							</math> とすると，<math>
 								<mrow>
 									<mo>[</mo>
 									<mrow>
@@ -17674,18 +17677,48 @@
 									</mrow>
 									<mo>]</mo>
 								</mrow>
+								<mo>⊆</mo>
+								<mrow>
+									<mrow>
+										<mo>[</mo>
+										<mrow>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+										</mrow>
+										<mo>]</mo>
+									</mrow>
+									<mo>+</mo>
+									<mrow>
+										<munder intent=":largeop">
+											<mo>⨁</mo>
+											<mrow>
+												<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
+											</mrow>
+										</munder>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>[</mo>
+											<mrow>
+												<mrow>
+													<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
+												</mrow>
+												<mo>,</mo>
+												<msub>
+													<mi>𝔤</mi><mi>𝛼</mi>
+												</msub>
+											</mrow>
+											<mo>]</mo>
+										</mrow>
+									</mrow>
+								</mrow>
 								<mo>=</mo>
 								<mn>0</mn>
 							</math>
-				<article class="proof">
-					<h4>証明</h4>
-					<ul>
-						<li>
-							<ul>
-								<li><a href="#中心">中心化Lie代数の定義</a>より明らか．</li>
-								<li><a href="#可換">可換Lie代数の定義（の一つ）</a>より自明．</li>
-								<li><a href="#中心">中心化Lie代数の定義</a>と，<a href="#分裂トーラスはトーラス">極大トーラスがトーラスで，トーラスが可換であること</a>より自明．</li>
-							</ul>
 						</li>
 						<li>いろいろな定義より自明．</li>
 						<li>
@@ -47649,7 +47682,7 @@
 					<h4>極大トーラスが極大分裂トーラスとなる有限次元無中心半単純Lie代数の性質</h4>
 					<ul>
 						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝕂</mi></math> 上の<a href="#有限次元無中心半単純Lie代数">有限次元無中心半単純Lie代数</a> <math><mi>𝔤</mi></math> であって，<a href="#極大トーラス">極大トーラス</a>かつ<a href="#トーラス">極大分裂トーラス</a> <math><mi>𝔥</mi></math> を持つもの．</li>
+						<li><math><mi>𝕂</mi></math> 上の<a href="#有限次元無中心半単純Lie代数">有限次元無中心半単純Lie代数</a> <math><mi>𝔤</mi></math> であって，<a href="#トーラス">極大トーラス</a>かつ<a href="#トーラス">極大分裂トーラス</a> <math><mi>𝔥</mi></math> を持つもの．</li>
 						<li><math><mi>𝔥</mi></math> に関する <math><mi>𝔤</mi></math> の<a href="#ルート">ルート</a>の集合 <math><mi>𝛷</mi></math></li>
 						<li>
 							<math>
@@ -48014,79 +48047,198 @@
 					<h4>証明</h4>
 					<ul>
 						<li>
-							<math>
+							<a href="#ルートの性質"><math><mi>ker</mi><mo>&af;</mo><mi>𝛷</mi></math> は <math><mi>𝔤</mi></math> の可換イデアル</a>だが，<math><mi>𝔤</mi></math> は<a href="#無中心">無中心</a>なので，<math>
 								<mrow>
 									<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
 								</mrow>
-								<mo>≔</mo>
+								<mo>=</mo>
+								<mn>0</mn>
+							</math> より，<math>
 								<mrow>
-									<munder intent=":largeop">
-										<mo>⋃</mo>
-										<mrow>
-											<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
-										</mrow>
-									</munder>
-									<mo>&af;</mo>
+									<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
+								</mrow>
+								<mo>≃</mo>
+								<mrow>
+									<mi>𝔥</mi>
+									<mo>∕</mo>
 									<mrow>
-										<mi>ker</mi><mo>&af;</mo><mi>𝛼</mi>
+										<mi>ker</mi><mo>&af;</mo><mi>𝛷</mi>
 									</mrow>
 								</mrow>
-							</math> とする．
+								<mo>=</mo>
+								<mi>𝔥</mi>
+								<mo>≃</mo>
+								<msup>
+									<mi>𝔥</mi><mo>∗</mo>
+								</msup>
+							</math>
 						</li>
 						<li>
-							<math>
+							<a href="#Killing形式">Killing形式</a>は定義より<a href="#跡形式">跡形式</a>であり<a href="#不変形式">不変形式</a>なので，<math>
 								<mrow>
-									<mi>𝑙</mi>
-									<mo>≔</mo>
+									<mo>∀</mo>
+									<mo>&af;</mo>
 									<mrow>
-										<mi>dim</mi><mo>&af;</mo><mi>𝔥</mi>
+										<mi>ℎ</mi><mo>∈</mo><mi>𝔥</mi>
 									</mrow>
 								</mrow>
 								<mo>,</mo>
 								<mrow>
-									<mi>𝑟</mi>
+									<mn>0</mn>
 									<mo>=</mo>
 									<mrow>
-										<mi>dim</mi>
+										<mrow>
+											<mi>𝜅</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<mo>[</mo>
+														<mrow>
+															<mi>ℎ</mi><mo>,</mo><mi>𝑥</mi>
+														</mrow>
+														<mo>]</mo>
+													</mrow>
+													<mo>,</mo>
+													<mi>𝑦</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mi>𝜅</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑥</mi>
+													<mo>,</mo>
+													<mrow>
+														<mo>[</mo>
+														<mrow>
+															<mi>ℎ</mi><mo>,</mo><mi>𝑦</mi>
+														</mrow>
+														<mo>]</mo>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mrow>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝛼</mi><mo>+</mo><mi>𝛽</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>&it;</mo>
+										<mrow>
+											<mi>𝜅</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> より <math>
+								<mrow>
+									<mrow>
+										<mi>𝜅</mi>
 										<mo>&af;</mo>
 										<mrow>
 											<mo>(</mo>
 											<mrow>
-												<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
+												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
 											</mrow>
 											<mo>)</mo>
 										</mrow>
 									</mrow>
+									<mo>≠</mo>
+									<mn>0</mn>
 								</mrow>
-							</math> とすると，<math><mi>𝔤</mi></math> が<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>なので．<math><mi>𝑙</mi><mo>,</mo><mi>𝑟</mi></math> は有限．<math>
-								<mi>span</mi><mo>&af;</mo><mi>𝛷</mi>
-							</math> の<a href="../../module/linear-algebra/index.html#基底">基底</a> <math>
-								<msub>
+								<mo>⇔</mo>
+								<mrow>
 									<mrow>
-										<mo>{</mo>
-										<msup>
-											<mi>𝜀</mi><mi>𝑖</mi>
-										</msup>
-										<mo>}</mo>
+										<mi>𝛼</mi><mo>+</mo><mi>𝛽</mi>
 									</mrow>
+									<mo>=</mo>
+									<mn>0</mn>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
+								</mrow>
+							</math> に対し，<math>
+								<mrow>
+									<mi>𝜅</mi>
+									<mo>&af;</mo>
 									<mrow>
-										<mi>𝑖</mi><mo>∈</mo><mi>𝑟</mi>
+										<mo>(</mo>
+										<mrow>
+											<msub>
+												<mi>𝔤</mi><mi>𝛼</mi>
+											</msub>
+											<mo>,</mo>
+											<mi>𝔤</mi>
+										</mrow>
+										<mo>)</mo>
 									</mrow>
-								</msub>
-							</math> を固定し，<math><mi>𝔥</mi></math> の基底を <math>
-								<msub>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mi>𝜅</mi>
+									<mo>&af;</mo>
 									<mrow>
-										<mo>{</mo>
-										<msup>
-											<mi>𝜀</mi><mi>𝑖</mi>
-										</msup>
-										<mo>}</mo>
+										<mo>(</mo>
+										<mrow>
+											<msub>
+												<mi>𝔤</mi><mi>𝛼</mi>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi>
+												<mrow>
+													<mo>−</mo><mi>𝛼</mi>
+												</mrow>
+											</msub>
+										</mrow>
+										<mo>)</mo>
 									</mrow>
+								</mrow>
+							</math> だが，<a href="#有限次元無中心半単純Lie代数">Killing形式は非退化</a>なので，<math>
+								<mrow>
+									<mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi>
+								</mrow>
+								<mo>⇔</mo>
+								<mrow>
 									<mrow>
-										<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+										<mo>−</mo><mi>𝛼</mi>
 									</mrow>
-								</msub>
-							</math> となるように取る．
+									<mo>∈</mo>
+									<mi>𝛷</mi>
+								</mrow>
+							</math>
 						</li>
 					</ul>
 				</article>
