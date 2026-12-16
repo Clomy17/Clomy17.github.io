@@ -6,6 +6,27 @@
 		<meta charset="utf-8"/>
 		<meta name="description" content="特殊線型（A型）Lie代数とその量子化包絡代数"/>
 		<title>特殊線型（A型）Lie代数</title>
+		<style>
+			g.weight-integral:not(:has(circle:hover)) {
+				text {
+					display: none;
+					pointer-events: none;
+				}
+			}
+			g.weight-integral:has(circle:hover) {
+				circle {
+					opacity: 0.125;
+				}
+				> g:not(:has(circle:hover)) {
+					text {
+						display: none;
+					}
+				}
+			}
+			g.root:has(~ g.weight-integral circle:hover) {
+				opacity: 0.125;
+			}
+		</style>
 	</head>
 	<body><main>
 		<h1>特殊線型（A型）Lie代数</h1>
@@ -166,7 +187,6 @@
 					<h4>特殊線型Lie代数の構造</h4>
 					<ul>
 						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><a href="../../module/linear-algebra/index.html#有限次元">有限次元</a> <a href="../../module/linear-algebra/index.html#線型空間"><math><mi>𝕂</mi></math>-線型空間</a> <math><mi>𝑉</mi></math></li>
 						<li><math><mrow><mi>𝑙</mi><mo>∈</mo><mi>ℕ</mi></math></li>
 						<li>
 							<a href="#特殊線型Lie代数">特殊線型Lie代数</a> <math>
@@ -236,13 +256,12 @@
 								<mo>&af;</mo>
 								<mrow>
 									<mo>(</mo>
-									<mrow>
+									<msup>
+										<mi>𝕂</mi>
 										<mrow>
 											<mi>𝑙</mi><mo>+</mo><mn>1</mn>
 										</mrow>
-										<mo>,</mo>
-										<mi>𝕂</mi>
-									</mrow>
+									</msup>
 									<mo>)</mo>
 								</mrow>
 							</mrow>
@@ -365,21 +384,7 @@
 				<p>を与えると，以下が成り立つ：</p>
 				<ul>
 					<li>
-						<math>
-							<mi>𝔰𝔩</mi>
-							<mo>&af;</mo>
-							<mrow>
-								<mo>(</mo>
-								<mrow>
-									<mrow>
-										<mi>𝑙</mi><mo>+</mo><mn>1</mn>
-									</mrow>
-									<mo>,</mo>
-									<mi>𝕂</mi>
-								</mrow>
-								<mo>)</mo>
-							</mrow>
-						</math> は <math><mi>𝑙</mi><mo>&it;</mo><mrow><mo>(</mo><mrow><mi>𝑙</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo></mrow></math> <a href="../../module/linear-algebra/index.html#基底">次元</a>
+						<math><mi>𝔤</mi></math> は <math><mi>𝑙</mi><mo>&it;</mo><mrow><mo>(</mo><mrow><mi>𝑙</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo></mrow></math> <a href="../../module/linear-algebra/index.html#基底">次元</a>
 					</li>
 					<li>
 						<math>
@@ -406,390 +411,361 @@
 		</section>
 		<section>
 			<h2><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math></h2>
-			<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
-				<defs>
-					<marker id="鏃-A2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-						<path d="M0 0L4 2L0 4Z" fill="#fff" />
-					</marker>
-				</defs>
-				<path class="fundamental-domain" d="M192 192L384 81.15V0H192Z" fill="#444" />
-				<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
-					<g class="root-simple">
-						<line x1="192" y1="192" x2="320" y2="192" />
-						<line x1="192" y1="192" x2="128" y2="81.15" />
+			<figure>
+				<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
+					<defs>
+						<marker id="鏃-A2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+							<path d="M0 0L4 2L0 4Z" fill="#fff" />
+						</marker>
+					</defs>
+					<path class="fundamental-domain" d="M192 192L384 81.15V0H192Z" fill="#444" />
+					<g class="root">
+						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
+							<g class="root-simple">
+								<line x1="192" y1="192" x2="320" y2="192" />
+								<line x1="192" y1="192" x2="128" y2="81.15" />
+							</g>
+							<line x1="192" y1="192" x2="256" y2="81.15" />
+						</g>
+						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
+							<line x1="192" y1="192" x2="64" y2="192" />
+							<line x1="192" y1="192" x2="256" y2="302.85" />
+							<line x1="192" y1="192" x2="128" y2="302.85" />
+						</g>
 					</g>
-					<line x1="192" y1="192" x2="256" y2="81.15" />
-				</g>
-				<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
-					<line x1="192" y1="192" x2="64" y2="192" />
-					<line x1="192" y1="192" x2="256" y2="302.85" />
-					<line x1="192" y1="192" x2="128" y2="302.85" />
-				</g>
-				<g class="vertex" fill="#eee">
-					<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="128" y="81.15" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-					<foreignObject x="256" y="155.05" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="118.1" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-				</g>
-				<g class="weight-integral" fill="#eee">
-					<circle cx="192" cy="192" r="6" />
-					<g fill="#F00">
-						<circle class="weight-fundamental" cx="256" cy="155.05" r="6" />
-						<circle cx="128" cy="155.05" r="6" />
-						<circle cx="192" cy="265.9" r="6" />
+					<g class="vertex" fill="#eee">
+						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="128" y="81.15" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+						<foreignObject x="256" y="155.05" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="192" y="118.1" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
 					</g>
-					<g fill="#B00">
-						<circle cx="320" cy="118.1" r="6" />
-						<circle cx="64" cy="118.1" r="6" />
-						<circle cx="192" cy="339.8" r="6" />
+					<g class="weight-integral" fill="#eee">
+						<g>
+							<g><text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text></g>
+							<g><circle cx="192" cy="192" r="6" /></g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="155.05">1</text>
+								<text x="128" y="155.05">1</text>
+								<text x="192" y="265.9">1</text>
+							</g>
+							<g fill="#F00">
+								<circle class="weight-fundamental" cx="256" cy="155.05" r="6" />
+								<circle cx="128" cy="155.05" r="6" />
+								<circle cx="192" cy="265.9" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="118.1">1</text>
+								<text x="128" y="228.95">1</text>
+								<text x="256" y="228.95">1</text>
+							</g>
+							<g fill="#0F0">
+								<circle class="weight-fundamental" cx="192" cy="118.1" r="6" />
+								<circle cx="128" cy="228.95" r="6" />
+								<circle cx="256" cy="228.95" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="118.1">1</text>
+								<text x="64" y="118.1">1</text>
+								<text x="192" y="339.8">1</text>
+								<text x="192" y="118.1">1</text>
+								<text x="128" y="228.95">1</text>
+								<text x="256" y="228.95">1</text>
+							</g>
+							<g fill="#B00">
+								<circle cx="320" cy="118.1" r="6" />
+								<circle cx="64" cy="118.1" r="6" />
+								<circle cx="192" cy="339.8" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="81.15">1</text>
+								<text x="128" y="81.15">1</text>
+								<text x="64" y="192">1</text>
+								<text x="128" y="302.85">1</text>
+								<text x="256" y="302.85">1</text>
+								<text x="320" y="192">1</text>
+								<text x="192" y="192">2</text>
+							</g>
+							<g fill="#FF0">
+								<circle cx="256" cy="81.15" r="6" />
+								<circle cx="128" cy="81.15" r="6" />
+								<circle cx="64" cy="192" r="6" />
+								<circle cx="128" cy="302.85" r="6" />
+								<circle cx="256" cy="302.85" r="6" />
+								<circle cx="320" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="44.2">1</text>
+								<text x="64" y="265.9">1</text>
+								<text x="320" y="265.9">1</text>
+								<text x="256" y="155.05">1</text>
+								<text x="128" y="155.05">1</text>
+								<text x="192" y="265.9">1</text>
+							</g>
+							<g fill="#0B0">
+								<circle cx="192" cy="44.2" r="6" />
+								<circle cx="64" cy="265.9" r="6" />
+								<circle cx="320" cy="265.9" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="81.15">1</text>
+								<text x="0" y="81.15">1</text>
+								<text x="256" y="81.15">1</text>
+								<text x="128" y="81.15">1</text>
+								<text x="64" y="192">1</text>
+								<text x="128" y="302.85">1</text>
+								<text x="256" y="302.85">1</text>
+								<text x="320" y="192">1</text>
+								<text x="192" y="192">1</text>
+							</g>
+							<g fill="#800">
+								<circle cx="384" cy="81.15" r="6" />
+								<circle cx="0" cy="81.15" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="0" y="302.85">1</text>
+								<text x="384" y="302.85">1</text>
+								<text x="256" y="81.15">1</text>
+								<text x="128" y="81.15">1</text>
+								<text x="64" y="192">1</text>
+								<text x="128" y="302.85">1</text>
+								<text x="256" y="302.85">1</text>
+								<text x="320" y="192">1</text>
+								<text x="192" y="192">1</text>
+							</g>
+							<g fill="#080">
+								<circle cx="0" cy="302.85" r="6" />
+								<circle cx="384" cy="302.85" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="44.2">1</text>
+								<text x="64" y="44.2">1</text>
+								<text x="0" y="155.05">1</text>
+								<text x="128" y="376.75">1</text>
+								<text x="256" y="376.75">1</text>
+								<text x="384" y="155.05">1</text>
+								<text x="192" y="44.2">1</text>
+								<text x="64" y="265.9">1</text>
+								<text x="320" y="265.9">1</text>
+								<text x="256" y="155.05">2</text>
+								<text x="128" y="155.05">2</text>
+								<text x="192" y="265.9">2</text>
+							</g>
+							<g fill="#BF0">
+								<circle cx="320" cy="44.2" r="6" />
+								<circle cx="64" cy="44.2" r="6" />
+								<circle cx="0" cy="155.05" r="6" />
+								<circle cx="128" cy="376.75" r="6" />
+								<circle cx="256" cy="376.75" r="6" />
+								<circle cx="384" cy="155.05" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="7.25">1</text>
+								<text x="128" y="7.25">1</text>
+								<text x="0" y="228.95">1</text>
+								<text x="64" y="339.8">1</text>
+								<text x="320" y="339.8">1</text>
+								<text x="384" y="228.95">1</text>
+								<text x="320" y="118.1">1</text>
+								<text x="64" y="118.1">1</text>
+								<text x="192" y="339.8">1</text>
+								<text x="192" y="118.1">2</text>
+								<text x="128" y="228.95">2</text>
+								<text x="256" y="228.95">2</text>
+							</g>
+							<g fill="#BF0">
+								<circle cx="256" cy="7.25" r="6" />
+								<circle cx="128" cy="7.25" r="6" />
+								<circle cx="0" cy="228.95" r="6" />
+								<circle cx="64" cy="339.8" r="6" />
+								<circle cx="320" cy="339.8" r="6" />
+								<circle cx="384" cy="228.95" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="7.25">1</text>
+								<text x="0" y="7.25">1</text>
+								<text x="256" y="7.25">1</text>
+								<text x="128" y="7.25">1</text>
+								<text x="0" y="228.95">1</text>
+								<text x="64" y="339.8">1</text>
+								<text x="320" y="339.8">1</text>
+								<text x="384" y="228.95">1</text>
+								<text x="320" y="118.1">2</text>
+								<text x="64" y="118.1">2</text>
+								<text x="192" y="339.8">2</text>
+								<text x="192" y="118.1">2</text>
+								<text x="128" y="228.95">2</text>
+								<text x="256" y="228.95">2</text>
+							</g>
+							<g fill="#8F0">
+								<circle cx="384" cy="7.25" r="6" />
+								<circle cx="0" cy="7.25" r="6" />
+								<circle cx="0" cy="376.75" r="6" />
+								<circle cx="384" cy="376.75" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="0" y="376.75">1</text>
+								<text x="384" y="376.75">1</text>
+								<text x="320" y="44.2">1</text>
+								<text x="64" y="44.2">1</text>
+								<text x="0" y="155.05">1</text>
+								<text x="128" y="376.75">1</text>
+								<text x="256" y="376.75">1</text>
+								<text x="384" y="155.05">1</text>
+								<text x="192" y="44.2">2</text>
+								<text x="64" y="265.9">2</text>
+								<text x="320" y="265.9">2</text>
+								<text x="256" y="155.05">2</text>
+								<text x="128" y="155.05">2</text>
+								<text x="192" y="265.9">2</text>
+							</g>
+							<g fill="#F80">
+								<circle cx="0" cy="376.75" r="6" />
+								<circle cx="384" cy="376.75" r="6" />
+							</g>
+						</g>
 					</g>
-					<g fill="#800">
-						<circle cx="384" cy="81.15" r="6" />
-						<circle cx="0" cy="81.15" r="6" />
-					</g>
-					<g fill="#0F0">
-						<circle class="weight-fundamental" cx="192" cy="118.1" r="6" />
-						<circle cx="128" cy="228.95" r="6" />
-						<circle cx="256" cy="228.95" r="6" />
-					</g>
-					<g fill="#0B0">
-						<circle cx="192" cy="44.2" r="6" />
-						<circle cx="64" cy="265.9" r="6" />
-						<circle cx="320" cy="265.9" r="6" />
-					</g>
-					<g fill="#0B0">
-						<circle cx="0" cy="302.85" r="6" />
-						<circle cx="384" cy="302.85" r="6" />
-					</g>
-					<g fill="#FF0">
-						<circle cx="256" cy="81.15" r="6" />
-						<circle cx="128" cy="81.15" r="6" />
-						<circle cx="64" cy="192" r="6" />
-						<circle cx="128" cy="302.85" r="6" />
-						<circle cx="256" cy="302.85" r="6" />
-						<circle cx="320" cy="192" r="6" />
-					</g>
-					<g fill="#BF0">
-						<circle cx="320" cy="44.2" r="6" />
-						<circle cx="64" cy="44.2" r="6" />
-						<circle cx="0" cy="228.95" r="6" />
-						<circle cx="128" cy="376.75" r="6" />
-						<circle cx="256" cy="376.75" r="6" />
-						<circle cx="384" cy="155.05" r="6" />
-					</g>
-					<g fill="#BF0">
-						<circle cx="256" cy="7.25" r="6" />
-						<circle cx="128" cy="7.25" r="6" />
-						<circle cx="0" cy="155.05" r="6" />
-						<circle cx="64" cy="339.8" r="6" />
-						<circle cx="320" cy="339.8" r="6" />
-						<circle cx="384" cy="228.95" r="6" />
-					</g>
-					<g fill="#8F0">
-						<circle cx="384" cy="7.25" r="6" />
-						<circle cx="0" cy="7.25" r="6" />
-						<circle cx="0" cy="376.75" r="6" />
-						<circle cx="384" cy="376.75" r="6" />
-					</g>
-				</g>
-			</svg>
+				</svg>
+				<figcaption><math><msub><mi>𝐴</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．領域外にある場合もあるので注意．</figcaption>
+			</figure>
 		</section>
 		<section>
 			<h2>後で移す</h2>
-			<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
-				<defs>
-					<marker id="鏃-C2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-						<path d="M0 0L4 2L0 4Z" fill="#fff" />
-					</marker>
-				</defs>
-				<path class="fundamental-domain" d="M192 192L384 0H192Z" fill="#444" />
-				<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-C2)">
-					<g class="root-simple">
-						<line x1="192" y1="192" x2="320" y2="192" />
-						<line x1="192" y1="192" x2="128" y2="128" />
+			<figure>
+				<svg viewBox="0 0 384 443.4" width="384" role="img" aria-label="alt">
+					<defs>
+						<marker id="鏃-G2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+							<path d="M0 0L4 2L0 4Z" fill="#fff" />
+						</marker>
+					</defs>
+					<path class="fundamental-domain" d="M192 221.7L320 0H192Z" fill="#444" />
+					<g class="root">
+						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
+							<g class="root-simple">
+								<line x1="192" y1="221.7" x2="320" y2="221.7" />
+								<line x1="192" y1="221.7" x2="0" y2="110.85" />
+							</g>
+							<line x1="192" y1="221.7" x2="128" y2="110.85" />
+							<line x1="192" y1="221.7" x2="256" y2="110.85" />
+							<line x1="192" y1="221.7" x2="384" y2="110.85" />
+							<line x1="192" y1="221.7" x2="192" y2="0" />
+						</g>
+						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
+							<line x1="192" y1="221.7" x2="64" y2="221.7" />
+							<line x1="192" y1="221.7" x2="384" y2="332.55" />
+							<line x1="192" y1="221.7" x2="256" y2="332.55" />
+							<line x1="192" y1="221.7" x2="128" y2="332.55" />
+							<line x1="192" y1="221.7" x2="0" y2="332.55" />
+							<line x1="192" y1="221.7" x2="192" y2="443.4" />
+						</g>
 					</g>
-					<line x1="192" y1="192" x2="192" y2="64" />
-					<line x1="192" y1="192" x2="256" y2="128" />
-				</g>
-				<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-C2)">
-					<line x1="192" y1="192" x2="64" y2="192" />
-					<line x1="192" y1="192" x2="256" y2="256" />
-					<line x1="192" y1="192" x2="192" y2="320" />
-					<line x1="192" y1="192" x2="128" y2="256" />
-				</g>
-				<g class="vertex" fill="#eee">
-					<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="128" y="128" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-					<foreignObject x="256" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="64" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-				</g>
-				<g class="weight-integral" fill="#eee">
-					<circle cx="192" cy="192" r="6" />
-					<g fill="#F00">
-						<circle class="weight-fundamental" cx="256" cy="128" r="6" />
-						<circle cx="128" cy="256" r="6" />
-						<circle cx="256" cy="256" r="6" />
-						<circle cx="128" cy="128" r="6" />
+					<g class="vertex" fill="#eee">
+						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="0" y="110.85" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+						<foreignObject x="256" y="110.85" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="192" y="0" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
 					</g>
-					<g fill="#0F0">
-						<circle class="weight-fundamental" cx="192" cy="64" r="6" />
-						<circle cx="64" cy="192" r="6" />
-						<circle cx="192" cy="320" r="6" />
-						<circle cx="320" cy="192" r="6" />
+					<g class="weight-integral" fill="#eee">
+						<g>
+							<text x="192" y="221.7" text-anchor="middle" dominant-baseline="middle">1</text>
+							<g><circle cx="192" cy="221.7" r="6" /></g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="110.85">1</text>
+								<text x="128" y="110.85">1</text>
+								<text x="64" y="221.7">1</text>
+								<text x="256" y="332.55">1</text>
+								<text x="128" y="332.55">1</text>
+								<text x="320" y="221.7">1</text>
+								<text x="192" y="221.7">1</text>
+							</g>
+							<g fill="#F00">
+								<circle class="weight-fundamental" cx="256" cy="110.85" r="6" />
+								<circle cx="128" cy="110.85" r="6" />
+								<circle cx="64" cy="221.7" r="6" />
+								<circle cx="256" cy="332.55" r="6" />
+								<circle cx="128" cy="332.55" r="6" />
+								<circle cx="320" cy="221.7" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="0">1</text>
+								<text x="0" y="110.85">1</text>
+								<text x="0" y="332.55">1</text>
+								<text x="192" y="443.4">1</text>
+								<text x="384" y="332.55">1</text>
+								<text x="384" y="110.85">1</text>
+								<text x="256" y="110.85">1</text>
+								<text x="128" y="110.85">1</text>
+								<text x="64" y="221.7">1</text>
+								<text x="256" y="332.55">1</text>
+								<text x="128" y="332.55">1</text>
+								<text x="320" y="221.7">1</text>
+								<text x="192" y="221.7">2</text>
+							</g>
+							<g fill="#0F0">
+								<circle class="weight-fundamental" cx="192" cy="0" r="6" />
+								<circle cx="0" cy="110.85" r="6" />
+								<circle cx="0" cy="332.55" r="6" />
+								<circle cx="192" cy="443.4" r="6" />
+								<circle cx="384" cy="332.55" r="6" />
+								<circle cx="384" cy="110.85" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="0">1</text>
+								<text x="64" y="0">1</text>
+								<text x="64" y="443.4">1</text>
+								<text x="320" y="443.4">1</text>
+								<text x="192" y="0">1</text>
+								<text x="0" y="110.85">1</text>
+								<text x="0" y="332.55">1</text>
+								<text x="192" y="443.4">1</text>
+								<text x="384" y="332.55">1</text>
+								<text x="384" y="110.85">1</text>
+								<text x="256" y="110.85">2</text>
+								<text x="128" y="110.85">2</text>
+								<text x="64" y="221.7">2</text>
+								<text x="256" y="332.55">2</text>
+								<text x="128" y="332.55">2</text>
+								<text x="320" y="221.7">2</text>
+								<text x="192" y="221.7">3</text>
+							</g>
+							<g fill="#B00">
+								<circle cx="320" cy="0" r="6" />
+								<circle cx="64" cy="0" r="6" />
+								<circle cx="64" cy="443.4" r="6" />
+								<circle cx="320" cy="443.4" r="6" />
+							</g>
+						</g>
 					</g>
-					<g fill="#B00">
-						<circle cx="64" cy="64" r="6" />
-						<circle cx="64" cy="320" r="6" />
-						<circle cx="320" cy="320" r="6" />
-						<circle cx="320" cy="64" r="6" />
-					</g>
-					<g fill="#0B0">
-						<circle cx="128" cy="0" r="6" />
-						<circle cx="256" cy="0" r="6" />
-						<circle cx="0" cy="128" r="6" />
-						<circle cx="384" cy="128" r="6" />
-						<circle cx="0" cy="256" r="6" />
-						<circle cx="384" cy="256" r="6" />
-						<circle cx="128" cy="384" r="6" />
-						<circle cx="256" cy="384" r="6" />
-					</g>
-					<g fill="#800">
-						<circle cx="0" cy="0" r="6" />
-						<circle cx="0" cy="384" r="6" />
-						<circle cx="384" cy="384" r="6" />
-						<circle cx="384" cy="0" r="6" />
-					</g>
-				</g>
-			</svg>
-			<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
-				<defs>
-					<marker id="鏃-B2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-						<path d="M0 0L4 2L0 4Z" fill="#fff" />
-					</marker>
-				</defs>
-				<path class="fundamental-domain" d="M192 192L384 0H192Z" fill="#444" />
-				<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-B2)">
-					<g class="root-simple">
-						<line x1="192" y1="192" x2="320" y2="192" />
-						<line x1="192" y1="192" x2="64" y2="64" />
-					</g>
-					<line x1="192" y1="192" x2="192" y2="64" />
-					<line x1="192" y1="192" x2="320" y2="64" />
-				</g>
-				<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-B2)">
-					<line x1="192" y1="192" x2="64" y2="192" />
-					<line x1="192" y1="192" x2="320" y2="320" />
-					<line x1="192" y1="192" x2="192" y2="320" />
-					<line x1="192" y1="192" x2="64" y2="320" />
-				</g>
-				<g class="vertex" fill="#eee">
-					<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="64" y="64" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-					<foreignObject x="256" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="64" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-				</g>
-				<g class="weight-integral" fill="#eee">
-					<circle cx="192" cy="192" r="6" />
-					<g fill="#F00">
-						<circle class="weight-fundamental" cx="256" cy="128" r="6" />
-						<circle cx="128" cy="256" r="6" />
-						<circle cx="256" cy="256" r="6" />
-						<circle cx="128" cy="128" r="6" />
-					</g>
-					<g fill="#0F0">
-						<circle class="weight-fundamental" cx="192" cy="64" r="6" />
-						<circle cx="64" cy="192" r="6" />
-						<circle cx="192" cy="320" r="6" />
-						<circle cx="320" cy="192" r="6" />
-					</g>
-					<g fill="#B00">
-						<circle cx="64" cy="64" r="6" />
-						<circle cx="64" cy="320" r="6" />
-						<circle cx="320" cy="320" r="6" />
-						<circle cx="320" cy="64" r="6" />
-					</g>
-					<g fill="#FF0">
-						<circle cx="128" cy="0" r="6" />
-						<circle cx="256" cy="0" r="6" />
-						<circle cx="0" cy="128" r="6" />
-						<circle cx="384" cy="128" r="6" />
-						<circle cx="0" cy="256" r="6" />
-						<circle cx="384" cy="256" r="6" />
-						<circle cx="128" cy="384" r="6" />
-						<circle cx="256" cy="384" r="6" />
-					</g>
-					<g fill="#800">
-						<circle cx="0" cy="0" r="6" />
-						<circle cx="0" cy="384" r="6" />
-						<circle cx="384" cy="384" r="6" />
-						<circle cx="384" cy="0" r="6" />
-					</g>
-				</g>
-			</svg>
-			<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
-				<defs>
-					<marker id="鏃-D2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-						<path d="M0 0L4 2L0 4Z" fill="#fff" />
-					</marker>
-				</defs>
-				<rect class="fundamental-domain" x="192" y="0" width="192" height="192" fill="#444" />
-				<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-D2)">
-					<g class="root-simple">
-						<line x1="192" y1="192" x2="320" y2="192" />
-						<line x1="192" y1="192" x2="192" y2="64" />
-					</g>
-				</g>
-				<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-D2)">
-					<line x1="192" y1="192" x2="64" y2="192" />
-					<line x1="192" y1="192" x2="192" y2="320" />
-				</g>
-				<g class="vertex" fill="#eee">
-					<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="64" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-					<foreignObject x="256" y="192" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-				</g>
-				<g class="weight-integral" fill="#eee">
-					<circle cx="192" cy="192" r="6" />
-					<g fill="#F00">
-						<circle class="weight-fundamental" cx="256" cy="192" r="6" />
-						<circle cx="128" cy="192" r="6" />
-					</g>
-					<g fill="#0F0">
-						<circle class="weight-fundamental" cx="192" cy="128" r="6" />
-						<circle cx="192" cy="256" r="6" />
-					</g>
-					<g fill="#B00">
-						<circle cx="320" cy="192" r="6" />
-						<circle cx="64" cy="192" r="6" />
-					</g>
-					<g fill="#0B0">
-						<circle cx="192" cy="64" r="6" />
-						<circle cx="192" cy="320" r="6" />
-					</g>
-					<g fill="#800">
-						<circle cx="384" cy="192" r="6" />
-						<circle cx="0" cy="192" r="6" />
-					</g>
-					<g fill="#080">
-						<circle cx="192" cy="0" r="6" />
-						<circle cx="192" cy="384" r="6" />
-					</g>
-					<g fill="#FF0">
-						<circle cx="256" cy="128" r="6" />
-						<circle cx="128" cy="128" r="6" />
-						<circle cx="128" cy="256" r="6" />
-						<circle cx="256" cy="256" r="6" />
-					</g>
-					<g fill="#FB0">
-						<circle cx="256" cy="64" r="6" />
-						<circle cx="128" cy="64" r="6" />
-						<circle cx="128" cy="320" r="6" />
-						<circle cx="256" cy="320" r="6" />
-					</g>
-					<g fill="#F80">
-						<circle cx="256" cy="0" r="6" />
-						<circle cx="128" cy="0" r="6" />
-						<circle cx="128" cy="384" r="6" />
-						<circle cx="256" cy="384" r="6" />
-					</g>
-					<g fill="#BF0">
-						<circle cx="320" cy="128" r="6" />
-						<circle cx="64" cy="128" r="6" />
-						<circle cx="64" cy="256" r="6" />
-						<circle cx="320" cy="256" r="6" />
-					</g>
-					<g fill="#BB0">
-						<circle cx="320" cy="64" r="6" />
-						<circle cx="64" cy="64" r="6" />
-						<circle cx="64" cy="320" r="6" />
-						<circle cx="320" cy="320" r="6" />
-					</g>
-					<g fill="#B80">
-						<circle cx="320" cy="0" r="6" />
-						<circle cx="64" cy="0" r="6" />
-						<circle cx="64" cy="384" r="6" />
-						<circle cx="320" cy="384" r="6" />
-					</g>
-					<g fill="#8F0">
-						<circle cx="384" cy="128" r="6" />
-						<circle cx="0" cy="128" r="6" />
-						<circle cx="0" cy="256" r="6" />
-						<circle cx="384" cy="256" r="6" />
-					</g>
-					<g fill="#8B0">
-						<circle cx="384" cy="64" r="6" />
-						<circle cx="0" cy="64" r="6" />
-						<circle cx="0" cy="320" r="6" />
-						<circle cx="384" cy="320" r="6" />
-					</g>
-					<g fill="#880">
-						<circle cx="0" cy="0" r="6" />
-						<circle cx="0" cy="384" r="6" />
-						<circle cx="384" cy="384" r="6" />
-						<circle cx="384" cy="0" r="6" />
-					</g>
-				</g>
-			</svg>
-			<svg viewBox="0 0 384 443.4" width="384" role="img" aria-label="alt">
-				<defs>
-					<marker id="鏃-G2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-						<path d="M0 0L4 2L0 4Z" fill="#fff" />
-					</marker>
-				</defs>
-				<path class="fundamental-domain" d="M192 221.7L320 0H192Z" fill="#444" />
-				<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
-					<g class="root-simple">
-						<line x1="192" y1="221.7" x2="320" y2="221.7" />
-						<line x1="192" y1="221.7" x2="0" y2="110.85" />
-					</g>
-					<line x1="192" y1="221.7" x2="128" y2="110.85" />
-					<line x1="192" y1="221.7" x2="256" y2="110.85" />
-					<line x1="192" y1="221.7" x2="384" y2="110.85" />
-					<line x1="192" y1="221.7" x2="192" y2="0" />
-				</g>
-				<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
-					<line x1="192" y1="221.7" x2="64" y2="221.7" />
-					<line x1="192" y1="221.7" x2="384" y2="332.55" />
-					<line x1="192" y1="221.7" x2="256" y2="332.55" />
-					<line x1="192" y1="221.7" x2="128" y2="332.55" />
-					<line x1="192" y1="221.7" x2="0" y2="332.55" />
-					<line x1="192" y1="221.7" x2="192" y2="443.4" />
-				</g>
-				<g class="vertex" fill="#eee">
-					<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="0" y="110.85" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-					<foreignObject x="256" y="110.85" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-					<foreignObject x="192" y="0" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-				</g>
-				<g class="weight-integral" fill="#eee">
-					<g fill="red">
-					</g>
-					<circle cx="192" cy="221.7" r="6" />
-					<g fill="#F00">
-						<circle class="weight-fundamental" cx="256" cy="110.85" r="6" />
-						<circle cx="128" cy="110.85" r="6" />
-						<circle cx="64" cy="221.7" r="6" />
-						<circle cx="256" cy="332.55" r="6" />
-						<circle cx="128" cy="332.55" r="6" />
-						<circle cx="320" cy="221.7" r="6" />
-					</g>
-					<g fill="#0F0">
-						<circle class="weight-fundamental" cx="192" cy="0" r="6" />
-						<circle cx="0" cy="110.85" r="6" />
-						<circle cx="0" cy="332.55" r="6" />
-						<circle cx="192" cy="443.4" r="6" />
-						<circle cx="384" cy="332.55" r="6" />
-						<circle cx="384" cy="110.85" r="6" />
-					</g>
-					<g fill="#B00">
-						<circle cx="64" cy="0" r="6" />
-						<circle cx="320" cy="443.4" r="6" />
-						<circle cx="64" cy="443.4" r="6" />
-						<circle cx="320" cy="0" r="6" />
-					</g>
-				</g>
-			</svg>
+				</svg>
+				<figcaption><math><msub><mi>𝐺</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．領域外にある場合もあるので注意．</figcaption>
+			</figure>
 		</section>
 		<section>
 			<h2><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>4</mn></msup><mo>)</mo></mrow></math></h2>

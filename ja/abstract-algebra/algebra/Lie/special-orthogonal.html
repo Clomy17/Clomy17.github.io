@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<link rel="stylesheet" href="../../../style.css"/>
+		<script type="module" src="../../../main.js"></script>
+		<meta charset="utf-8"/>
+		<meta name="description" content="特殊直交（B,D型）Lie代数とその量子化包絡代数"/>
+		<title>特殊線型（B,D型）Lie代数</title>
+		<style>
+			g.weight-integral:not(:has(circle:hover)) {
+				text {
+					display: none;
+					pointer-events: none;
+				}
+			}
+			g.weight-integral:has(circle:hover) {
+				circle {
+					opacity: 0.125;
+				}
+				> g:not(:has(circle:hover)) {
+					text {
+						display: none;
+					}
+				}
+			}
+			g.root:has(~ g.weight-integral circle:hover) {
+				opacity: 0.125;
+			}
+		</style>
+	</head>
+	<body><main>
+		<h1>特殊直交（B,D型）Lie代数</h1>
+		<section>
+			<h2>定義と基本性質</h2>
+			<p><a href="index.html#特殊直交Lie代数">Lie代数のページの方</a>にもあるが，定義を再掲する：</p>
+			<article id="特殊直交Lie代数" class="dfn">
+				<h3>特殊直交Lie代数</h3>
+				<ul>
+					<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+					<li><a href="../../module/linear-algebra/index.html#有限次元">有限次元</a><a href="../../module/linear-algebra/index.html#線型空間"><math><mi>𝕂</mi></math>-線型空間</a> <math><mi>𝑉</mi></math></li>
+					<li>
+						行列
+						<math>
+							<mo>(</mo>
+							<mtable intent=":matrix">
+								<mtr>
+									<mtd><math><mn>1</mn></math></mtd>
+									<mtd />
+									<mtd />
+								</mtr>
+								<mtr>
+									<mtd />
+									<mtd />
+									<mtd><math><msub><math><msub><mi>𝟙</mi><mi>𝑛</mi></msub></math></msub></math></mtd>
+								</mtr>
+								<mtr>
+									<mtd />
+									<mtd><math><msub><math><msub><mi>𝟙</mi><mi>𝑛</mi></msub></math></msub></math></mtd>
+									<mtd />
+								</mtr>
+							</mtable>
+							<mo>)</mo>
+						</math>
+						または
+						<math>
+							<mo>(</mo>
+							<mtable intent=":matrix">
+								<mtr>
+									<mtd />
+									<mtd><math><msub><math><msub><mi>𝟙</mi><mi>𝑛</mi></msub></math></msub></math></mtd>
+								</mtr>
+								<mtr>
+									<mtd><math><msub><math><msub><mi>𝟙</mi><mi>𝑛</mi></msub></math></msub></math></mtd>
+									<mtd />
+								</mtr>
+							</mtable>
+							<mo>)</mo>
+						</math>
+						で定まる<a href="../../module/linear-algebra/index.html#非退化形式">非退化双線型形式</a> <math><mi>𝑓</mi></math>
+					</li>
+				</ul>
+				<p>を与える．</p>
+				<ul>
+					<li>
+						<dfn>特殊直交Lie代数</dfn><span lang="en">(special orthogonal Lie algebra)</span>とは，以下で定義される<a href="#線型Lie代数">線型Lie代数</a>のこと：
+						<math display="block">
+							<mrow>
+								<mi>𝔰𝔬</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+								</mrow>
+							</mrow>
+							<mo>≔</mo>
+							<mrow>
+								<mo>{</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑥</mi>
+										<mo>∈</mo>
+										<mrow>
+											<mi>𝔤𝔩</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+									<mo>|</mo>
+									<mrow>
+										<mrow>
+											<mo>∀</mo>
+											<mo>&af;</mo>
+											<mrow>
+												<mrow>
+													<mi>𝑣</mi><mo>,</mo><mi>𝑤</mi>
+												</mrow>
+												<mo>∈</mo>
+												<mi>𝑉</mi>
+											</mrow>
+										</mrow>
+										<mo>,</mo>
+										<mrow>
+											<mrow>
+												<mi>𝑓</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<mrow>
+															<mi>𝑥</mi>
+															<mo>&af;</mo>
+															<mrow>
+																<mo>(</mo><mi>𝑣</mi><mo>)</mo>
+															</mrow>
+														</mrow>
+														<mo>,</mo>
+														<mi>𝑤</mi>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>=</mo>
+											<mrow>
+												<mo>−</mo>
+												<mrow>
+													<mi>𝑓</mi>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mi>𝑣</mi>
+															<mo>,</mo>
+															<mrow>
+																<mi>𝑥</mi>
+																<mo>&af;</mo>
+																<mrow>
+																	<mo>(</mo><mi>𝑤</mi><mo>)</mo>
+																</mrow>
+															</mrow>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+											</mrow>
+										</mrow>
+									</mrow>
+								</mrow>
+								<mo>}</mo>
+							</mrow>
+						</math>
+					</li>
+				</ul>
+				<article id="特殊直交Lie代数の構造" class="thm">
+					<h4>特殊直交Lie代数の構造</h4>
+					<ul>
+						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><math><mrow><mi>𝑙</mi><mo>∈</mo><mi>ℕ</mi></math></li>
+						<li>
+							<a href="#特殊直交Lie代数">特殊直交Lie代数</a> <math>
+								<mrow>
+									<mi>𝔰𝔬</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msup>
+											<mi>𝕂</mi>
+											<mrow>
+												<mn>2</mn><mo>&it;</mo><mi>𝑙</mi>
+											</mrow>
+										</msup>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mi>𝔰𝔬</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msup>
+											<mi>𝕂</mi>
+											<mrow>
+												<mrow>
+													<mn>2</mn><mo>&it;</mo><mi>𝑙</mi>
+												</mrow>
+												<mo>+</mo>
+												<mn>1</mn>
+											</mrow>
+										</msup>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+					</ul>
+					<p>を与えると，以下が成り立つ：</p>
+					<ul>
+						<li>
+							<math>
+								<mi>𝔰𝔬</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo><mi>𝕂</mi><mo>)</mo>
+								</mrow>
+							</math> は<a href="index.html#零Lie代数">零Lie代数</a>．
+						</li>
+						<li>
+							<math>
+								<mrow>
+									<mi>𝔰𝔬</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msup>
+											<mi>𝕂</mi><mn>2</mn>
+										</msup>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>≃</mo>
+								<mi>𝕂</mi>
+							</math>
+						</li>
+						<li>
+							<math><mi>𝕂</mi></math> の標数が <math><mn>0</mn></math> のとき，<math>
+								<mi>𝔰𝔬</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo>
+									<msup>
+										<mi>𝕂</mi>
+										<mrow>
+											<mrow>
+												<mn>2</mn><mo>&it;</mo><mi>𝑙</mi>
+											</mrow>
+											<mo>+</mo>
+											<mn>1</mn>
+										</mrow>
+									</msup>
+									<mo>)</mo>
+								</mrow>
+							</math> は <a href="index.html#X型Cartan行列"><math><msub><mi>𝐵</mi><mi>𝑙</mi></msub></math> 型Cartan行列</a>に関する<a href="index.html#Kac-Moody代数">Kac-Moody代数</a>と<a href="index.html#同型">同型</a>．
+						</li>
+						<li>
+							<math><mi>𝕂</mi></math> の標数が <math><mn>0</mn></math> かつ <math><mi>𝑙</mi><mo>≥</mo><mn>2</mn></math> のとき，<math>
+								<mi>𝔰𝔬</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo>
+									<msup>
+										<mi>𝕂</mi>
+										<mrow>
+											<mn>2</mn><mo>&it;</mo><mi>𝑙</mi>
+										</mrow>
+									</msup>
+									<mo>)</mo>
+								</mrow>
+							</math> は <a href="index.html#X型Cartan行列"><math><msub><mi>𝐷</mi><mi>𝑙</mi></msub></math> 型Cartan行列</a>に関する<a href="index.html#Kac-Moody代数">Kac-Moody代数</a>と<a href="index.html#同型">同型</a>．
+						</li>
+					</ul>
+				</article>
+			</article>
+		</section>
+		<section>
+			<h2><math><mi>𝔰𝔬</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math></h2>
+		</section>
+		<section>
+			<h2><math><mi>𝔰𝔬</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>4</mn></msup><mo>)</mo></mrow></math></h2>
+			<figure>
+				<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
+					<defs>
+						<marker id="鏃-D2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+							<path d="M0 0L4 2L0 4Z" fill="#fff" />
+						</marker>
+					</defs>
+					<rect class="fundamental-domain" x="192" y="0" width="192" height="192" fill="#444" />
+					<g class="root">
+						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-D2)">
+							<g class="root-simple">
+								<line x1="192" y1="192" x2="320" y2="192" />
+								<line x1="192" y1="192" x2="192" y2="64" />
+							</g>
+						</g>
+						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-D2)">
+							<line x1="192" y1="192" x2="64" y2="192" />
+							<line x1="192" y1="192" x2="192" y2="320" />
+						</g>
+					</g>
+					<g class="vertex" fill="#eee">
+						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="192" y="64" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+						<foreignObject x="256" y="192" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="192" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
+					</g>
+					<g class="weight-integral" fill="#eee">
+						<g>
+							<text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text>
+							<g><circle cx="192" cy="192" r="6" /></g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="192">1</text>
+								<text x="128" y="192">1</text>
+							</g>
+							<g fill="#F00">
+								<circle class="weight-fundamental" cx="256" cy="192" r="6" />
+								<circle cx="128" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="128">1</text>
+								<text x="192" y="256">1</text>
+							</g>
+							<g fill="#0F0">
+								<circle class="weight-fundamental" cx="192" cy="128" r="6" />
+								<circle cx="192" cy="256" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="192">1</text>
+								<text x="192" y="192">1</text>
+								<text x="64" y="192">1</text>
+							</g>
+							<g fill="#B00">
+								<circle cx="320" cy="192" r="6" />
+								<circle cx="64" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="64">1</text>
+								<text x="192" y="192">1</text>
+								<text x="192" y="320">1</text>
+							</g>
+							<g fill="#0B0">
+								<circle cx="192" cy="64" r="6" />
+								<circle cx="192" cy="320" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="192">1</text>
+								<text x="256" y="192">1</text>
+								<text x="128" y="192">1</text>
+								<text x="0" y="192">1</text>
+							</g>
+							<g fill="#800">
+								<circle cx="384" cy="192" r="6" />
+								<circle cx="0" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="0">1</text>
+								<text x="192" y="128">1</text>
+								<text x="192" y="256">1</text>
+								<text x="192" y="384">1</text>
+							</g>
+							<g fill="#080">
+								<circle cx="192" cy="0" r="6" />
+								<circle cx="192" cy="384" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="128">1</text>
+								<text x="128" y="128">1</text>
+								<text x="256" y="256">1</text>
+								<text x="128" y="256">1</text>
+							</g>
+							<g fill="#FF0">
+								<circle cx="256" cy="128" r="6" />
+								<circle cx="128" cy="128" r="6" />
+								<circle cx="128" cy="256" r="6" />
+								<circle cx="256" cy="256" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="64">1</text>
+								<text x="128" y="64">1</text>
+								<text x="256" y="192">1</text>
+								<text x="128" y="192">1</text>
+								<text x="256" y="320">1</text>
+								<text x="128" y="320">1</text>
+							</g>
+							<g fill="#FB0">
+								<circle cx="256" cy="64" r="6" />
+								<circle cx="128" cy="64" r="6" />
+								<circle cx="128" cy="320" r="6" />
+								<circle cx="256" cy="320" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="0">1</text>
+								<text x="128" y="0">1</text>
+								<text x="256" y="128">1</text>
+								<text x="128" y="128">1</text>
+								<text x="256" y="256">1</text>
+								<text x="128" y="256">1</text>
+								<text x="256" y="384">1</text>
+								<text x="128" y="384">1</text>
+							</g>
+							<g fill="#F80">
+								<circle cx="256" cy="0" r="6" />
+								<circle cx="128" cy="0" r="6" />
+								<circle cx="128" cy="384" r="6" />
+								<circle cx="256" cy="384" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="128">1</text>
+								<text x="192" y="128">1</text>
+								<text x="64" y="128">1</text>
+								<text x="320" y="256">1</text>
+								<text x="192" y="256">1</text>
+								<text x="64" y="256">1</text>
+							</g>
+							<g fill="#BF0">
+								<circle cx="320" cy="128" r="6" />
+								<circle cx="64" cy="128" r="6" />
+								<circle cx="64" cy="256" r="6" />
+								<circle cx="320" cy="256" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="64">1</text>
+								<text x="192" y="64">1</text>
+								<text x="64" y="64">1</text>
+								<text x="320" y="192">1</text>
+								<text x="192" y="192">1</text>
+								<text x="64" y="192">1</text>
+								<text x="320" y="320">1</text>
+								<text x="192" y="320">1</text>
+								<text x="64" y="320">1</text>
+							</g>
+							<g fill="#BB0">
+								<circle cx="320" cy="64" r="6" />
+								<circle cx="64" cy="64" r="6" />
+								<circle cx="64" cy="320" r="6" />
+								<circle cx="320" cy="320" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="320" y="0">1</text>
+								<text x="192" y="0">1</text>
+								<text x="64" y="0">1</text>
+								<text x="320" y="128">1</text>
+								<text x="192" y="128">1</text>
+								<text x="64" y="128">1</text>
+								<text x="320" y="256">1</text>
+								<text x="192" y="256">1</text>
+								<text x="64" y="256">1</text>
+								<text x="320" y="384">1</text>
+								<text x="192" y="384">1</text>
+								<text x="64" y="384">1</text>
+							</g>
+							<g fill="#B80">
+								<circle cx="320" cy="0" r="6" />
+								<circle cx="64" cy="0" r="6" />
+								<circle cx="64" cy="384" r="6" />
+								<circle cx="320" cy="384" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="128">1</text>
+								<text x="0" y="128">1</text>
+								<text x="0" y="256">1</text>
+								<text x="384" y="256">1</text>
+								<text x="256" y="128">1</text>
+								<text x="128" y="128">1</text>
+								<text x="128" y="256">1</text>
+								<text x="256" y="256">1</text>
+							</g>
+							<g fill="#8F0">
+								<circle cx="384" cy="128" r="6" />
+								<circle cx="0" cy="128" r="6" />
+								<circle cx="0" cy="256" r="6" />
+								<circle cx="384" cy="256" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="64">1</text>
+								<text x="256" y="64">1</text>
+								<text x="128" y="64">1</text>
+								<text x="0" y="64">1</text>
+								<text x="384" y="192">1</text>
+								<text x="256" y="192">1</text>
+								<text x="128" y="192">1</text>
+								<text x="0" y="192">1</text>
+								<text x="384" y="320">1</text>
+								<text x="256" y="320">1</text>
+								<text x="128" y="320">1</text>
+								<text x="0" y="320">1</text>
+							</g>
+							<g fill="#8B0">
+								<circle cx="384" cy="64" r="6" />
+								<circle cx="0" cy="64" r="6" />
+								<circle cx="0" cy="320" r="6" />
+								<circle cx="384" cy="320" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="384" y="0">1</text>
+								<text x="0" y="0">1</text>
+								<text x="0" y="384">1</text>
+								<text x="384" y="384">1</text>
+								<text x="384" y="128">1</text>
+								<text x="0" y="128">1</text>
+								<text x="0" y="256">1</text>
+								<text x="384" y="256">1</text>
+								<text x="256" y="0">1</text>
+								<text x="128" y="0">1</text>
+								<text x="128" y="384">1</text>
+								<text x="256" y="384">1</text>
+								<text x="256" y="128">1</text>
+								<text x="128" y="128">1</text>
+								<text x="128" y="256">1</text>
+								<text x="256" y="256">1</text>
+							</g>
+							<g fill="#880">
+								<circle cx="384" cy="0" r="6" />
+								<circle cx="0" cy="0" r="6" />
+								<circle cx="0" cy="384" r="6" />
+								<circle cx="384" cy="384" r="6" />
+							</g>
+						</g>
+					</g>
+				</svg>
+				<figcaption><math><msub><mi>𝐷</mi><mn>2</mn></msub><mo>=</mo><mrow><msub><mi>𝐴</mi><mn>1</mn></msub><mo>⊕</mo><msub><mi>𝐴</mi><mn>1</mn></msub></mrow></math> のルート系．点にカーソルを合わせると，重複度が表示されます．</figcaption>
+			</figure>
+		</section>
+		<section>
+			<h2><math><mi>𝔰𝔬</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>5</mn></msup><mo>)</mo></mrow></math></h2>
+			<figure>
+				<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
+					<defs>
+						<marker id="鏃-B2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+							<path d="M0 0L4 2L0 4Z" fill="#fff" />
+						</marker>
+					</defs>
+					<path class="fundamental-domain" d="M192 192L384 0H192Z" fill="#444" />
+					<g class="root">
+						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-B2)">
+							<g class="root-simple">
+								<line x1="192" y1="192" x2="320" y2="192" />
+								<line x1="192" y1="192" x2="128" y2="128" />
+							</g>
+							<line x1="192" y1="192" x2="192" y2="64" />
+							<line x1="192" y1="192" x2="256" y2="128" />
+						</g>
+						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-B2)">
+							<line x1="192" y1="192" x2="64" y2="192" />
+							<line x1="192" y1="192" x2="256" y2="256" />
+							<line x1="192" y1="192" x2="192" y2="320" />
+							<line x1="192" y1="192" x2="128" y2="256" />
+						</g>
+					</g>
+					<g class="vertex" fill="#eee">
+						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="128" y="128" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+						<foreignObject x="256" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+						<foreignObject x="192" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
+					</g>
+					<g class="weight-integral" fill="#eee">
+						<g>
+							<text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text>
+							<g><circle cx="192" cy="192" r="6" /></g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="128">1</text>
+								<text x="128" y="256">1</text>
+								<text x="256" y="256">1</text>
+								<text x="128" y="128">1</text>
+								<text x="192" y="192">1</text>
+							</g>
+							<g fill="#F00">
+								<circle class="weight-fundamental" cx="256" cy="128" r="6" />
+								<circle cx="128" cy="256" r="6" />
+								<circle cx="256" cy="256" r="6" />
+								<circle cx="128" cy="128" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="128">1</text>
+								<text x="128" y="192">1</text>
+								<text x="192" y="256">1</text>
+								<text x="256" y="192">1</text>
+							</g>
+							<g fill="#0F0">
+								<circle class="weight-fundamental" cx="192" cy="128" r="6" />
+								<circle cx="128" cy="192" r="6" />
+								<circle cx="192" cy="256" r="6" />
+								<circle cx="256" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="64">1</text>
+								<text x="64" y="192">1</text>
+								<text x="192" y="320">1</text>
+								<text x="320" y="192">1</text>
+								<text x="256" y="128">1</text>
+								<text x="128" y="256">1</text>
+								<text x="256" y="256">1</text>
+								<text x="128" y="128">1</text>
+								<text x="192" y="192">2</text>
+							</g>
+							<g fill="#0B0">
+								<circle cx="192" cy="64" r="6" />
+								<circle cx="64" cy="192" r="6" />
+								<circle cx="192" cy="320" r="6" />
+								<circle cx="320" cy="192" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="256" y="64">1</text>
+								<text x="128" y="64">1</text>
+								<text x="64" y="128">1</text>
+								<text x="64" y="256">1</text>
+								<text x="128" y="320">1</text>
+								<text x="256" y="320">1</text>
+								<text x="320" y="256">1</text>
+								<text x="320" y="128">1</text>
+								<text x="192" y="128">2</text>
+								<text x="128" y="192">2</text>
+								<text x="192" y="256">2</text>
+								<text x="256" y="192">2</text>
+							</g>
+							<g fill="#FF0">
+								<circle cx="256" cy="64" r="6" />
+								<circle cx="128" cy="64" r="6" />
+								<circle cx="64" cy="128" r="6" />
+								<circle cx="64" cy="256" r="6" />
+								<circle cx="128" cy="320" r="6" />
+								<circle cx="256" cy="320" r="6" />
+								<circle cx="320" cy="256" r="6" />
+								<circle cx="320" cy="128" r="6" />
+							</g>
+						</g>
+						<g>
+							<g text-anchor="middle" dominant-baseline="middle">
+								<text x="192" y="0">1</text>
+								<text x="0" y="192">1</text>
+								<text x="384" y="192">1</text>
+								<text x="192" y="384">1</text>
+								<text x="256" y="64">1</text>
+								<text x="128" y="64">1</text>
+								<text x="64" y="128">1</text>
+								<text x="64" y="256">1</text>
+								<text x="128" y="320">1</text>
+								<text x="256" y="320">1</text>
+								<text x="320" y="256">1</text>
+								<text x="320" y="128">1</text>
+								<text x="192" y="128">2</text>
+								<text x="128" y="192">2</text>
+								<text x="192" y="256">2</text>
+								<text x="256" y="192">2</text>
+							</g>
+							<g fill="#080">
+								<circle cx="192" cy="0" r="6" />
+								<circle cx="0" cy="192" r="6" />
+								<circle cx="192" cy="384" r="6" />
+								<circle cx="384" cy="192" r="6" />
+							</g>
+						</g>
+					</g>
+				</svg>
+				<figcaption><math><msub><mi>𝐵</mi><mn>2</mn></msub></math> のルート系の書きかけ．点にカーソルを合わせると，重複度が表示されます．</figcaption>
+			</figure>
+		</section>
+		<section>
+			<h2><math><mi>𝔰𝔬</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>6</mn></msup><mo>)</mo></mrow></math></h2>
+		</section>
+		<section>
+			<h2><math><mi>𝔰𝔬</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>7</mn></msup><mo>)</mo></mrow></math></h2>
+		</section>
+		<section class="references">
+			<h2>参考文献</h2>
+			<ul>
+				<li lang="en">James Edward Humphreys, "<cite>Introduction to Lie Algebras and Representation Theory</cite>", <a href="https://doi.org/10.1007/978-1-4612-6398-2">doi:10.1007/978-1-4612-6398-2</a></li>
+				<li lang="en">James Edward Humphreys, "<cite>Representations of Semisimple Lie Algebras in the <abbr>BGG</abbr> Category <math><mi>𝒪</mi></math></cite>, <a href="https://doi.org/10.1090/gsm/094">doi:10.1090/gsm/094</a></li>
+				<li lang="en">Robert Vaughan Moody, Arturo Pianzola, "<cite>Lie Algebras with Triangular Decompositions</cite>", ISBN 978-0471633044</li>
+				<li lang="en">Victor Gershevich Kac, "<cite>Infinite-Dimensional Lie Algebras</cite>", <a href="https://doi.org/10.1017/CBO9780511626234">doi:10.1017/CBO9780511626234</a></li>
+				<li>谷崎 俊之「<cite>リー代数と量子群 </cite>」ISBN 978-4320016927</li>
+				<li lang="en">Pavel Etingof, Shlomo Gelaki, Dmitri Nikshych, Victor Ostrik, "<cite>Tensor Categories</cite>", ISBN 978-1-4704-2349-0</li>
+				<li lang="en">Vidas Regelskis, Bart Vlaar, "<cite>Pseudo-symmetric pairs for Kac-Moody algebras</cite>", <a href="https://doi.org/10.48550/arXiv.2108.00260">doi:10.48550/arXiv.2108.00260</a></li>
+				<li>高間俊至，奥山竜司，<a href="https://github.com/T2sp/rep">表現論 ノート</a></li>
+			</ul>
+		</section>
+	</main></body>
+</html>
