@@ -2220,6 +2220,111 @@
 						</li>
 					</ul>
 				</article>
+				<article id="交代形式" class="dfn">
+					<h4>交代形式・反対称形式</h4>
+					<ul>
+						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+						<li><a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+						<li><a href="#双線型形式">双線型形式</a> <math><mi>𝐵</mi><mo>:</mo><mrow><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+					</ul>
+					<p>を与える．</p>
+					<ul>
+						<li>
+							<math><mi>𝐵</mi></math> が<dfn>交代形式</dfn><span lang="en">(alternating form)</span>であるとは，以下を満たすことを言う：
+							<math display="block">
+								<mrow>
+									<mo>∀</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>𝑣</mi><mo>∈</mo><mi>𝑉</mi>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<mi>𝐵</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑣</mi><mo>,</mo><mi>𝑣</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mn>0</mn>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math><mi>𝐵</mi></math> が<dfn>歪対称</dfn><span lang="en">(skew-symmetric)</span>（または<dfn>反対称</dfn><span lang="en">(antisymmetric)</span>）であるとは，以下を満たすことを言う：
+							<math display="block">
+								<mrow>
+									<mo>∀</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mrow>
+											<mi>𝑣</mi><mo>,</mo><mi>𝑤</mi>
+										</mrow>
+										<mo>∈</mo>
+										<mi>𝑉</mi>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<mi>𝐵</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑣</mi><mo>,</mo><mi>𝑤</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mo>−</mo>
+										<mrow>
+											<mi>𝐵</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑤</mi><mo>,</mo><mi>𝑣</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+					</ul>
+					<article id="交代的ならば反対称" class="thm">
+						<h5>交代的ならば反対称</h5>
+						<ul>
+							<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+							<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+							<li><a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+							<li><a href="#双線型形式">双線型形式</a> <math><mi>𝐵</mi><mo>:</mo><mrow><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+						</ul>
+						<p>を与えると，以下が成り立つ：</p>
+						<ul>
+							<li><math><mi>𝐵</mi></math> が<a href="#交代形式">交代形式</a>ならば，<a href="#交代形式">歪対称</a>．</li>
+							<li>
+								<math><mi>𝕂</mi></math> の標数が <math><mn>2</mn></math> でないならば，以下は同値：
+								<ul>
+									<li><math><mi>𝐵</mi></math> は<a href="#交代形式">交代形式</a></li>
+									<li><math><mi>𝐵</mi></math> は<a href="#交代形式">歪対称形式</a></li>
+								</ul>
+							</li>
+						</ul>
+					</article>
+				</article>
 				<article id="根基" class="dfn">
 					<h4>根基</h4>
 					<ul>
@@ -2324,7 +2429,7 @@
 							</math>
 						</li>
 						<li>
-							<math><mi>𝑉</mi></math> 上の対称双線型形式 <math>
+							<math><mi>𝑉</mi></math> 上の対称（または<a href="#交代形式">歪対称</a>）双線型形式 <math>
 								<mi>𝛽</mi>
 								<mo>:</mo>
 								<mrow>
@@ -2412,6 +2517,501 @@
 							</mrow>
 						</math>
 					</p>
+				</article>
+				<article id="二次形式" class="dfn">
+					<h4>二次形式</h4>
+					<ul>
+						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+						<li><math><mi>𝑉</mi></math> の<a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+					</ul>
+					<p>を与える．</p>
+					<ul>
+						<li>
+							<math><mi>𝑉</mi></math> の<dfn>二次形式</dfn><span lang="en">(quadratic form)</span>とは，<a href="#線型写像">線型写像</a> <math>
+								<mi>𝑞</mi>
+								<mo>:</mo>
+								<mrow>
+									<mi>𝑉</mi><mo>→</mo><mi>𝕂</mi>
+								</mrow>
+							</math> であって，以下を満たすものを言う：
+							<ul>
+								<li>
+									<math>
+										<mrow>
+											<mo>∀</mo>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>𝑎</mi><mo>∈</mo><mi>𝕂</mi>
+											</mrow>
+										</mrow>
+										<mo>,</mo>
+										<mrow>
+											<mrow>
+												<mo>∀</mo>
+												<mo>&af;</mo>
+												<mrow>
+													<mi>𝑣</mi><mo>∈</mo><mi>𝑉</mi>
+												</mrow>
+											</mrow>
+											<mo>,</mo>
+											<mrow>
+												<mrow>
+													<mi>𝑞</mi>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mi>𝑎</mi><mo>&it;</mo><mi>𝑣</mi>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+												<mo>=</mo>
+												<mrow>
+													<msup>
+														<mi>𝑎</mi><mn>2</mn>
+													</msup>
+													<mo>&it;</mo>
+													<mrow>
+														<mi>𝑞</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝑣</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+												</mrow>
+											</mrow>
+										</mrow>
+									</math>
+								</li>
+								<li>
+									<math>
+										<msub>
+											<mi>𝐵</mi><mi>𝑞</mi>
+										</msub>
+										<mo>:</mo>
+										<mrow>
+											<mrow>
+												<mrow>
+													<mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi>
+												</mrow>
+												<mo>→</mo>
+												<mi>𝕂</mi>
+											</mrow>
+											<mo>,</mo>
+											<mrow>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<mi>𝑣</mi><mo>,</mo><mi>𝑤</mi>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+												<mo>↦</mo>
+												<mrow>
+													<mrow>
+														<mi>𝑞</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo>
+															<mrow>
+																<mi>𝑣</mi><mo>+</mo><mi>𝑤</mi>
+															</mrow>
+															<mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>−</mo>
+													<mrow>
+														<mi>𝑞</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝑣</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>−</mo>
+													<mrow>
+														<mi>𝑞</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝑤</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+												</mrow>
+											</mrow>
+										</mrow>
+									</math> は <math><mi>𝑉</mi></math> の（対称）<a href="#双線型形式">双線型形式</a>．
+								</li>
+							</ul>
+						</li>
+						<li>
+							<math>
+								<msub>
+									<mi>𝐵</mi><mi>𝑞</mi>
+								</msub>
+							</math> を <math><mi>𝑞</mi></math> の<dfn>極形式</dfn><span lang="en">(polar form)</span>と呼ぶ．
+						</li>
+						<li>
+							対称双線型形式 <math>
+								<mi>𝐵</mi>
+								<mo>:</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi>
+									</mrow>
+									<mo>→</mo>
+									<mi>𝕂</mi>
+								</mrow>
+							</math> に対し，<math>
+								<msub>
+									<mi>𝑞</mi><mi>𝐵</mi>
+								</msub>
+								<mo>:</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑉</mi><mo>→</mo><mi>𝕂</mi>
+									</mrow>
+									<mo>,</mo>
+									<mrow>
+										<mi>𝑣</mi>
+										<mo>↦</mo>
+										<mrow>
+											<mi>𝐵</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mi>𝑣</mi><mo>,</mo><mi>𝑣</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> を <dfn><math><mi>𝐵</mi></math> の誘導する二次形式</dfn><span lang="en">()</span>と呼ぶ．
+						</li>
+					</ul>
+					<article id="二次形式の性質" class="thm">
+						<h5>二次形式の性質</h5>
+						<ul>
+							<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+							<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+							<li><math><mi>𝑉</mi></math> の<a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+							<li>対称双線型形式 <math><mi>𝐵</mi><mo>:</mo><mrow><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+							<li><a href="#二次形式">二次形式</a> <math><mi>𝑞</mi><mo>:</mo><mrow><mi>𝑉</mi><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+							<li>
+								<a href="#二次形式"><math><mi>𝑞</mi></math> の極形式</a>を取る操作 <math>
+									<mi>𝑞</mi>
+									<mo>↦</mo>
+									<msub>
+										<mi>𝐵</mi><mi>𝑞</mi>
+									</msub>
+								</math>
+							</li>
+							<li>
+								<a href="#二次形式"><math><mi>𝐵</mi></math> の誘導する双線型形式</a>を取る操作 <math>
+									<mi>𝐵</mi>
+									<mo>↦</mo>
+									<msub>
+										<mi>𝑞</mi><mi>𝐵</mi>
+									</msub>
+								</math>
+							</li>
+						</ul>
+						<p>を与えると，以下が成り立つ：</p>
+						<ul>
+							<li>
+								<math>
+									<msub>
+										<mi>𝑞</mi>
+										<msub>
+											<mi>𝐵</mi><mi>𝑞</mi>
+										</msub>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mn>2</mn><mo>&it;</mo><mi>𝑞</mi>
+									</mrow>
+								</math>
+							</li>
+							<li>
+								<dfn>極化恒等式</dfn><span lang="en">(polarization identity)</span>：<math>
+									<msub>
+										<mi>𝐵</mi>
+										<msub>
+											<mi>𝑞</mi><mi>𝐵</mi>
+										</msub>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mn>2</mn><mo>&it;</mo><mi>𝐵</mi>
+									</mrow>
+								</math>
+							</li>
+							<li><math><mi>𝕂</mi></math> の標数が <math><mn>2</mn></math> でなければ，対称双線型形式と二次形式は一対一対応．</li>
+						</ul>
+					</article>
+				</article>
+				<article id="非特異二次形式" class="dfn">
+					<h4>非特異二次形式</h4>
+					<ul>
+						<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+						<li><math><mi>𝑉</mi></math> の<a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+						<li><math><mi>𝑉</mi></math> の<a href="#二次形式">二次形式</a> <math><mi>𝑞</mi><mo>:</mo><mrow><mi>𝑉</mi><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+						<li><a href="#二次形式"><math><mi>𝑞</mi></math> の極形式</a> <math><msub><mi>𝐵</mi><mi>𝑞</mi></msub><mo>:</mo><mrow><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+					</ul>
+					<p>を与える．</p>
+					<ul>
+						<li><math><mi>𝑞</mi></math> が<dfn>非特異</dfn><span lang="en">(non-singular)</span> であるとは，<math><msub><mi>𝐵</mi><mi>𝑞</mi></msub></math> が<a href="#非退化形式">非退化</a>であることを言う．</li>
+						<li><math><mi>𝑞</mi></math> が<dfn>特異</dfn><span lang="en">(singular)</span> であるとは，非特異でない，つまり <math><msub><mi>𝐵</mi><mi>𝑞</mi></msub></math> が<a href="#非退化形式">退化形式</a>であることを言う．</li>
+						<li><math><mi>𝑉</mi></math> の<a href="#部分線型空間">部分線型空間</a> <math><mi>𝑊</mi><mo>⊆</mo><mi>𝑉</mi></math> が <math><mi>𝑞</mi></math> に関して<dfn>完全特異</dfn><span lang="en">(totally singular)</span>であるとは，<math><msub><mi>𝐵</mi><mi>𝑞</mi></msub></math> が <math><mi>𝑈</mi></math> 上零となることを言う．</li>
+						<li>（<math><mi>𝕂</mi></math> の標数が <math><mn>2</mn></math> のとき，）<math><mi>𝑞</mi></math> が<dfn>完全特異</dfn><span lang="en">(totally singular)</span>であるとは，<math><mi>𝑉</mi></math> が <math><mi>𝑞</mi></math> に完全特異，つまり <math><msub><mi>𝐵</mi><mi>𝑞</mi></msub></math> が零となることを言う．</li>
+					</ul>
+					<article id="完全特異二次形式の同値な定義" class="thm">
+						<h4>完全特異二次形式の同値な定義</h4>
+						<ul>
+							<li>標数 <math><mn>2</mn></math> でない<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+							<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+							<li><math><mi>𝑉</mi></math> の<a href="#テンソル積">テンソル積</a> <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></math></li>
+							<li><math><mi>𝑉</mi></math> の<a href="#二次形式">二次形式</a> <math><mi>𝑞</mi><mo>:</mo><mrow><mi>𝑉</mi><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+							<li><a href="#二次形式"><math><mi>𝑞</mi></math> の極形式</a> <math><msub><mi>𝐵</mi><mi>𝑞</mi></msub><mo>:</mo><mrow><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑉</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math></li>
+						</ul>
+						<p>を与えると，<math><mi>𝑉</mi></math> の<a href="#部分線型空間">部分線型空間</a> <math><mi>𝑊</mi><mo>⊆</mo><mi>𝑉</mi></math> に対し，以下は同値：</p>
+						<ul>
+							<li><math><mi>𝑈</mi></math> は<a href="#完全特異">完全特異</a></li>
+							<li><math><mrow><mi>𝑞</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝑈</mi><mo>)</mo></mrow></mrow><mo>=</mo><mn>0</mn></math></li>
+						</ul>
+					</article>
+				</article>
+				<article class="proof">
+					<h4>証明</h4>
+					<p><a href="#二次形式の性質">二次形式の性質</a>より明らか．</p>
+				</article>
+				<article id="標数2の二次形式の性質" class="thm">
+					<h4>標数 <math><mn>2</mn></math> の二次形式の性質</h4>
+					<ul>
+						<li>標数 <math><mn>2</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><a href="#線型空間">線型空間</a> <math><mi>𝑉</mi></math></li>
+						<li><math><mi>𝑉</mi></math> の<a href="#交代形式">交代形式</a>のなす線型空間 <math><mi>SymBil</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝑉</mi><mo>)</mo></mrow></math>
+						<li><math><mi>𝑉</mi></math> の対称双線型形式のなす線型空間 <math><mi>AltBil</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝑉</mi><mo>)</mo></mrow></math>
+						<li><math><mi>𝑉</mi></math> の<a href="#二次形式">二次形式</a>のなす線型空間 <math><mi>Quad</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝑉</mi><mo>)</mo></mrow></math>
+						<li><math><mi>𝑉</mi></math> の<a href="#非特異二次形式">完全特異二次形式</a>のなす線型空間 <math><mi>TSQuad</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝑉</mi><mo>)</mo></mrow></math>
+						</li>
+					</ul>
+					<p>を与えると，以下が成り立つ：</p>
+					<ul>
+						<li>
+							<math>
+								<mn>0</mn>
+								<mo>↪</mo>
+								<mrow>
+									<mi>TSQuad</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>↪</mo>
+								<mrow>
+									<mi>Quad</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mover>
+									<mo>↠</mo>
+									<msub>
+										<mi>𝐵</mi><mi>-</mi>
+									</msub>
+								</mover>
+								<mrow>
+									<mi>AltBil</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>↠</mo>
+								<mn>0</mn>
+							</math>
+							は<a href="#線型空間の圏">線型空間の圏</a>における短完全列．ただし，<math><msub><mi>𝐵</mi><mi>-</mi></msub></math> は<a href="#二次形式">極形式</a>を取る操作．
+						</li>
+						<li>
+							<math>
+								<mn>0</mn>
+								<mo>↪</mo>
+								<mrow>
+									<mi>AltBil</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>↪</mo>
+								<mrow>
+									<mi>SymBil</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mover>
+									<mo>↠</mo>
+									<msub>
+										<mi>𝑞</mi><mi>-</mi>
+									</msub>
+								</mover>
+								<mrow>
+									<mi>TSQuad</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>↠</mo>
+								<mn>0</mn>
+							</math>
+							は<a href="#線型空間の圏">線型空間の圏</a>における短完全列．ただし，<math><msub><mi>𝑞</mi><mi>-</mi></msub></math> は，<a href="#二次形式">対称双線型が誘導する二次形式</a>を取る操作．
+						</li>
+					</ul>
+				</article>
+				<article class="proof">
+					<h4>証明</h4>
+					<p class="future-work"><math><mi>𝑉</mi></math> の基底の存在を仮定しない（有限次元とか）ならば，Bool素イデアル定理を仮定する必要があるらしい．</p>
+					<ul>
+						<li class="future-work">
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝑞</mi>
+									<mo>∈</mo>
+									<mrow>
+										<mi>Quad</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> に対し，<math>
+								<mrow>
+									<mo>∀</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>𝑣</mi><mo>∈</mo><mi>𝑉</mi>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<msub>
+											<mi>𝐵</mi><mi>𝑞</mi>
+										</msub>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑣</mi><mo>,</mo><mi>𝑣</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mrow>
+											<mi>𝑞</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mn>2</mn><mo>&it;</mo><mi>𝑣</mi>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>−</mo>
+										<mrow>
+											<mn>2</mn>
+											<mo>&it;</mo>
+											<mrow>
+												<mi>𝑞</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo><mi>𝑣</mi><mo>)</mo>
+												</mrow>
+											</mrow>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mn>2</mn>
+										<mo>&it;</mo>
+										<mrow>
+											<mi>𝑞</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑣</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mn>0</mn>
+								</mrow>
+							</math> より <math><mi>𝐵</mi><mi>𝑞</mi></math> は<a href="#交代形式">交代形式</a>．また<a href="#非特異二次形式">完全特異二次形式の定義</a>より <math>
+								<mrow>
+									<mi>ker</mi>
+									<mo>&af;</mo>
+									<msub>
+										<mi>𝐵</mi><mi>-</mi>
+									</msub>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mi>TSQuad</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+							</math> も明らか．
+						</li>
+						<li class="future-work">
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝐵</mi>
+									<mo>∈</mo>
+									<mrow>
+										<mi>SymBil</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> に対し，<a href="#二次形式の性質">極化恒等式</a>より <math><msub><mi>𝑞</mi><mi>𝐵</mi></msub></math> は<a href="#非特異二次形式">完全特異</a>．また，<a href="#交代形式">交代形式の定義</a>と <a href="#二次形式"><math><msub><mi>𝑞</mi><mi>-</mi></msub></math> の定義</a>より <math>
+								<mrow>
+									<mi>ker</mi>
+									<mo>&af;</mo>
+									<msub>
+										<mi>𝑞</mi><mi>-</mi>
+									</msub>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mi>AltBil</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+							</math> も明らか．
+						</li>
+					</ul>
 				</article>
 			</section>
 			<section>
@@ -4234,8 +4834,7 @@
 				<li>線型写像・変換の行列表示</li>
 				<li>正規直交系</li>
 				<li>Schmidtの直交化法</li>
-				<li>不変部分空間</li>
-				<li>補空間・直交補空間</li>
+				<li>直交補空間</li>
 				<li>計量同型</li>
 				<li>基底の取替とユニタリ，直交行列</li>
 				<li>随伴変換</li>
@@ -4244,7 +4843,6 @@
 				<li>スペクトル分解</li>
 				<li>Hermite変換</li>
 				<li>実計量空間・対称変換</li>
-				<li>二次形式</li>
 				<li>二次形式の符号</li>
 				<li>Lagrangeの方法</li>
 				<li>二次曲面・曲線</li>
