@@ -7,24 +7,69 @@
 		<meta name="description" content="特殊線型（A型）Lie代数とその量子化包絡代数"/>
 		<title>特殊線型（A型）Lie代数</title>
 		<style>
-			g.weight-integral:not(:has(circle:hover)) {
-				text {
-					display: none;
-					pointer-events: none;
-				}
-			}
-			g.weight-integral:has(circle:hover) {
-				circle {
-					opacity: 0.125;
-				}
-				> g:not(:has(circle:hover)) {
-					text {
+			figure.root-system {
+				svg:not(:has(circle:hover)) {
+					g.weight-integral:not(:has(circle:hover)) {
+						text, polygon {
+							display: none;
+							pointer-events: none;
+						}
+					}
+					+ table > tbody td > math {
 						display: none;
 					}
 				}
-			}
-			g.root:has(~ g.weight-integral circle:hover) {
-				opacity: 0.125;
+				svg:has(circle:hover) {
+					g.weight-integral {
+						circle {
+							opacity: 0.125;
+						}
+						> g:not(:has(circle:hover)) {
+							text, polygon {
+								display: none;
+							}
+						}
+					}
+				}
+				g.root:has(~ g.weight-integral circle:hover) {
+					opacity: 0.125;
+				}
+				svg:has(g.root-0-0 circle:hover) + table > tbody td > math:not(.root-0-0) {
+					display: none;
+				}
+				svg:has(g.root-1-0 circle:hover) + table > tbody td > math:not(.root-1-0) {
+					display: none;
+				}
+				svg:has(g.root-0-1 circle:hover) + table > tbody td > math:not(.root-0-1) {
+					display: none;
+				}
+				svg:has(g.root-2-0 circle:hover) + table > tbody td > math:not(.root-2-0) {
+					display: none;
+				}
+				svg:has(g.root-1-1 circle:hover) + table > tbody td > math:not(.root-1-1) {
+					display: none;
+				}
+				svg:has(g.root-0-2 circle:hover) + table > tbody td > math:not(.root-0-2) {
+					display: none;
+				}
+				svg:has(g.root-3-0 circle:hover) + table > tbody td > math:not(.root-3-0) {
+					display: none;
+				}
+				svg:has(g.root-0-3 circle:hover) + table > tbody td > math:not(.root-0-3) {
+					display: none;
+				}
+				svg:has(g.root-2-1 circle:hover) + table > tbody td > math:not(.root-2-1) {
+					display: none;
+				}
+				svg:has(g.root-1-2 circle:hover) + table > tbody td > math:not(.root-1-2) {
+					display: none;
+				}
+				svg:has(g.root-3-1 circle:hover) + table > tbody td > math:not(.root-3-1) {
+					display: none;
+				}
+				svg:has(g.root-1-3 circle:hover) + table > tbody td > math:not(.root-1-3) {
+					display: none;
+				}
 			}
 		</style>
 	</head>
@@ -282,10 +327,12 @@
 								</mrow>
 								<mrow>
 									<mrow>
-										<mi>𝑖</mi><mo>,</mo><mi>𝑗</mi>
+										<mi>𝑖</mi><mo>≠</mo><mi>𝑗</mi>
 									</mrow>
 									<mo>∈</mo>
-									<mi>𝑙</mi>
+									<mrow>
+										<mi>𝑙</mi><mo>+</mo><mn>1</mn>
+									</mrow>
 								</mrow>
 							</msub>
 							<mo>∪</mo>
@@ -294,33 +341,35 @@
 									<mo>{</mo>
 									<mrow>
 										<msub>
-											<mi>𝑒</mi>
-											<mrow>
-												<mi>𝑖</mi><mo>,</mo><mi>𝑖</mi>
-											</mrow>
+											<mi>ℎ</mi><mi>𝑖</mi>
 										</msub>
-										<mo>−</mo>
-										<msub>
-											<mi>𝑒</mi>
-											<mrow>
+										<mo>≔</mo>
+										<mrow>
+											<msub>
+												<mi>𝑒</mi>
 												<mrow>
-													<mi>𝑖</mi><mo>+</mo><mn>1</mn>
+													<mi>𝑖</mi><mo>,</mo><mi>𝑖</mi>
 												</mrow>
-												<mo>,</mo>
+											</msub>
+											<mo>−</mo>
+											<msub>
+												<mi>𝑒</mi>
 												<mrow>
-													<mi>𝑖</mi><mo>+</mo><mn>1</mn>
+													<mrow>
+														<mi>𝑖</mi><mo>+</mo><mn>1</mn>
+													</mrow>
+													<mo>,</mo>
+													<mrow>
+														<mi>𝑖</mi><mo>+</mo><mn>1</mn>
+													</mrow>
 												</mrow>
-											</mrow>
-										</msub>
+											</msub>
+										</mrow>
 									</mrow>
 									<mo>}</mo>
 								</mrow>
 								<mrow>
-									<mi>𝑖</mi>
-									<mo>∈</mo>
-									<mrow>
-										<mi>𝑙</mi><mo>−</mo><mn>1</mn>
-									</mrow>
+									<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 								</mrow>
 							</msub>
 						</math>
@@ -332,51 +381,20 @@
 							</msub>
 							<mo>≔</mo>
 							<mrow>
+								<mi>span</mi>
+								<mo>&af;</mo>
 								<msub>
-									<mi>𝑒</mi>
 									<mrow>
-										<mn>0</mn><mo>,</mo><mn>0</mn>
+										<mo>{</mo>
+										<msub>
+											<mi>ℎ</mi><mi>𝑖</mi>
+										</msub>
+										<mo>}</mo>
+									</mrow>
+									<mrow>
+										<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 									</mrow>
 								</msub>
-								<mo>⊕</mo>
-								<mrow>
-									<mi>span</mi>
-									<mo>&af;</mo>
-									<msub>
-										<mrow>
-											<mo>{</mo>
-											<mrow>
-												<msub>
-													<mi>𝑒</mi>
-													<mrow>
-														<mi>𝑖</mi><mo>,</mo><mi>𝑖</mi>
-													</mrow>
-												</msub>
-												<mo>−</mo>
-												<msub>
-													<mi>𝑒</mi>
-													<mrow>
-														<mrow>
-															<mi>𝑖</mi><mo>+</mo><mn>1</mn>
-														</mrow>
-														<mo>,</mo>
-														<mrow>
-															<mi>𝑖</mi><mo>+</mo><mn>1</mn>
-														</mrow>
-													</mrow>
-												</msub>
-											</mrow>
-											<mo>}</mo>
-										</mrow>
-										<mrow>
-											<mi>𝑖</mi>
-											<mo>∈</mo>
-											<mrow>
-												<mi>𝑙</mi><mo>−</mo><mn>1</mn>
-											</mrow>
-										</mrow>
-									</msub>
-								</mrow>
 							</mrow>
 						</math>
 					</li>
@@ -411,364 +429,1175 @@
 		</section>
 		<section>
 			<h2><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math></h2>
-			<figure>
-				<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
-					<defs>
-						<marker id="鏃-A2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-							<path d="M0 0L4 2L0 4Z" fill="#fff" />
-						</marker>
-					</defs>
-					<path class="fundamental-domain" d="M192 192L384 81.15V0H192Z" fill="#444" />
-					<g class="root">
-						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
-							<g class="root-simple">
-								<line x1="192" y1="192" x2="320" y2="192" />
-								<line x1="192" y1="192" x2="128" y2="81.15" />
+			<article id="3次元特殊線型Lie代数の性質" class="thm">
+				<h3><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math> の基本性質</h3>
+				<ul>
+					<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+					<li><math><mi>𝕂</mi></math> 上の <math><mn>3</mn></math> 次元<a href="#特殊線型Lie代数">特殊線型Lie代数</a> <math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math></li>
+					<li>
+						<math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math> の<a href="#特殊線型Lie代数">標準基底</a>
+						<math display="block">
+							<mo>{</mo>
+							<mrow>
+								<mrow>
+									<msub>
+										<mi>ℎ</mi><mo>+</mo>
+									</msub>
+									<mo>≔</mo>
+									<msub>
+										<mi>𝑒</mi>
+										<mrow>
+											<mn>0</mn><mo>,</mo><mn>1</mn>
+										</mrow>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mo>(</mo>
+										<mtable intent=":matrix">
+											<mtr>
+												<mtd><mn>0</mn></mtd>
+												<mtd><mn>1</mn></mtd>
+											</mtr>
+											<mtr>
+												<mtd><mn>0</mn></mtd>
+												<mtd><mn>0</mn></mtd>
+											</mtr>
+										</mtable>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<msub>
+										<mi>ℎ</mi><mo>−</mo>
+									</msub>
+									<mo>≔</mo>
+									<msub>
+										<mi>𝑒</mi>
+										<mrow>
+											<mn>1</mn><mo>,</mo><mn>0</mn>
+										</mrow>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mo>(</mo>
+										<mtable intent=":matrix">
+											<mtr>
+												<mtd><mn>0</mn></mtd>
+												<mtd><mn>0</mn></mtd>
+											</mtr>
+											<mtr>
+												<mtd><mn>1</mn></mtd>
+												<mtd><mn>0</mn></mtd>
+											</mtr>
+										</mtable>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mi>ℎ</mi>
+									<mo>≔</mo>
+									<msub>
+										<mi>ℎ</mi><mn>0</mn>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mo>(</mo>
+										<mtable intent=":matrix">
+											<mtr>
+												<mtd><mn>1</mn></mtd>
+												<mtd><mn>0</mn></mtd>
+											</mtr>
+											<mtr>
+												<mtd><mn>0</mn></mtd>
+												<mtd><mo>−</mo><mn>1</mn></mtd>
+											</mtr>
+										</mtable>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+							</mrow>
+							<mo>}</mo>
+						</math>
+					</li>
+				</ul>
+				<p>を与えると，以下が成り立つ：</p>
+				<ul>
+					<li>
+						<ul>
+							<li>
+								<math>
+									<msub>
+										<mi>𝛺</mi><mn>2</mn>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<msup>
+											<msub>
+												<mi>ℎ</mi><mn>0</mn>
+											</msub>
+											<mn>2</mn>
+										</msup>
+										<mo>+</mo>
+										<mrow>
+											<msub>
+												<mi>ℎ</mi><mn>0</mn>
+											</msub>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℎ</mi><mn>1</mn>
+											</msub>
+										</mrow>
+										<mo>+</mo>
+										<msup>
+											<msub>
+												<mi>ℎ</mi><mn>1</mn>
+											</msub>
+											<mn>2</mn>
+										</msup>
+										<mo>+</mo>
+										<mrow>
+											<mn>3</mn>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<msub>
+														<mi>ℎ</mi><mn>0</mn>
+													</msub>
+													<mo>+</mo>
+													<msub>
+														<mi>ℎ</mi><mn>1</mn>
+													</msub>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>3</mn>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</math>
+							</li>
+							<li>
+								<math>
+									<msub>
+										<mi>𝛺</mi><mn>3</mn>
+									</msub>
+									<mo>=</mo>
+									<mrow>
+										<mrow>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<msub>
+														<mi>ℎ</mi><mn>0</mn>
+													</msub>
+													<mo>−</mo>
+													<msub>
+														<mi>ℎ</mi><mn>1</mn>
+													</msub>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<msub>
+														<mi>ℎ</mi><mn>0</mn>
+													</msub>
+													<mo>+</mo>
+													<mrow>
+														<mn>2</mn>
+														<mo>&it;</mo>
+														<msub>
+															<mi>ℎ</mi><mn>1</mn>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<mn>3</mn>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<mn>2</mn>
+														<mo>&it;</mo>
+														<msub>
+															<mi>ℎ</mi><mn>0</mn>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<msub>
+														<mi>ℎ</mi><mn>1</mn>
+													</msub>
+													<mo>+</mo>
+													<mn>3</mn>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>9</mn>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<mrow>
+															<mo>(</mo>
+															<mrow>
+																<msub>
+																	<mi>ℎ</mi><mn>0</mn>
+																</msub>
+																<mo>+</mo>
+																<mrow>
+																	<mn>2</mn>
+																	<mo>&it;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mn>1</mn>
+																	</msub>
+																</mrow>
+																<mo>+</mo>
+																<mn>3</mn>
+															</mrow>
+															<mo>)</mo>
+														</mrow>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+													</mrow>
+													<mo>−</mo>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<mrow>
+															<mo>(</mo>
+															<mrow>
+																<mrow>
+																	<mn>2</mn>
+																	<mo>&it;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mn>0</mn>
+																	</msub>
+																</mrow>
+																<mo>+</mo>
+																<msub>
+																	<mi>ℎ</mi><mn>1</mn>
+																</msub>
+																<mo>+</mo>
+																<mn>3</mn>
+															</mrow>
+															<mo>)</mo>
+														</mrow>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<mrow>
+															<mo>(</mo>
+															<mrow>
+																<msub>
+																	<mi>ℎ</mi><mn>0</mn>
+																</msub>
+																<mo>−</mo>
+																<msub>
+																	<mi>ℎ</mi><mn>1</mn>
+																</msub>
+															</mrow>
+															<mo>)</mo>
+														</mrow>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>27</mn>
+											<mo>&it;</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>1</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+													<mo>+</mo>
+													<mrow>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>1</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>2</mn><mo>,</mo><mn>0</mn>
+															</mrow>
+														</msub>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝑒</mi>
+															<mrow>
+																<mn>0</mn><mo>,</mo><mn>2</mn>
+															</mrow>
+														</msub>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</math>
+							</li>
+						</ul>
+					</li>
+				</ul>
+			</article>
+			<figure class="root-system">
+				<div style="display: grid; grid-template-columns: 2fr 1fr;">
+					<svg id="root-A2" viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
+						<defs>
+							<marker id="鏃-A2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+								<path d="M0 0L4 2L0 4Z" fill="#fff" />
+							</marker>
+						</defs>
+						<polygon class="fundamental-domain" points="192,192 384,81.15 384,0 192,0" fill="#444" />
+						<g class="root">
+							<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
+								<g class="root-simple">
+									<line x1="192" y1="192" x2="320" y2="192" />
+									<line x1="192" y1="192" x2="128" y2="81.15" />
+								</g>
+								<line x1="192" y1="192" x2="256" y2="81.15" />
 							</g>
-							<line x1="192" y1="192" x2="256" y2="81.15" />
+							<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
+								<line x1="192" y1="192" x2="64" y2="192" />
+								<line x1="192" y1="192" x2="256" y2="302.85" />
+								<line x1="192" y1="192" x2="128" y2="302.85" />
+							</g>
 						</g>
-						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-A2)">
-							<line x1="192" y1="192" x2="64" y2="192" />
-							<line x1="192" y1="192" x2="256" y2="302.85" />
-							<line x1="192" y1="192" x2="128" y2="302.85" />
+						<g class="vertex" fill="#eee">
+							<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+							<foreignObject x="128" y="81.15" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+							<foreignObject x="256" y="155.05" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+							<foreignObject x="192" y="118.1" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
+							<foreignObject x="256" y="81.15" width="32" height="32" ><math><mi>𝜌</mi></math></foreignObject>
 						</g>
-					</g>
-					<g class="vertex" fill="#eee">
-						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-						<foreignObject x="128" y="81.15" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-						<foreignObject x="256" y="155.05" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-						<foreignObject x="192" y="118.1" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-					</g>
-					<g class="weight-integral" fill="#eee">
-						<g>
-							<g><text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text></g>
-							<g><circle cx="192" cy="192" r="6" /></g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="256" y="155.05">1</text>
-								<text x="128" y="155.05">1</text>
-								<text x="192" y="265.9">1</text>
+						<g class="weight-integral" fill="#fff">
+							<g class="root-0-0">
+								<g><text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text></g>
+								<g><circle cx="192" cy="192" r="6" /></g>
 							</g>
-							<g fill="#F00">
-								<circle class="weight-fundamental" cx="256" cy="155.05" r="6" />
-								<circle cx="128" cy="155.05" r="6" />
-								<circle cx="192" cy="265.9" r="6" />
+							<g class="root-1-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="256" y="155.05">1</text>
+									<text x="128" y="155.05">1</text>
+									<text x="192" y="265.9">1</text>
+								</g>
+								<polygon points="256,155.05 128,155.05 192,265.9" stroke="#ddd" fill="none" />
+								<g fill="#fdd">
+									<circle class="weight-fundamental" cx="256" cy="155.05" r="6" />
+									<circle cx="128" cy="155.05" r="6" />
+									<circle cx="192" cy="265.9" r="6" />
+								</g>
 							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="192" y="118.1">1</text>
-								<text x="128" y="228.95">1</text>
-								<text x="256" y="228.95">1</text>
+							<g class="root-0-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="192" y="118.1">1</text>
+									<text x="128" y="228.95">1</text>
+									<text x="256" y="228.95">1</text>
+								</g>
+								<polygon points="192,118.1 128,228.95 256,228.95" stroke="#ddd" fill="none" />
+								<g fill="#dfd">
+									<circle class="weight-fundamental" cx="192" cy="118.1" r="6" />
+									<circle cx="128" cy="228.95" r="6" />
+									<circle cx="256" cy="228.95" r="6" />
+								</g>
 							</g>
-							<g fill="#0F0">
-								<circle class="weight-fundamental" cx="192" cy="118.1" r="6" />
-								<circle cx="128" cy="228.95" r="6" />
-								<circle cx="256" cy="228.95" r="6" />
+							<g class="root-2-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="320" y="118.1">1</text>
+									<text x="64" y="118.1">1</text>
+									<text x="192" y="339.8">1</text>
+									<text x="192" y="118.1">1</text>
+									<text x="128" y="228.95">1</text>
+									<text x="256" y="228.95">1</text>
+								</g>
+								<polygon points="320,118.1 64,118.1 192,339.8" stroke="#ddd" fill="none" />
+								<g fill="#fbb">
+									<circle cx="320" cy="118.1" r="6" />
+									<circle cx="64" cy="118.1" r="6" />
+									<circle cx="192" cy="339.8" r="6" />
+								</g>
 							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="320" y="118.1">1</text>
-								<text x="64" y="118.1">1</text>
-								<text x="192" y="339.8">1</text>
-								<text x="192" y="118.1">1</text>
-								<text x="128" y="228.95">1</text>
-								<text x="256" y="228.95">1</text>
+							<g class="root-1-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="256" y="81.15">1</text>
+									<text x="128" y="81.15">1</text>
+									<text x="64" y="192">1</text>
+									<text x="128" y="302.85">1</text>
+									<text x="256" y="302.85">1</text>
+									<text x="320" y="192">1</text>
+									<text x="192" y="192">2</text>
+								</g>
+								<polygon points="256,81.15 128,81.15 64,192 128,302.85 256,302.85 320,192" stroke="#ddd" fill="none" />
+								<g fill="#ddd">
+									<circle cx="256" cy="81.15" r="6" />
+									<circle cx="128" cy="81.15" r="6" />
+									<circle cx="64" cy="192" r="6" />
+									<circle cx="128" cy="302.85" r="6" />
+									<circle cx="256" cy="302.85" r="6" />
+									<circle cx="320" cy="192" r="6" />
+								</g>
 							</g>
-							<g fill="#B00">
-								<circle cx="320" cy="118.1" r="6" />
-								<circle cx="64" cy="118.1" r="6" />
-								<circle cx="192" cy="339.8" r="6" />
+							<g class="root-0-2">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="192" y="44.2">1</text>
+									<text x="64" y="265.9">1</text>
+									<text x="320" y="265.9">1</text>
+									<text x="256" y="155.05">1</text>
+									<text x="128" y="155.05">1</text>
+									<text x="192" y="265.9">1</text>
+								</g>
+								<polygon points="192,44.2 64,265.9 320,265.9" stroke="#ddd" fill="none" />
+								<g fill="#bfb">
+									<circle cx="192" cy="44.2" r="6" />
+									<circle cx="64" cy="265.9" r="6" />
+									<circle cx="320" cy="265.9" r="6" />
+								</g>
 							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="256" y="81.15">1</text>
-								<text x="128" y="81.15">1</text>
-								<text x="64" y="192">1</text>
-								<text x="128" y="302.85">1</text>
-								<text x="256" y="302.85">1</text>
-								<text x="320" y="192">1</text>
-								<text x="192" y="192">2</text>
+							<g class="root-3-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="384" y="81.15">1</text>
+									<text x="0" y="81.15">1</text>
+									<text x="256" y="81.15">1</text>
+									<text x="128" y="81.15">1</text>
+									<text x="64" y="192">1</text>
+									<text x="128" y="302.85">1</text>
+									<text x="256" y="302.85">1</text>
+									<text x="320" y="192">1</text>
+									<text x="192" y="192">1</text>
+								</g>
+								<polygon points="384,81.15 0,81.15 192,412.55" stroke="#ddd" fill="none" />
+								<g fill="#f99">
+									<circle cx="384" cy="81.15" r="6" />
+									<circle cx="0" cy="81.15" r="6" />
+								</g>
 							</g>
-							<g fill="#FF0">
-								<circle cx="256" cy="81.15" r="6" />
-								<circle cx="128" cy="81.15" r="6" />
-								<circle cx="64" cy="192" r="6" />
-								<circle cx="128" cy="302.85" r="6" />
-								<circle cx="256" cy="302.85" r="6" />
-								<circle cx="320" cy="192" r="6" />
+							<g class="root-0-3">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="0" y="302.85">1</text>
+									<text x="384" y="302.85">1</text>
+									<text x="256" y="81.15">1</text>
+									<text x="128" y="81.15">1</text>
+									<text x="64" y="192">1</text>
+									<text x="128" y="302.85">1</text>
+									<text x="256" y="302.85">1</text>
+									<text x="320" y="192">1</text>
+									<text x="192" y="192">1</text>
+								</g>
+								<polygon points="192,-28.55 0,302.85 384,302.85" stroke="#ddd" fill="none" />
+								<g fill="#9f9">
+									<circle cx="0" cy="302.85" r="6" />
+									<circle cx="384" cy="302.85" r="6" />
+								</g>
 							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="192" y="44.2">1</text>
-								<text x="64" y="265.9">1</text>
-								<text x="320" y="265.9">1</text>
-								<text x="256" y="155.05">1</text>
-								<text x="128" y="155.05">1</text>
-								<text x="192" y="265.9">1</text>
+							<g class="root-2-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="320" y="44.2">1</text>
+									<text x="64" y="44.2">1</text>
+									<text x="0" y="155.05">1</text>
+									<text x="128" y="376.75">1</text>
+									<text x="256" y="376.75">1</text>
+									<text x="384" y="155.05">1</text>
+									<text x="192" y="44.2">1</text>
+									<text x="64" y="265.9">1</text>
+									<text x="320" y="265.9">1</text>
+									<text x="256" y="155.05">2</text>
+									<text x="128" y="155.05">2</text>
+									<text x="192" y="265.9">2</text>
+								</g>
+								<polygon points="320,44.2 64,44.2 0,155.05 128,376.75 256,376.75 384,155.05" stroke="#ddd" fill="none" />
+								<g fill="#dbb">
+									<circle cx="320" cy="44.2" r="6" />
+									<circle cx="64" cy="44.2" r="6" />
+									<circle cx="0" cy="155.05" r="6" />
+									<circle cx="128" cy="376.75" r="6" />
+									<circle cx="256" cy="376.75" r="6" />
+									<circle cx="384" cy="155.05" r="6" />
+								</g>
 							</g>
-							<g fill="#0B0">
-								<circle cx="192" cy="44.2" r="6" />
-								<circle cx="64" cy="265.9" r="6" />
-								<circle cx="320" cy="265.9" r="6" />
+							<g class="root-1-2">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="256" y="7.25">1</text>
+									<text x="128" y="7.25">1</text>
+									<text x="0" y="228.95">1</text>
+									<text x="64" y="339.8">1</text>
+									<text x="320" y="339.8">1</text>
+									<text x="384" y="228.95">1</text>
+									<text x="320" y="118.1">1</text>
+									<text x="64" y="118.1">1</text>
+									<text x="192" y="339.8">1</text>
+									<text x="192" y="118.1">2</text>
+									<text x="128" y="228.95">2</text>
+									<text x="256" y="228.95">2</text>
+								</g>
+								<polygon points="256,7.25 128,7.25 0,228.95 64,339.8 320,339.8 384,228.95" stroke="#ddd" fill="none" />
+								<g fill="#bdb">
+									<circle cx="256" cy="7.25" r="6" />
+									<circle cx="128" cy="7.25" r="6" />
+									<circle cx="0" cy="228.95" r="6" />
+									<circle cx="64" cy="339.8" r="6" />
+									<circle cx="320" cy="339.8" r="6" />
+									<circle cx="384" cy="228.95" r="6" />
+								</g>
 							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="384" y="81.15">1</text>
-								<text x="0" y="81.15">1</text>
-								<text x="256" y="81.15">1</text>
-								<text x="128" y="81.15">1</text>
-								<text x="64" y="192">1</text>
-								<text x="128" y="302.85">1</text>
-								<text x="256" y="302.85">1</text>
-								<text x="320" y="192">1</text>
-								<text x="192" y="192">1</text>
+							<g class="root-3-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="384" y="7.25">1</text>
+									<text x="0" y="7.25">1</text>
+									<text x="256" y="7.25">1</text>
+									<text x="128" y="7.25">1</text>
+									<text x="0" y="228.95">1</text>
+									<text x="64" y="339.8">1</text>
+									<text x="320" y="339.8">1</text>
+									<text x="384" y="228.95">1</text>
+									<text x="320" y="118.1">2</text>
+									<text x="64" y="118.1">2</text>
+									<text x="192" y="339.8">2</text>
+									<text x="192" y="118.1">2</text>
+									<text x="128" y="228.95">2</text>
+									<text x="256" y="228.95">2</text>
+								</g>
+								<polygon points="384,7.25 0,7.25 -64,118.1 128,450.65 256,450.65 448,118.1" stroke="#ddd" fill="none" />
+								<g fill="#d99">
+									<circle cx="384" cy="7.25" r="6" />
+									<circle cx="0" cy="7.25" r="6" />
+								</g>
 							</g>
-							<g fill="#800">
-								<circle cx="384" cy="81.15" r="6" />
-								<circle cx="0" cy="81.15" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="0" y="302.85">1</text>
-								<text x="384" y="302.85">1</text>
-								<text x="256" y="81.15">1</text>
-								<text x="128" y="81.15">1</text>
-								<text x="64" y="192">1</text>
-								<text x="128" y="302.85">1</text>
-								<text x="256" y="302.85">1</text>
-								<text x="320" y="192">1</text>
-								<text x="192" y="192">1</text>
-							</g>
-							<g fill="#080">
-								<circle cx="0" cy="302.85" r="6" />
-								<circle cx="384" cy="302.85" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="320" y="44.2">1</text>
-								<text x="64" y="44.2">1</text>
-								<text x="0" y="155.05">1</text>
-								<text x="128" y="376.75">1</text>
-								<text x="256" y="376.75">1</text>
-								<text x="384" y="155.05">1</text>
-								<text x="192" y="44.2">1</text>
-								<text x="64" y="265.9">1</text>
-								<text x="320" y="265.9">1</text>
-								<text x="256" y="155.05">2</text>
-								<text x="128" y="155.05">2</text>
-								<text x="192" y="265.9">2</text>
-							</g>
-							<g fill="#BF0">
-								<circle cx="320" cy="44.2" r="6" />
-								<circle cx="64" cy="44.2" r="6" />
-								<circle cx="0" cy="155.05" r="6" />
-								<circle cx="128" cy="376.75" r="6" />
-								<circle cx="256" cy="376.75" r="6" />
-								<circle cx="384" cy="155.05" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="256" y="7.25">1</text>
-								<text x="128" y="7.25">1</text>
-								<text x="0" y="228.95">1</text>
-								<text x="64" y="339.8">1</text>
-								<text x="320" y="339.8">1</text>
-								<text x="384" y="228.95">1</text>
-								<text x="320" y="118.1">1</text>
-								<text x="64" y="118.1">1</text>
-								<text x="192" y="339.8">1</text>
-								<text x="192" y="118.1">2</text>
-								<text x="128" y="228.95">2</text>
-								<text x="256" y="228.95">2</text>
-							</g>
-							<g fill="#BF0">
-								<circle cx="256" cy="7.25" r="6" />
-								<circle cx="128" cy="7.25" r="6" />
-								<circle cx="0" cy="228.95" r="6" />
-								<circle cx="64" cy="339.8" r="6" />
-								<circle cx="320" cy="339.8" r="6" />
-								<circle cx="384" cy="228.95" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="384" y="7.25">1</text>
-								<text x="0" y="7.25">1</text>
-								<text x="256" y="7.25">1</text>
-								<text x="128" y="7.25">1</text>
-								<text x="0" y="228.95">1</text>
-								<text x="64" y="339.8">1</text>
-								<text x="320" y="339.8">1</text>
-								<text x="384" y="228.95">1</text>
-								<text x="320" y="118.1">2</text>
-								<text x="64" y="118.1">2</text>
-								<text x="192" y="339.8">2</text>
-								<text x="192" y="118.1">2</text>
-								<text x="128" y="228.95">2</text>
-								<text x="256" y="228.95">2</text>
-							</g>
-							<g fill="#8F0">
-								<circle cx="384" cy="7.25" r="6" />
-								<circle cx="0" cy="7.25" r="6" />
-								<circle cx="0" cy="376.75" r="6" />
-								<circle cx="384" cy="376.75" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="0" y="376.75">1</text>
-								<text x="384" y="376.75">1</text>
-								<text x="320" y="44.2">1</text>
-								<text x="64" y="44.2">1</text>
-								<text x="0" y="155.05">1</text>
-								<text x="128" y="376.75">1</text>
-								<text x="256" y="376.75">1</text>
-								<text x="384" y="155.05">1</text>
-								<text x="192" y="44.2">2</text>
-								<text x="64" y="265.9">2</text>
-								<text x="320" y="265.9">2</text>
-								<text x="256" y="155.05">2</text>
-								<text x="128" y="155.05">2</text>
-								<text x="192" y="265.9">2</text>
-							</g>
-							<g fill="#F80">
-								<circle cx="0" cy="376.75" r="6" />
-								<circle cx="384" cy="376.75" r="6" />
-							</g>
-						</g>
-					</g>
-				</svg>
-				<figcaption><math><msub><mi>𝐴</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．領域外にある場合もあるので注意．</figcaption>
-			</figure>
-		</section>
-		<section>
-			<h2>後で移す</h2>
-			<figure>
-				<svg viewBox="0 0 384 443.4" width="384" role="img" aria-label="alt">
-					<defs>
-						<marker id="鏃-G2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
-							<path d="M0 0L4 2L0 4Z" fill="#fff" />
-						</marker>
-					</defs>
-					<path class="fundamental-domain" d="M192 221.7L320 0H192Z" fill="#444" />
-					<g class="root">
-						<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
-							<g class="root-simple">
-								<line x1="192" y1="221.7" x2="320" y2="221.7" />
-								<line x1="192" y1="221.7" x2="0" y2="110.85" />
-							</g>
-							<line x1="192" y1="221.7" x2="128" y2="110.85" />
-							<line x1="192" y1="221.7" x2="256" y2="110.85" />
-							<line x1="192" y1="221.7" x2="384" y2="110.85" />
-							<line x1="192" y1="221.7" x2="192" y2="0" />
-						</g>
-						<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
-							<line x1="192" y1="221.7" x2="64" y2="221.7" />
-							<line x1="192" y1="221.7" x2="384" y2="332.55" />
-							<line x1="192" y1="221.7" x2="256" y2="332.55" />
-							<line x1="192" y1="221.7" x2="128" y2="332.55" />
-							<line x1="192" y1="221.7" x2="0" y2="332.55" />
-							<line x1="192" y1="221.7" x2="192" y2="443.4" />
-						</g>
-					</g>
-					<g class="vertex" fill="#eee">
-						<foreignObject x="320" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
-						<foreignObject x="0" y="110.85" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
-						<foreignObject x="256" y="110.85" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
-						<foreignObject x="192" y="0" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
-					</g>
-					<g class="weight-integral" fill="#eee">
-						<g>
-							<text x="192" y="221.7" text-anchor="middle" dominant-baseline="middle">1</text>
-							<g><circle cx="192" cy="221.7" r="6" /></g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="256" y="110.85">1</text>
-								<text x="128" y="110.85">1</text>
-								<text x="64" y="221.7">1</text>
-								<text x="256" y="332.55">1</text>
-								<text x="128" y="332.55">1</text>
-								<text x="320" y="221.7">1</text>
-								<text x="192" y="221.7">1</text>
-							</g>
-							<g fill="#F00">
-								<circle class="weight-fundamental" cx="256" cy="110.85" r="6" />
-								<circle cx="128" cy="110.85" r="6" />
-								<circle cx="64" cy="221.7" r="6" />
-								<circle cx="256" cy="332.55" r="6" />
-								<circle cx="128" cy="332.55" r="6" />
-								<circle cx="320" cy="221.7" r="6" />
+							<g class="root-1-3">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="384" y="376.75">1</text>
+									<text x="0" y="376.75">1</text>
+									<text x="320" y="44.2">1</text>
+									<text x="64" y="44.2">1</text>
+									<text x="0" y="155.05">1</text>
+									<text x="128" y="376.75">1</text>
+									<text x="256" y="376.75">1</text>
+									<text x="384" y="155.05">1</text>
+									<text x="192" y="44.2">2</text>
+									<text x="64" y="265.9">2</text>
+									<text x="320" y="265.9">2</text>
+									<text x="256" y="155.05">2</text>
+									<text x="128" y="155.05">2</text>
+									<text x="192" y="265.9">2</text>
+								</g>
+								<polygon points="256,-66.65 128,-66.65 -64,265.9 0,376.75 384,376.75 448,265.9" stroke="#ddd" fill="none" />
+								<g fill="#9d9">
+									<circle cx="0" cy="376.75" r="6" />
+									<circle cx="384" cy="376.75" r="6" />
+								</g>
 							</g>
 						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="192" y="0">1</text>
-								<text x="0" y="110.85">1</text>
-								<text x="0" y="332.55">1</text>
-								<text x="192" y="443.4">1</text>
-								<text x="384" y="332.55">1</text>
-								<text x="384" y="110.85">1</text>
-								<text x="256" y="110.85">1</text>
-								<text x="128" y="110.85">1</text>
-								<text x="64" y="221.7">1</text>
-								<text x="256" y="332.55">1</text>
-								<text x="128" y="332.55">1</text>
-								<text x="320" y="221.7">1</text>
-								<text x="192" y="221.7">2</text>
-							</g>
-							<g fill="#0F0">
-								<circle class="weight-fundamental" cx="192" cy="0" r="6" />
-								<circle cx="0" cy="110.85" r="6" />
-								<circle cx="0" cy="332.55" r="6" />
-								<circle cx="192" cy="443.4" r="6" />
-								<circle cx="384" cy="332.55" r="6" />
-								<circle cx="384" cy="110.85" r="6" />
-							</g>
-						</g>
-						<g>
-							<g text-anchor="middle" dominant-baseline="middle">
-								<text x="320" y="0">1</text>
-								<text x="64" y="0">1</text>
-								<text x="64" y="443.4">1</text>
-								<text x="320" y="443.4">1</text>
-								<text x="192" y="0">1</text>
-								<text x="0" y="110.85">1</text>
-								<text x="0" y="332.55">1</text>
-								<text x="192" y="443.4">1</text>
-								<text x="384" y="332.55">1</text>
-								<text x="384" y="110.85">1</text>
-								<text x="256" y="110.85">2</text>
-								<text x="128" y="110.85">2</text>
-								<text x="64" y="221.7">2</text>
-								<text x="256" y="332.55">2</text>
-								<text x="128" y="332.55">2</text>
-								<text x="320" y="221.7">2</text>
-								<text x="192" y="221.7">3</text>
-							</g>
-							<g fill="#B00">
-								<circle cx="320" cy="0" r="6" />
-								<circle cx="64" cy="0" r="6" />
-								<circle cx="64" cy="443.4" r="6" />
-								<circle cx="320" cy="443.4" r="6" />
-							</g>
-						</g>
-					</g>
-				</svg>
-				<figcaption><math><msub><mi>𝐺</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．領域外にある場合もあるので注意．</figcaption>
+					</svg>
+					<table>
+						<tbody>
+							<tr>
+								<th scope="row">最高ウェイト</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0"><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-0-1"><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-2-0"><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-1-1"><msub><mi>𝜆</mi><mn>0</mn></msub><mo>+</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-0-2"><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-3-0"><mn>3</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-0-3"><mn>3</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-2-1"><mrow><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></mrow><mo>+</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-1-2"><msub><mi>𝜆</mi><mn>0</mn></msub><mo>+</mo><mrow><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>1</mn></msub></mrow></math><math class="root-3-1"><mrow><mn>3</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></mrow><mo>+</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-1-3"><msub><mi>𝜆</mi><mn>0</mn></msub><mo>+</mo><mrow><mn>3</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>1</mn></msub></mrow></math></td>
+							</tr>
+							<tr>
+								<th scope="row">次元</th>
+								<td><math class="root-0-0"><mn>1</mn></math><math class="root-1-0 root-0-1"><mn>3</mn></math><math class="root-2-0 root-0-2"><mn>6</mn></math><math class="root-1-1"><mn>8</mn></math><math class="root-3-0 root-0-3"><mn>10</mn></math><math class="root-2-1 root-1-2"><mn>15</mn></math><math class="root-3-1 root-1-3"><mn>24</mn></math></td>
+							</tr>
+							<tr>
+								<th scope="row"><math><mn>2</mn></math> 次のCasimir</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0 root-0-1"><mn>4</mn></math><math class="root-2-0 root-0-2"><mn>10</mn></math><math class="root-1-1"><mn>9</mn></math><math class="root-3-0 root-0-3"><mn>18</mn></math><math class="root-2-1 root-1-2"><mn>16</mn></math><math class="root-3-1 root-1-3"><mn>25</mn></math></td>
+							</tr>
+							<tr>
+								<th scope="row"><math><mn>3</mn></math> 次のCasimir</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0"><mn>20</mn></math><math class="root-0-1"><mo>−</mo><mn>20</mn></math><math class="root-2-0"><mn>70</mn></math><math class="root-0-2"><mo>−</mo><mn>70</mn></math><math class="root-1-1"><mn>0</mn></math><math class="root-3-0"><mn>162</mn></math><math class="root-0-3"><mo>−</mo><mn>162</mn></math><math class="root-2-1"><mn>56</mn></math><math class="root-1-2"><mo>−</mo><mn>56</mn></math><math class="root-3-1"><mn>160</mn></math><math class="root-1-3"><mo>−</mo><mn>160</mn></math></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<figcaption><math><msub><mi>𝐴</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．描画領域外にある場合もあるので注意．</figcaption>
 			</figure>
 		</section>
 		<section>
 			<h2><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>4</mn></msup><mo>)</mo></mrow></math></h2>
+			<article id="4次元特殊線型Lie代数の性質" class="thm">
+				<h3><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>4</mn></msup><mo>)</mo></mrow></math> の基本性質</h3>
+				<ul>
+					<li><a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+					<li><math><mi>𝕂</mi></math> 上の <math><mn>4</mn></math> 次元<a href="#特殊線型Lie代数">特殊線型Lie代数</a> <math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>4</mn></msup><mo>)</mo></mrow></math></li>
+					<li>
+						<math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>3</mn></msup><mo>)</mo></mrow></math> の<a href="#特殊線型Lie代数">標準基底</a>
+						<math display="block">
+							<mo>{</mo>
+							<mo>}</mo>
+						</math>
+					</li>
+				</ul>
+				<p>を与えると，以下が成り立つ：</p>
+			</article>
+		</section>
+		<section>
+			<h2>後で移す</h2>
+			<ul>
+				<li>
+					<math>
+						<msub>
+							<mi>𝛺</mi><mn>2</mn>
+						</msub>
+						<mo>=</mo>
+						<mrow>
+							<mrow>
+								<mfrac>
+									<mn>2</mn><mn>3</mn>
+								</mfrac>
+								<mo>&it;</mo>
+								<mrow>
+									<mo>(</mo>
+									<mrow>
+										<msup>
+											<msub>
+												<mi>ℎ</mi><mn>0</mn>
+											</msub>
+											<mn>2</mn>
+										</msup>
+										<mo>+</mo>
+										<mrow>
+											<mn>3</mn>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℎ</mi><mn>0</mn>
+											</msub>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℎ</mi><mn>1</mn>
+											</msub>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>3</mn>
+											<mo>&it;</mo>
+											<msup>
+												<msub>
+													<mi>ℎ</mi><mn>1</mn>
+												</msub>
+												<mn>2</mn>
+											</msup>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>5</mn>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℎ</mi><mn>0</mn>
+											</msub>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mn>9</mn>
+											<mo>&it;</mo>
+											<msub>
+												<mi>ℎ</mi><mn>1</mn>
+											</msub>
+										</mrow>
+									</mrow>
+									<mo>)</mo>
+								</mrow>
+							</mrow>
+							<mo>+</mo>
+							<mi>?</mi>
+						</mrow>
+					</math>
+				</li>
+				<li>
+					<math>
+						<msub>
+							<mi>𝛺</mi><mn>6</mn>
+						</msub>
+						<mo>=</mo>
+						<mrow>
+							<mrow>
+								<mrow>
+									<msup>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>ℎ</mi><mn>1</mn>
+												</msub>
+												<mo>+</mo>
+												<mn>1</mn>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mn>2</mn>
+									</msup>
+									<mo>&it;</mo>
+									<msup>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>ℎ</mi><mn>0</mn>
+												</msub>
+												<mo>+</mo>
+												<msub>
+													<mi>ℎ</mi><mn>1</mn>
+												</msub>
+												<mo>+</mo>
+												<mn>2</mn>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mn>2</mn>
+									</msup>
+									<mo>&it;</mo>
+									<msup>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>ℎ</mi><mn>0</mn>
+												</msub>
+												<mo>+</mo>
+												<mrow>
+													<mn>2</mn>
+													<mo>&it;</mo>
+													<msub>
+														<mi>ℎ</mi><mn>1</mn>
+													</msub>
+												</mrow>
+												<mo>+</mo>
+												<mn>3</mn>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mn>2</mn>
+									</msup>
+								</mrow>
+								<mo>−</mo>
+								<mn>36</mn>
+							</mrow>
+							<mo>+</mo>
+							<mi>?</mi>
+						</mrow>
+					</math>
+				</li>
+			</ul>
+			<figure class="root-system">
+				<div style="display: grid; grid-template-columns: 2fr 1fr;">
+					<svg viewBox="0 0 384 384" width="384" role="img" aria-label="alt">
+						<defs>
+							<marker id="鏃-G2" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto">
+								<path d="M0 0L4 2L0 4Z" fill="#fff" />
+							</marker>
+						</defs>
+						<polygon class="fundamental-domain" points="192,192 302.85,0 192,0" fill="#444" />
+						<g class="root">
+							<g class="root-positive" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
+								<g class="root-simple">
+									<line x1="192" y1="192" x2="265.9" y2="192" />
+									<line x1="192" y1="192" x2="81.15" y2="128" />
+								</g>
+								<line x1="192" y1="192" x2="302.85" y2="128" />
+								<line x1="192" y1="192" x2="228.95" y2="128" />
+								<line x1="192" y1="192" x2="155.05" y2="128" />
+								<line x1="192" y1="192" x2="192" y2="64" />
+							</g>
+							<g class="root-negative" stroke="#eee" stroke-width="2" marker-end="url(#鏃-G2)">
+								<line x1="192" y1="192" x2="118.1" y2="192" />
+								<line x1="192" y1="192" x2="302.85" y2="256" />
+								<line x1="192" y1="192" x2="81.15" y2="256" />
+								<line x1="192" y1="192" x2="155.05" y2="256" />
+								<line x1="192" y1="192" x2="228.95" y2="256" />
+								<line x1="192" y1="192" x2="192" y2="320" />
+							</g>
+						</g>
+						<g class="vertex" fill="#eee">
+							<foreignObject x="265.9" y="192" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>0</mn></msub></math></foreignObject>
+							<foreignObject x="81.15" y="128" width="32" height="32" ><math><msub><mi>𝛼</mi><mn>1</mn></msub></math></foreignObject>
+							<foreignObject x="228.95" y="128" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>0</mn></msub></math></foreignObject>
+							<foreignObject x="192" y="64" width="32" height="32" ><math><msub><mi>𝜆</mi><mn>1</mn></msub></math></foreignObject>
+							<foreignObject x="228.95" y="0" width="32" height="32" ><math><mi>𝜌</mi></math></foreignObject>
+						</g>
+						<g class="weight-integral" fill="#fff">
+							<g class="root-0-0">
+								<text x="192" y="192" text-anchor="middle" dominant-baseline="middle">1</text>
+								<g><circle cx="192" cy="192" r="6" /></g>
+							</g>
+							<g class="root-1-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="228.95" y="128">1</text>
+									<text x="155.05" y="128">1</text>
+									<text x="118.1" y="192">1</text>
+									<text x="155.05" y="256">1</text>
+									<text x="228.95" y="256">1</text>
+									<text x="265.9" y="192">1</text>
+									<text x="192" y="192">1</text>
+								</g>
+								<polygon points="228.95,128 155.05,128 118.1,192 155.05,256 228.95,256 265.9,192" stroke="#ddd" fill="none" />
+								<g fill="#fdd">
+									<circle class="weight-fundamental" cx="228.95" cy="128" r="6" />
+									<circle cx="155.05" cy="128" r="6" />
+									<circle cx="118.1" cy="192" r="6" />
+									<circle cx="155.05" cy="256" r="6" />
+									<circle cx="228.95" cy="256" r="6" />
+									<circle cx="265.9" cy="192" r="6" />
+								</g>
+							</g>
+							<g class="root-0-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="192" y="64">1</text>
+									<text x="81.15" y="128">1</text>
+									<text x="81.15" y="256">1</text>
+									<text x="192" y="320">1</text>
+									<text x="302.85" y="256">1</text>
+									<text x="302.85" y="128">1</text>
+									<text x="228.95" y="128">1</text>
+									<text x="155.05" y="128">1</text>
+									<text x="118.1" y="192">1</text>
+									<text x="155.05" y="256">1</text>
+									<text x="228.95" y="256">1</text>
+									<text x="265.9" y="192">1</text>
+									<text x="192" y="192">2</text>
+								</g>
+								<polygon points="192,64 81.15,128 81.15,256 192,320 302.85,256 302.85,128" stroke="#ddd" fill="none" />
+								<g fill="#dfd">
+									<circle class="weight-fundamental" cx="192" cy="64" r="6" />
+									<circle cx="81.15" cy="128" r="6" />
+									<circle cx="81.15" cy="256" r="6" />
+									<circle cx="192" cy="320" r="6" />
+									<circle cx="302.85" cy="256" r="6" />
+									<circle cx="302.85" cy="128" r="6" />
+								</g>
+							</g>
+							<g class="root-2-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="265.9" y="64">1</text>
+									<text x="118.1" y="64">1</text>
+									<text x="44.2" y="192">1</text>
+									<text x="118.1" y="320">1</text>
+									<text x="265.9" y="320">1</text>
+									<text x="339.8" y="192">1</text>
+									<text x="192" y="64">1</text>
+									<text x="81.15" y="128">1</text>
+									<text x="81.15" y="256">1</text>
+									<text x="192" y="320">1</text>
+									<text x="302.85" y="256">1</text>
+									<text x="302.85" y="128">1</text>
+									<text x="228.95" y="128">2</text>
+									<text x="155.05" y="128">2</text>
+									<text x="118.1" y="192">2</text>
+									<text x="155.05" y="256">2</text>
+									<text x="228.95" y="256">2</text>
+									<text x="265.9" y="192">2</text>
+									<text x="192" y="192">3</text>
+								</g>
+								<polygon points="265.9,64 118.1,64 44.2,192 118.1,320 265.9,320 339.8,192" stroke="#ddd" fill="none" />
+								<g fill="#fbb">
+									<circle cx="265.9" cy="64" r="6" />
+									<circle cx="118.1" cy="64" r="6" />
+									<circle cx="44.2" cy="192" r="6" />
+									<circle cx="118.1" cy="320" r="6" />
+									<circle cx="265.9" cy="320" r="6" />
+									<circle cx="339.8" cy="192" r="6" />
+								</g>
+							</g>
+							<g class="root-1-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="228.95" y="0">1</text>
+									<text x="155.05" y="0">1</text>
+									<text x="44.2" y="64">1</text>
+									<text x="7.25" y="128">1</text>
+									<text x="7.25" y="256">1</text>
+									<text x="44.2" y="320">1</text>
+									<text x="155.05" y="384">1</text>
+									<text x="228.95" y="384">1</text>
+									<text x="339.8" y="320">1</text>
+									<text x="376.75" y="256">1</text>
+									<text x="376.75" y="128">1</text>
+									<text x="339.8" y="64">1</text>
+									<text x="265.9" y="64">2</text>
+									<text x="118.1" y="64">2</text>
+									<text x="44.2" y="192">2</text>
+									<text x="118.1" y="320">2</text>
+									<text x="265.9" y="320">2</text>
+									<text x="339.8" y="192">2</text>
+									<text x="192" y="64">2</text>
+									<text x="81.15" y="128">2</text>
+									<text x="81.15" y="256">2</text>
+									<text x="192" y="320">2</text>
+									<text x="302.85" y="256">2</text>
+									<text x="302.85" y="128">2</text>
+									<text x="228.95" y="128">4</text>
+									<text x="155.05" y="128">4</text>
+									<text x="118.1" y="192">4</text>
+									<text x="155.05" y="256">4</text>
+									<text x="228.95" y="256">4</text>
+									<text x="265.9" y="192">4</text>
+									<text x="192" y="192">4</text>
+								</g>
+								<polygon points="228.95,0 155.05,0 44.2,64 7.25,128 7.25,256 44.2,320 155.05,384 228.95,384 339.8,320 376.75,256 376.75,128 339.8,64" stroke="#ddd" fill="none" />
+								<g fill="#ddd">
+									<circle cx="228.95" cy="0" r="6" />
+									<circle cx="155.05" cy="0" r="6" />
+									<circle cx="44.2" cy="64" r="6" />
+									<circle cx="7.25" cy="128" r="6" />
+									<circle cx="7.25" cy="256" r="6" />
+									<circle cx="44.2" cy="320" r="6" />
+									<circle cx="155.05" cy="384" r="6" />
+									<circle cx="228.95" cy="384" r="6" />
+									<circle cx="339.8" cy="320" r="6" />
+									<circle cx="376.75" cy="256" r="6" />
+									<circle cx="376.75" cy="128" r="6" />
+									<circle cx="339.8" cy="64" r="6" />
+								</g>
+							</g>
+							<g class="root-3-0">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="302.85" y="0">1</text>
+									<text x="81.15" y="0">1</text>
+									<text x="81.15" y="384">1</text>
+									<text x="302.85" y="384">1</text>
+									<text x="228.95" y="0">1</text>
+									<text x="155.05" y="0">1</text>
+									<text x="44.2" y="64">1</text>
+									<text x="7.25" y="128">1</text>
+									<text x="7.25" y="256">1</text>
+									<text x="44.2" y="320">1</text>
+									<text x="155.05" y="384">1</text>
+									<text x="228.95" y="384">1</text>
+									<text x="339.8" y="320">1</text>
+									<text x="376.75" y="256">1</text>
+									<text x="376.75" y="128">1</text>
+									<text x="339.8" y="64">1</text>
+									<text x="265.9" y="64">2</text>
+									<text x="118.1" y="64">2</text>
+									<text x="44.2" y="192">2</text>
+									<text x="118.1" y="320">2</text>
+									<text x="265.9" y="320">2</text>
+									<text x="339.8" y="192">2</text>
+									<text x="192" y="64">3</text>
+									<text x="81.15" y="128">3</text>
+									<text x="81.15" y="256">3</text>
+									<text x="192" y="320">3</text>
+									<text x="302.85" y="256">3</text>
+									<text x="302.85" y="128">3</text>
+									<text x="228.95" y="128">4</text>
+									<text x="155.05" y="128">4</text>
+									<text x="118.1" y="192">4</text>
+									<text x="155.05" y="256">4</text>
+									<text x="228.95" y="256">4</text>
+									<text x="265.9" y="192">4</text>
+									<text x="192" y="192">5</text>
+								</g>
+								<polygon points="302.85,0 81.15,0 -29.7,192 81.15,384 302.85,384 413.7,192" stroke="#ddd" fill="none" />
+								<g fill="#f99">
+									<circle cx="302.85" cy="0" r="6" />
+									<circle cx="81.15" cy="0" r="6" />
+									<circle cx="81.15" cy="384" r="6" />
+									<circle cx="302.85" cy="384" r="6" />
+								</g>
+							</g>
+							<g class="root-2-1">
+								<g text-anchor="middle" dominant-baseline="middle">
+									<text x="376.75" y="0">1</text>
+									<text x="7.25" y="0">1</text>
+									<text x="7.25" y="384">1</text>
+									<text x="376.75" y="384">1</text>
+									<text x="302.85" y="0">2</text>
+									<text x="81.15" y="0">2</text>
+									<text x="81.15" y="384">2</text>
+									<text x="302.85" y="384">2</text>
+									<text x="228.95" y="0">3</text>
+									<text x="155.05" y="0">3</text>
+									<text x="44.2" y="64">3</text>
+									<text x="7.25" y="128">3</text>
+									<text x="7.25" y="256">3</text>
+									<text x="44.2" y="320">3</text>
+									<text x="155.05" y="384">3</text>
+									<text x="228.95" y="384">3</text>
+									<text x="339.8" y="320">3</text>
+									<text x="376.75" y="256">3</text>
+									<text x="376.75" y="128">3</text>
+									<text x="339.8" y="64">3</text>
+									<text x="265.9" y="64">5</text>
+									<text x="118.1" y="64">5</text>
+									<text x="44.2" y="192">5</text>
+									<text x="118.1" y="320">5</text>
+									<text x="265.9" y="320">5</text>
+									<text x="339.8" y="192">5</text>
+									<text x="192" y="64">6</text>
+									<text x="81.15" y="128">6</text>
+									<text x="81.15" y="256">6</text>
+									<text x="192" y="320">6</text>
+									<text x="302.85" y="256">6</text>
+									<text x="302.85" y="128">6</text>
+									<text x="228.95" y="128">8</text>
+									<text x="155.05" y="128">8</text>
+									<text x="118.1" y="192">8</text>
+									<text x="155.05" y="256">8</text>
+									<text x="228.95" y="256">8</text>
+									<text x="265.9" y="192">8</text>
+									<text x="192" y="192">9</text>
+								</g>
+								<polygon points="265.9,-64 118.1,-64 7.25,0 -66.65,128 -66.65,256 7.25,384 118.1,448 265.9,448 376.75,384 450.65,256 450.65,128 376.75,0" stroke="#ddd" fill="none" />
+								<g fill="#dbb">
+									<circle cx="7.25" cy="0" r="6" />
+									<circle cx="7.25" cy="384" r="6" />
+									<circle cx="376.75" cy="384" r="6" />
+									<circle cx="376.75" cy="0" r="6" />
+								</g>
+							</g>
+						</g>
+					</svg>
+					<table>
+						<tbody>
+							<tr>
+								<th scope="row">最高ウェイト</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0"><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-0-1"><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-2-0"><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-1-1"><msub><mi>𝜆</mi><mn>0</mn></msub><mo>+</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math><math class="root-3-0"><mn>3</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></math><math class="root-2-1"><mrow><mn>2</mn><mo>&it;</mo><msub><mi>𝜆</mi><mn>0</mn></msub></mrow><mo>+</mo><msub><mi>𝜆</mi><mn>1</mn></msub></math></td>
+							</tr>
+							<tr>
+								<th scope="row">次元</th>
+								<td><math class="root-0-0"><mn>1</mn></math><math class="root-1-0"><mn>7</mn></math><math class="root-0-1"><mn>14</mn></math><math class="root-2-0"><mn>27</mn></math><math class="root-1-1"><mn>64</mn></math><math class="root-3-0"><mn>77</mn></math><math class="root-2-1"><mn>189</mn></math></td>
+							</tr>
+							<tr>
+								<th scope="row"><math><mn>2</mn></math> 次のCasimir</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0"><mn>4</mn></math><math class="root-0-1"><mn>8</mn></math><math class="root-2-0"><mfrac><mn>28</mn><mn>3</mn></mfrac></math><math class="root-1-1"><mn>14</mn></math><math class="root-3-0"><mn>16</mn></math><math class="root-2-1"><mfrac><mn>64</mn><mn>3</mn></mfrac></math></td>
+							</tr>
+							<tr>
+								<th scope="row"><math><mn>6</mn></math> 次のCasimir</th>
+								<td><math class="root-0-0"><mn>0</mn></math><math class="root-1-0"><mn>108</mn></math><math class="root-0-1 root-3-0"><mn>864</mn></math><math class="root-2-0"><mn>364</mn></math><math class="root-1-1"><mn>2268</mn></math><math class="root-2-1"><mn>4864</mn></math></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<figcaption><math><msub><mi>𝐺</mi><mn>2</mn></msub></math> のルート系．点にカーソルを合わせると，重複度が表示されます．描画領域外にある場合もあるので注意．</figcaption>
+			</figure>
 		</section>
 		<section class="references">
 			<h2>参考文献</h2>

@@ -162,7 +162,7 @@ svg.inline-text {
 
 math {
 	overflow-wrap: break-word;
-	font-family: "Latin Modern Math";
+	font-family: "Latin Modern Math", math;
 }
 
 /* mi {
