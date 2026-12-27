@@ -44161,7 +44161,7 @@
 						<li>
 							<ul>
 								<li>
-									<a href="#Killing形式の性質">Killing形式の性質</a>より，<math><mi>𝔤</mi></math> の<a href="#可換">可換</a><a href="#イデアル">イデアル</a>は<a href="#零Lie代数">零</a>のみ．<math><mi>𝔤</mi></math> は<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>なので，極小イデアル <math><mi>𝔦</mi></math> が取れて，これは<a href="#単純Lie代数">単純イデアル</a>．<math><mi>𝔦</mi></math> の <math><mi>𝜅</mi></math> に関する直交補空間を <math><msup><mi>𝔦</mi><mo>⊥</mo></msup></math> とすると，<a href="../../module/linear-algebra/index.html#直和">線型空間の直和</a>として
+									<math><mi>𝔤</mi></math> は<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>なので，極小イデアル <math><mi>𝔦</mi></math> が取れて，これは<a href="#単純Lie代数">単純イデアル</a>．<math><mi>𝔦</mi></math> の <math><mi>𝜅</mi></math> に関する直交補空間を <math><msup><mi>𝔦</mi><mo>⊥</mo></msup></math> とすると，<a href="../../module/linear-algebra/index.html#直和">線型空間の直和</a>として
 									<math>
 										<mi>𝔤</mi>
 										<mo>=</mo>
@@ -44240,7 +44240,7 @@
 										<mrow>
 											<mo>{</mo><mn>0</mn><mo>}</mo>
 										</mrow>
-									</math> より，<a href="#直和">Lie代数の直和</a>として <math>
+									</math> ．よって，<a href="#直和">Lie代数の直和</a>として <math>
 										<mi>𝔤</mi>
 										<mo>=</mo>
 										<mrow>
@@ -44250,7 +44250,7 @@
 												<mi>𝔦</mi><mo>⊥</mo>
 											</msup>
 										</mrow>
-									</math> ．仮定よりこれは<a href="#可換">可換</a>でない．<math><msup><mi>𝔦</mi><mo>⊥</mo></msup></math> について，同様に繰り返すことで，<math><mi>𝔤</mi></math> は<a href="#無中心単純Lie代数">無中心半単純Lie代数</a>とわかる．
+									</math> ．<a href="#Killing形式の性質">Killing形式の性質</a>より <math><mi>𝔤</mi></math> の<a href="#可換">可換</a><a href="#イデアル">イデアル</a>は<a href="#零Lie代数">零</a>のみなので，<math><mi>𝔦</mi></math> は<a href="#可換">可換</a>でない．<math><msup><mi>𝔦</mi><mo>⊥</mo></msup></math> について，同様に繰り返すことで，<math><mi>𝔤</mi></math> は<a href="#無中心単純Lie代数">無中心半単純Lie代数</a>とわかる．
 								</li>
 								<li><a href="#根基の存在">根基の性質</a>より明らか．</li>
 							</ul>
@@ -44558,18 +44558,24 @@
 									任意の<a href="#ルート">ルート</a> <math><mi>𝛼</mi><mo>∈</mo><mi>𝛷</mi></math> に対し，
 									<math>
 										<mrow>
-											<mi>𝛼</mi>
-											<mo>&af;</mo>
 											<mrow>
-												<mo>(</mo>
-												<msub>
-													<mi>𝑡</mi><mi>𝛼</mi>
-												</msub>
-												<mo>)</mo>
+												<mi>𝛼</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<msub>
+														<mi>𝑡</mi><mi>𝛼</mi>
+													</msub>
+													<mo>)</mo>
+												</mrow>
 											</mrow>
+											<mo>=</mo>
+											<mn>0</mn>
 										</mrow>
-										<mo>≠</mo>
-										<mn>0</mn>
+										<mo>⇔</mo>
+										<mrow>
+											<mi>𝛼</mi><mo>=</mo><mn>0</mn>
+										</mrow>
 									</math>
 								</li>
 							</ul>
@@ -44584,6 +44590,22 @@
 								<li><a href="#ルートの性質">ルートの性質</a>より明らか．</li>
 								<li>
 									<math>
+										<mrow>
+											<mi>𝛼</mi><mo>=</mo><mn>0</mn>
+										</mrow>
+										<mo>⇒</mo>
+										<mrow>
+											<mi>𝛼</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<msub>
+													<mi>𝑡</mi><mi>𝛼</mi>
+												</msub>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+									</math> は明らか．逆を示す．<math>
 										<mo>∀</mo>
 										<mo>&af;</mo>
 										<mrow>
@@ -44671,20 +44693,53 @@
 										<msub>
 											<mi>𝑡</mi><mi>𝛼</mi>
 										</msub>
-									</math> となる．すると，
+									</math> となる．<math><msub><mi>𝑡</mi><mi>𝛼</mi></msub><mo>∈</mo><msub><mi>𝔤</mi><mn>0</mn></msub></math> より，<a href="#可換Lie代数上の局所有限ウェイト加群"><math><mi>ad</mi><mo>&af;</mo><msub><mi>𝑡</mi><mi>𝛼</mi></msub></math> の作用で対角化可能</a>．<a href="../../module/linear-algebra/index.html#固有ベクトル">固有値</a> <math><mi>𝜆</mi><mo>∈</mo><mi>𝕂</mi></math> の<a href="../../module/linear-algebra/index.html#固有ベクトル">固有空間</a>を <math><msub><mi>𝑉</mi><mi>𝜆</mi></msub></math> とすると，
 									<math display="block">
 										<mrow>
-											<mo>∀</mo>
-											<mo>&af;</mo>
-											<mrow>
-												<mi>𝛽</mi><mo>∈</mo><mi>𝛷</mi>
-											</mrow>
-										</mrow>
-										<mo>,</mo>
-										<mrow>
+											<mo>[</mo>
 											<mrow>
 												<mrow>
-													<mi>𝛽</mi>
+													<mi>ad</mi>
+													<mo>&af;</mo>
+													<msub>
+														<mi>𝑡</mi><mi>𝛼</mi>
+													</msub>
+												</mrow>
+												<mo>,</mo>
+												<mrow>
+													<mi>ad</mi>
+													<mo>&af;</mo>
+													<msub>
+														<mi>ℎ</mi><mi>±</mi>
+													</msub>
+												</mrow>
+											</mrow>
+											<mo>]</mo>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mi>ad</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>[</mo>
+												<mrow>
+													<msub>
+														<mi>𝑡</mi><mi>𝛼</mi>
+													</msub>
+													<mo>,</mo>
+													<msub>
+														<mi>ℎ</mi><mi>±</mi>
+													</msub>
+												</mrow>
+												<mo>]</mo>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mo>±</mo>
+											<mrow>
+												<mrow>
+													<mi>𝛼</mi>
 													<mo>&af;</mo>
 													<mrow>
 														<mo>(</mo>
@@ -44695,78 +44750,186 @@
 													</mrow>
 												</mrow>
 												<mo>&it;</mo>
-												<mrow>
-													<mi>dim</mi>
-													<mo>&af;</mo>
-													<msub>
-														<mi>𝔤</mi><mi>𝛽</mi>
-													</msub>
-												</mrow>
-											</mrow>
-											<mo>=</mo>
-											<mrow>
 												<msub>
-													<mi>tr</mi>
-													<msub>
-														<mi>𝔤</mi><mi>𝛽</mi>
-													</msub>
+													<mi>ℎ</mi><mi>±</mi>
 												</msub>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mn>0</mn>
+									</math>
+									より，<math>
+										<mi>ad</mi>
+										<mo>&af;</mo>
+										<msub>
+											<mi>ℎ</mi><mi>±</mi>
+										</msub>
+									</math> は <math><msub><mi>𝑉</mi><mi>𝜆</mi></msub></math> 上の線型変換となる．ゆえに，
+									<math display="block">
+										<mrow>
+											<mi>𝜆</mi>
+											<mo>&it;</mo>
+											<mrow>
+												<mi>dim</mi>
 												<mo>&af;</mo>
-												<mrow>
-													<mi>ad</mi>
-													<mo>&af;</mo>
-													<msub>
-														<mi>𝑡</mi><mi>𝛼</mi>
-													</msub>
-												</mrow>
-											</mrow>
-											<mo>=</mo>
-											<mrow>
 												<msub>
-													<mi>tr</mi>
-													<msub>
-														<mi>𝔤</mi><mi>𝛽</mi>
-													</msub>
+													<mi>𝑉</mi><mi>𝜆</mi>
 												</msub>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<msub>
+												<mi>tr</mi>
+												<msub>
+													<mi>𝑉</mi><mi>𝜆</mi>
+												</msub>
+											</msub>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>ad</mi>
 												<mo>&af;</mo>
-												<mrow>
-													<mi>ad</mi>
-													<mo>&af;</mo>
-													<mrow>
-														<mo>[</mo>
-														<mrow>
-															<msub>
-																<mi>ℎ</mi><mi>+</mi>
-															</msub>
-															<mo>,</mo>
-															<msub>
-																<mi>ℎ</mi><mi>−</mi>
-															</msub>
-														</mrow>
-														<mo>]</mo>
-													</mrow>
-												</mrow>
-											</mrow>
-											<mo>=</mo>
-											<mrow>
 												<msub>
-													<mi>tr</mi>
-													<msub>
-														<mi>𝔤</mi><mi>𝛽</mi>
-													</msub>
+													<mi>𝑡</mi><mi>𝛼</mi>
 												</msub>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<msub>
+												<mi>tr</mi>
+												<msub>
+													<mi>𝑉</mi><mi>𝜆</mi>
+												</msub>
+											</msub>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>ad</mi>
 												<mo>&af;</mo>
 												<mrow>
 													<mo>[</mo>
 													<mrow>
-														<mrow>
-															<mi>ad</mi>
-															<mo>&af;</mo>
-															<msub>
-																<mi>ℎ</mi><mi>+</mi>
-															</msub>
-														</mrow>
+														<msub>
+															<mi>ℎ</mi><mi>+</mi>
+														</msub>
 														<mo>,</mo>
+														<msub>
+															<mi>ℎ</mi><mi>−</mi>
+														</msub>
+													</mrow>
+													<mo>]</mo>
+												</mrow>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<msub>
+												<mi>tr</mi>
+												<msub>
+													<mi>𝑉</mi><mi>𝜆</mi>
+												</msub>
+											</msub>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>[</mo>
+												<mrow>
+													<mrow>
+														<mi>ad</mi>
+														<mo>&af;</mo>
+														<msub>
+															<mi>ℎ</mi><mi>+</mi>
+														</msub>
+													</mrow>
+													<mo>,</mo>
+													<mrow>
+														<mi>ad</mi>
+														<mo>&af;</mo>
+														<msub>
+															<mi>ℎ</mi><mi>−</mi>
+														</msub>
+													</mrow>
+												</mrow>
+												<mo>]</mo>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mn>0</mn>
+									</math>
+									を満たす．<math display="block">
+										<mrow>
+											<mo>[</mo>
+											<mrow>
+												<mrow>
+													<mi>ad</mi>
+													<mo>&af;</mo>
+													<msub>
+														<mi>ℎ</mi><mi>+</mi>
+													</msub>
+												</mrow>
+												<mo>,</mo>
+												<mrow>
+													<mrow>
+														<mi>ad</mi>
+														<mo>&af;</mo>
+														<msub>
+															<mi>ℎ</mi><mi>+</mi>
+														</msub>
+													</mrow>
+													<mo>∘</mo>
+													<msup>
+														<mrow>
+															<mo>(</mo>
+															<mrow>
+																<mi>ad</mi>
+																<mo>&af;</mo>
+																<msub>
+																	<mi>ℎ</mi><mi>−</mi>
+																</msub>
+															</mrow>
+															<mo>)</mo>
+														</mrow>
+														<mn>2</mn>
+													</msup>
+												</mrow>
+											</mrow>
+											<mo>]</mo>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mrow>
+												<mi>ad</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mi>ℎ</mi><mi>+</mi>
+												</msub>
+											</mrow>
+											<mo>∘</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<mrow>
+															<mo>[</mo>
+															<mrow>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>+</mi>
+																	</msub>
+																</mrow>
+																<mo>,</mo>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>−</mi>
+																	</msub>
+																</mrow>
+															</mrow>
+															<mo>]</mo>
+														</mrow>
+														<mo>∘</mo>
 														<mrow>
 															<mi>ad</mi>
 															<mo>&af;</mo>
@@ -44775,14 +44938,214 @@
 															</msub>
 														</mrow>
 													</mrow>
-													<mo>]</mo>
+													<mo>+</mo>
+													<mrow>
+														<mrow>
+															<mi>ad</mi>
+															<mo>&af;</mo>
+															<msub>
+																<mi>ℎ</mi><mi>−</mi>
+															</msub>
+														</mrow>
+														<mo>∘</mo>
+														<mrow>
+															<mo>[</mo>
+															<mrow>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>+</mi>
+																	</msub>
+																</mrow>
+																<mo>,</mo>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>−</mi>
+																	</msub>
+																</mrow>
+															</mrow>
+															<mo>]</mo>
+														</mrow>
+													</mrow>
 												</mrow>
+												<mo>)</mo>
 											</mrow>
-											<mo>=</mo>
-											<mn>0</mn>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mrow>
+												<mi>ad</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mi>ℎ</mi><mi>+</mi>
+												</msub>
+											</mrow>
+											<mo>∘</mo>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mrow>
+														<mrow>
+															<mo>[</mo>
+															<mrow>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>+</mi>
+																	</msub>
+																</mrow>
+																<mo>,</mo>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>−</mi>
+																	</msub>
+																</mrow>
+															</mrow>
+															<mo>]</mo>
+														</mrow>
+														<mo>∘</mo>
+														<mrow>
+															<mi>ad</mi>
+															<mo>&af;</mo>
+															<msub>
+																<mi>ℎ</mi><mi>−</mi>
+															</msub>
+														</mrow>
+													</mrow>
+													<mo>+</mo>
+													<mrow>
+														<mrow>
+															<mi>ad</mi>
+															<mo>&af;</mo>
+															<msub>
+																<mi>ℎ</mi><mi>−</mi>
+															</msub>
+														</mrow>
+														<mo>∘</mo>
+														<mrow>
+															<mo>[</mo>
+															<mrow>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>+</mi>
+																	</msub>
+																</mrow>
+																<mo>,</mo>
+																<mrow>
+																	<mi>ad</mi>
+																	<mo>&af;</mo>
+																	<msub>
+																		<mi>ℎ</mi><mi>−</mi>
+																	</msub>
+																</mrow>
+															</mrow>
+															<mo>]</mo>
+														</mrow>
+													</mrow>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
 										</mrow>
 									</math>
-									を満たす．
+									について，両辺の関を
+									<math display="block">
+										<mrow>
+											<mi>𝛼</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mrow>
+												<mi>𝛼</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>&it;</mo>
+											<mrow>
+												<mi>𝜅</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<msub>
+															<mi>ℎ</mi><mi>+</mi>
+														</msub>
+														<mo>,</mo>
+														<msub>
+															<mi>ℎ</mi><mi>−</mi>
+														</msub>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mrow>
+											<mrow>
+												<mi>𝛼</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>&it;</mo>
+											<mrow>
+												<munder intent=":largeop">
+													<mo>∑</mo>
+													<mrow>
+														<mi>𝜆</mi><mo>∈</mo><mi>𝕂</mi>
+													</mrow>
+												</munder>
+												<mo>&af;</mo>
+												<mrow>
+													<msub>
+														<mi>tr</mi>
+														<msub>
+															<mi>𝑉</mi><mi>𝜆</mi>
+														</msub>
+													</msub>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mrow>
+																<mi>ad</mi>
+																<mo>&af;</mo>
+																<msub>
+																	<mi>ℎ</mi><mi>+</mi>
+																</msub>
+															</mrow>
+															<mo>∘</mo>
+															<mrow>
+																<mi>ad</mi>
+																<mo>&af;</mo>
+																<msub>
+																	<mi>ℎ</mi><mi>−</mi>
+																</msub>
+															</mrow>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+											</mrow>
+										</mrow>
+										<mo>=</mo>
+										<mn>0</mn>
+									</math>
+									が言えるから，<math><mi>𝛼</mi><mo>=</mo><mn>0</mn></math> となる．
 								</li>
 							</ul>
 						</li>
