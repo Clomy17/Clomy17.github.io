@@ -135,7 +135,7 @@ mainSections.forEach(heading => observer.observe(heading));
 // リンク先の小窓
 let linkRenderExist = false;
 main.querySelectorAll("section *:any-link").forEach(link => {
-	if (link.getAttribute("href").slice(0,4) != "http") {
+	if ((link.getAttribute("href").slice(0,4) != "http") && !(link.hash == "")) {
 		link.addEventListener("click", function(event) {
 			event.preventDefault();
 			if (!linkRenderExist) {
