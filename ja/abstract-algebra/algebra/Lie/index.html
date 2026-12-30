@@ -23041,12 +23041,12 @@
 											<mrow>
 												<mo>{</mo>
 												<msub>
-													<mi>𝛼</mi><mi>𝑗</mi>
+													<mi>𝛼</mi><mi>𝑖</mi>
 												</msub>
 												<mo>}</mo>
 											</mrow>
 											<mrow>
-												<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 											</mrow>
 										</msub>
 									</math>
@@ -23127,7 +23127,7 @@
 											<munder intent=":largeop">
 												<mo>⨁</mo>
 												<mrow>
-													<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+													<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 												</mrow>
 											</munder>
 											<mrow>
@@ -23136,7 +23136,7 @@
 												</msub>
 												<mo>&it;</mo>
 												<msub>
-													<mi>𝛼</mi><mi>𝑗</mi>
+													<mi>𝛼</mi><mi>𝑖</mi>
 												</msub>
 											</mrow>
 										</mrow>
@@ -23209,14 +23209,14 @@
 									<munder intent=":largeop">
 										<mo>⨁</mo>
 										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 										</mrow>
 									</munder>
 									<mrow>
 										<mi>ℤ</mi>
 										<mo>&it;</mo>
 										<msub>
-											<mi>𝛼</mi><mi>𝑗</mi>
+											<mi>𝛼</mi><mi>𝑖</mi>
 										</msub>
 									</mrow>
 								</mrow>
@@ -23234,7 +23234,7 @@
 										<munder intent=":largeop">
 											<mo>⨁</mo>
 											<mrow>
-												<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 											</mrow>
 										</munder>
 										<mrow>
@@ -23243,7 +23243,7 @@
 											</msub>
 											<mo>&it;</mo>
 											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
+												<mi>𝛼</mi><mi>𝑖</mi>
 											</msub>
 										</mrow>
 									</mrow>
@@ -23296,12 +23296,12 @@
 											<mrow>
 												<mo>{</mo>
 												<msub>
-													<mi>𝛼</mi><mi>𝑗</mi>
+													<mi>𝛼</mi><mi>𝑖</mi>
 												</msub>
 												<mo>}</mo>
 											</mrow>
 											<mrow>
-												<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 											</mrow>
 										</msub>
 										<mo>,</mo>
@@ -23381,6 +23381,803 @@
 						</ul>
 					</article>
 				</article>
+				<article id="BGG圏" class="dfn">
+					<h4>圏 <math><mi>𝒪</mi></math>・BGG圏</h4>
+					<ul>
+						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
+						<li>
+							<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
+							<math>
+								<mo>(</mo>
+								<mrow>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<msub>
+												<mi>𝔤</mi><mo>−</mo>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi><mo>+</mo>
+											</msub>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+									<mo>,</mo>
+									<msub>
+										<mrow>
+											<mo>{</mo>
+											<msub>
+												<mi>𝛼</mi><mi>𝑖</mi>
+											</msub>
+											<mo>}</mo>
+										</mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+										</mrow>
+									</msub>
+									<mo>,</mo>
+									<mi>𝜎</mi>
+								</mrow>
+								<mo>)</mo>
+							</math>
+						</li>
+						<li>
+							<math><mi>𝔤</mi></math> の<a href="#三角分解">負ルート</a>でない<a href="#ルート">ルート</a>の集合
+							<math>
+								<msub>
+									<mi>𝛬</mi><mo>≥</mo>
+								</msub>
+								<mo>≔</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>⨁</mo>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<msub>
+											<mi>ℕ</mi><mn>0</mn>
+										</msub>
+										<mo>&it;</mo>
+										<msub>
+											<mi>𝛼</mi><mi>𝑖</mi>
+										</msub>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+					</ul>
+					<p>を与える．</p>
+					<ul>
+						<li>
+							<dfn>圏 <math><mi>𝒪</mi></math></dfn><span lang="en">(category <math><mi>𝒪</mi></math>)</span> とは，<a href="../../../../category/index.html#圏">対象</a> を <a href="#加群"><math><mi>𝔤</mi></math>-加群</a> であって，以下の全てを満たすものの集まりとする，<math><mi>𝔤</mi></math>-加群の圏の<a href="../../../../category/index.html#部分圏">充満部分圏</a>のこと：
+							<ul>
+								<li><math><msub><mi>𝔤</mi><mn>0</mn></msub></math> に関する<a href="#ウェイト">ウェイト加群</a></li>
+								<li><math><mi>𝑉</mi></math> の全ての<a href="#ウェイト">ウェイト空間</a>は<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>．</li>
+								<li>
+									有限集合
+									<math>
+										<mo>∃</mo>
+										<mo>&af;</mo>
+										<mrow>
+											<msup>
+												<mi>𝛬</mi><mo>′</mo>
+											</msup>
+											<mo>⊆</mo>
+											<msup>
+												<msub>
+													<mi>𝔤</mi><mn>0</mn>
+												</msub>
+												<mo>∗</mo>
+											</msup>
+										</mrow>
+									</math> に対し，<math><mi>𝑉</mi></math> の<a href="#ウェイト">ウェイト</a>の集合は，
+									<math>
+										<munder intent=":largeop">
+											<mo>∐</mo>
+											<mrow>
+												<mi>𝜆</mi>
+												<mo>∈</mo>
+												<msup>
+													<mi>𝛬</mi><mo>′</mo>
+												</msup>
+											</mrow>
+										</munder>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝜆</mi>
+												<mo>−</mo>
+												<msub>
+													<mi>𝛬</mi><mo>≥</mo>
+												</msub>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</math>
+									に含まれる．
+								</li>
+							</ul>
+						</li>
+						<li>
+							<dfn><abbr>BGG</abbr>（Bernstein-Gel’fand-Gel’fand）圏</dfn><span lang="en">(<abbr>BGG</abbr> category)</span> <math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> とは，<a href="../../../../category/index.html#圏">対象</a> を <a href="#加群"><math><mi>𝔤</mi></math>-加群</a> であって，以下の全てを満たすものの集まりとする，<math><mi>𝔤</mi></math>-加群の圏の<a href="../../../../category/index.html#部分圏">充満部分圏</a>のこと：
+							<ul>
+								<li><math><msub><mi>𝔤</mi><mn>0</mn></msub></math> に関する<a href="#ウェイト">ウェイト加群</a></li>
+								<li>有限生成 <math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math>-加群</li>
+								<li><a href="#局所有限加群">局所有限 <math><msub><mi>𝔤</mi><mo>+</mo></msub></math>-加群</a></li>
+							</ul>
+						</li>
+					</ul>
+					<article id="BGG圏の性質" class="thm">
+						<h5>圏 <math><mi>𝒪</mi></math>・BGG圏の基本性質</h5>
+						<ul>
+							<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+							<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
+							<li>
+								<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
+								<math>
+									<mo>(</mo>
+									<mrow>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>𝔤</mi><mo>−</mo>
+												</msub>
+												<mo>,</mo>
+												<msub>
+													<mi>𝔤</mi><mn>0</mn>
+												</msub>
+												<mo>,</mo>
+												<msub>
+													<mi>𝔤</mi><mo>+</mo>
+												</msub>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mo>,</mo>
+										<msub>
+											<mrow>
+												<mo>{</mo>
+												<msub>
+													<mi>𝛼</mi><mi>𝑖</mi>
+												</msub>
+												<mo>}</mo>
+											</mrow>
+											<mrow>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+											</mrow>
+										</msub>
+										<mo>,</mo>
+										<mi>𝜎</mi>
+									</mrow>
+									<mo>)</mo>
+								</math>
+							</li>
+							<li><a href="#BGG圏">BGG圏</a> <math><mi>𝒪</mi></math></li>
+							<li><math><mi>𝑉</mi><mo>∈</mo><mi>𝒪</mi></math></li>
+						</ul>
+						<p>を与えると，以下が成り立つ：</p>
+						<ul>
+							<li><math><mi>𝒪</mi></math> は<a href="#局所有限加群">局所有限 <math><msub><mi>𝔤</mi><mo>+</mo></msub></math>-加群</a></li>
+							<li>
+								<math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> は <math>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<msup>
+												<mi>𝔤</mi><mo>−</mo>
+											</msup>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</math>-加群として有限生成．
+							</li>
+							<li><math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> はNoether圏</li>
+							<li><math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> は部分加群，商加群，直和を取る操作に対して閉じる．</li>
+							<li><math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> はAbel圏</li>
+							<li></li>
+							<li>
+								<math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math> の<a href="#中心">中心</a> <math>
+									<mi>𝑍</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mi>𝑈</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</math> 上の加群として局所有限．
+							</li>
+						</ul>
+					</article>
+				</article>
+				<p class="future-work">有限生成 <math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math>-加群である条件を課すと，利点もあるが，テンソル積が閉じなくなる．</p>
+				<article id="指標" class="dfn">
+					<h4>ウェイト加群の指標</h4>
+					<ul>
+						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
+						<li>
+							<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
+							<math>
+								<mo>(</mo>
+								<mrow>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<msub>
+												<mi>𝔤</mi><mo>−</mo>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>,</mo>
+											<msub>
+												<mi>𝔤</mi><mo>+</mo>
+											</msub>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+									<mo>,</mo>
+									<msub>
+										<mrow>
+											<mo>{</mo>
+											<msub>
+												<mi>𝛼</mi><mi>𝑖</mi>
+											</msub>
+											<mo>}</mo>
+										</mrow>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+										</mrow>
+									</msub>
+									<mo>,</mo>
+									<mi>𝜎</mi>
+								</mrow>
+								<mo>)</mo>
+							</math>
+						</li>
+						<li><a href="#BGG圏">圏 <math><mi>𝒪</mi></math></a></li>
+					</ul>
+					<p>を与える．</p>
+					<p>
+						<math><mi>𝑉</mi></math> の<dfn>指標</dfn><span lang="en">(character)</span>とは，以下の <math><msub><mi>ℕ</mi><mn>0</mn></msub></math> 値の形式和のなす可換結合 <math><msub><mi>ℕ</mi><mn>0</mn></msub></math> 代数のこと：
+						<math display="block">
+							<mrow>
+								<mi>ch</mi><mo>&af;</mo><mi>𝑉</mi>
+							</mrow>
+							<mo>≔</mo>
+							<mrow>
+								<munder intent=":largeop">
+									<mo>∑</mo>
+									<mrow>
+										<mi>𝜆</mi>
+										<mo>∈</mo>
+										<msubsup>
+											<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
+										</msubsup>
+									</mrow>
+								</munder>
+								<mo>&af;</mo>
+								<mrow>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mi>dim</mi>
+											<mo>&af;</mo>
+											<msub>
+												<mi>𝑉</mi><mi>𝜆</mi>
+											</msub>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+									<mo>&it;</mo>
+									<msup>
+										<mi>𝑒</mi><mi>𝜆</mi>
+									</msup>
+								</mrow>
+							</mrow>
+						</math>
+					</p>
+					<article id="指標の性質" class="thm">
+						<h5>指標の性質</h5>
+						<ul>
+							<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
+							<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
+							<li>
+								<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
+								<math>
+									<mo>(</mo>
+									<mrow>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<msub>
+													<mi>𝔤</mi><mo>−</mo>
+												</msub>
+												<mo>,</mo>
+												<msub>
+													<mi>𝔤</mi><mn>0</mn>
+												</msub>
+												<mo>,</mo>
+												<msub>
+													<mi>𝔤</mi><mo>+</mo>
+												</msub>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mo>,</mo>
+										<msub>
+											<mrow>
+												<mo>{</mo>
+												<msub>
+													<mi>𝛼</mi><mi>𝑖</mi>
+												</msub>
+												<mo>}</mo>
+											</mrow>
+											<mrow>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+											</mrow>
+										</msub>
+										<mo>,</mo>
+										<mi>𝜎</mi>
+									</mrow>
+									<mo>)</mo>
+								</math>
+							</li>
+							<li><a href="#BGG圏">圏 <math><mi>𝒪</mi></math></a></li>
+							<li>
+								<math>
+									<mrow>
+										<mi>𝑉</mi><mo>,</mo><mi>𝑊</mi>
+									</mrow>
+									<mo>∈</mo>
+									<mi>𝒪</mi>
+								</math>
+							</li>
+						</ul>
+						<p>を与えると，以下が成り立つ：</p>
+						<ul>
+							<li>
+								<math>
+									<mrow>
+										<mi>ch</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑉</mi><mo>⊕</mo><mi>𝑊</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mrow>
+											<mi>ch</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<mi>ch</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑊</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</math>
+							</li>
+							<li>
+								<math>
+									<mrow>
+										<mi>ch</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mrow>
+										<mrow>
+											<mi>ch</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑉</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>&it;</mo>
+										<mrow>
+											<mi>ch</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝑊</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+									</mrow>
+								</math>
+							</li>
+						</ul>
+					</article>
+				</article>
+				<article class="proof">
+					<h4>証明</h4>
+					<ul>
+						<li>明らか．</li>
+						<li>
+							<math><mi>𝑉</mi></math> の<a href="#ウェイト">ウェイト <math><mi>𝜆</mi><mo>∈</mo><msup><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∗</mo></msup></math> のウェイト空間</a>を <math><msub><mi>𝑉</mi><mi>𝜆</mi></msub></math>，<a href="#ウェイト">ウェイト <math><msup><mi>𝜆</mi><mo>′</mo></msup><mo>∈</mo><msup><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∗</mo></msup></math> のウェイト空間</a> を<math><msub><mi>𝑊</mi><msup><mi>𝜆</mi><mo>′</mo></msup></msub></math> とすると，
+							<math display="block">
+								<mrow>
+									<mo>∀</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>ℎ</mi>
+										<mo>∈</mo>
+										<msup>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>∗</mo>
+										</msup>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<mo>∀</mo>
+										<mo>&af;</mo>
+										<mrow>
+											<mi>𝑣</mi>
+											<mo>∈</mo>
+											<msub>
+												<mi>𝑉</mi><mi>𝜆</mi>
+											</msub>
+										</mrow>
+									</mrow>
+									<mo>,</mo>
+									<mrow>
+										<mrow>
+											<mo>∀</mo>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>𝑤</mi>
+												<mo>∈</mo>
+												<msub>
+													<mi>𝑊</mi>
+													<msup>
+														<mi>𝜆</mi><mo>′</mo>
+													</msup>
+												</msub>
+											</mrow>
+										</mrow>
+										<mo>,</mo>
+										<mrow>
+											<mrow>
+												<mi>ℎ</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<mi>𝑣</mi><mo>⊗</mo><mi>𝑤</mi>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>=</mo>
+											<mrow>
+												<mrow>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mrow>
+																<mi>𝜆</mi>
+																<mo>&af;</mo>
+																<mrow>
+																	<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+																</mrow>
+															</mrow>
+															<mo>&it;</mo>
+															<mi>𝑣</mi>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+													<mo>⊗</mo>
+													<mi>𝑤</mi>
+												</mrow>
+												<mo>+</mo>
+												<mrow>
+													<mi>𝑣</mi>
+													<mo>⊗</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mrow>
+																<msup>
+																	<mi>𝜆</mi><mo>′</mo>
+																</msup>
+																<mo>&af;</mo>
+																<mrow>
+																	<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+																</mrow>
+															</mrow>
+															<mo>&it;</mo>
+															<mi>𝑤</mi>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+											</mrow>
+											<mo>=</mo>
+											<mrow>
+												<mrow>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mi>𝜆</mi>
+															<mo>+</mo>
+															<msup>
+																<mi>𝜆</mi><mo>′</mo>
+															</msup>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+													</mrow>
+												</mrow>
+												<mo>&it;</mo>
+												<mrow>
+													<mi>𝑣</mi><mo>⊗</mo><mi>𝑤</mi>
+												</mrow>
+											</mrow>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math>
+							となるから，<math>
+								<msub>
+									<mi>𝑉</mi><mi>𝜆</mi>
+								</msub>
+								<mo>⊗</mo>
+								<msub>
+									<mi>𝑊</mi>
+									<msup>
+										<mi>𝜆</mi><mo>′</mo>
+									</msup>
+								</msub>
+							</math> は <math><mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi></math> の<a href="#ウェイト">ウェイト <math><mrow><mi>𝜆</mi><mo>+</mo><msup><mi>𝜆</mi><mo>′</mo></msup></mrow><mo>∈</mo><msup><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∗</mo></msup></math> のウェイト空間</a>となる．<math><mi>𝑉</mi><mo>,</mo><mi>𝑊</mi><mo>,</mo><mrow><mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi></mrow></math> の<a href="#ウェイト">ウェイト</a>の集合をそれぞれ <math>
+								<msub>
+									<mi>𝛷</mi><mi>𝑉</mi>
+								</msub>
+								<mo>,</mo>
+								<msub>
+									<mi>𝛷</mi><mi>𝑊</mi>
+								</msub>
+								<mo>,</mo>
+								<msub>
+									<mi>𝛷</mi>
+									<mrow>
+										<mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi>
+									</mrow>
+								</msub>
+							</math> とすると，<a href="#BGG圏">圏 <math><mi>𝒪</mi></math> の定義</a>より，
+							<math display="block">
+								<mrow>
+									<mo>∃</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mrow>
+											<msubsup>
+												<mi>𝛬</mi><mi>𝑉</mi><mo>′</mo>
+											</msubsup>
+											<mo>,</mo>
+											<msubsup>
+												<mi>𝛬</mi><mi>𝑊</mi><mo>′</mo>
+											</msubsup>
+										</mrow>
+										<mo>⊆</mo>
+										<msup>
+											<msub>
+												<mi>𝔤</mi><mn>0</mn>
+											</msub>
+											<mo>∗</mo>
+										</msup>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<msub>
+											<mi>𝛷</mi><mi>𝑉</mi>
+										</msub>
+										<mo>⊆</mo>
+										<mrow>
+											<msubsup>
+												<mi>𝛬</mi><mi>𝑉</mi><mo>′</mo>
+											</msubsup>
+											<mo>−</mo>
+											<msub>
+												<mi>𝛬</mi><mo>≥</mo>
+											</msub>
+										</mrow>
+									</mrow>
+									<mo>,</mo>
+									<mrow>
+										<msub>
+											<mi>𝛷</mi><mi>𝑊</mi>
+										</msub>
+										<mo>⊆</mo>
+										<mrow>
+											<msubsup>
+												<mi>𝛬</mi><mi>𝑊</mi><mo>′</mo>
+											</msubsup>
+											<mo>−</mo>
+											<msub>
+												<mi>𝛬</mi><mo>≥</mo>
+											</msub>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math>
+							を満たすから，<math>
+								<msub>
+									<mi>𝛷</mi>
+									<mrow>
+										<mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi>
+									</mrow>
+								</msub>
+								<mo>=</mo>
+								<mrow>
+									<msubsup>
+										<mi>𝛬</mi><mi>𝑉</mi><mo>′</mo>
+									</msubsup>
+									<mo>+</mo>
+									<msubsup>
+										<mi>𝛬</mi><mi>𝑊</mi><mo>′</mo>
+									</msubsup>
+									<mo>−</mo>
+									<msub>
+										<mi>𝛬</mi><mo>≥</mo>
+									</msub>
+								</mrow>
+							</math> となる．よって，<math>
+								<mrow>
+									<mo>∀</mo>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>𝜆</mi>
+										<mo>∈</mo>
+										<msubsup>
+											<mi>𝛬</mi><mi>𝑉</mi><mo>′</mo>
+										</msubsup>
+									</mrow>
+								</mrow>
+								<mo>,</mo>
+								<mrow>
+									<mrow>
+										<mo>∀</mo>
+										<mo>&af;</mo>
+										<mrow>
+											<msup>
+												<mi>𝜆</mi><mo>′</mo>
+											</msup>
+											<mo>∈</mo>
+											<msubsup>
+												<mi>𝛬</mi><mi>𝑊</mi><mo>′</mo>
+											</msubsup>
+										</mrow>
+									</mrow>
+									<mo>,</mo>
+									<mrow>
+										<mo>∀</mo>
+										<mo>&af;</mo>
+										<mrow>
+											<mi>𝛼</mi>
+											<mo>∈</mo>
+											<msub>
+												<mi>𝛬</mi><mo>≥</mo>
+											</msub>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> に対し，
+							<math display="block">
+								<mrow>
+									<mi>dim</mi>
+									<mo>&af;</mo>
+									<msub>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mrow>
+											<mi>𝜆</mi>
+											<mo>+</mo>
+											<msup>
+												<mi>𝜆</mi><mo>′</mo>
+											</msup>
+											<mo>−</mo>
+											<mi>𝛼</mi>
+										</mrow>
+									</msub>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>∑</mo>
+										<mrow>
+											<mi>𝛽</mi>
+											<mo>∈</mo>
+											<msub>
+												<mi>𝛬</mi><mo>≥</mo>
+											</msub>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<mrow>
+											<mi>dim</mi>
+											<mo>&af;</mo>
+											<msub>
+												<mi>𝑉</mi>
+												<mrow>
+													<mi>𝜆</mi><mo>−</mo><mi>𝛽</mi>
+												</mrow>
+											</msub>
+										</mrow>
+										<mo>&it;</mo>
+										<mrow>
+											<mi>dim</mi>
+											<mo>&af;</mo>
+											<msub>
+												<mi>𝑊</mi>
+												<mrow>
+													<msup>
+														<mi>𝜆</mi><mo>′</mo>
+													</msup>
+													<mo>−</mo>
+													<mi>𝛼</mi>
+													<mo>+</mo>
+													<mi>𝛽</mi>
+												</mrow>
+											</msub>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math>
+							の右辺が実際は有限和となるので，この等式が成り立つ．
+						</li>
+					</ul>
+				</article>
 				<article id="最高ウェイト加群" class="dfn">
 					<h4>最高ウェイト加群</h4>
 					<ul>
@@ -23413,12 +24210,12 @@
 										<mrow>
 											<mo>{</mo>
 											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
+												<mi>𝛼</mi><mi>𝑖</mi>
 											</msub>
 											<mo>}</mo>
 										</mrow>
 										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 										</mrow>
 									</msub>
 									<mo>,</mo>
@@ -23497,8 +24294,7 @@
 						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
 						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
 						<li>
-							<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
-							<math>
+							<math><mi>𝔤</mi></math> の<a href="#三角分解">三角分解</a> <math>
 								<mo>(</mo>
 								<mrow>
 									<mrow>
@@ -23523,12 +24319,12 @@
 										<mrow>
 											<mo>{</mo>
 											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
+												<mi>𝛼</mi><mi>𝑖</mi>
 											</msub>
 											<mo>}</mo>
 										</mrow>
 										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 										</mrow>
 									</msub>
 									<mo>,</mo>
@@ -23544,9 +24340,12 @@
 						<math>
 							<mi>𝜆</mi>
 							<mo>∈</mo>
-							<msubsup>
-								<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
-							</msubsup>
+							<msup>
+								<msub>
+									<mi>𝔤</mi><mn>0</mn>
+								</msub>
+								<mo>∗</mo>
+							</msup>
 						</math>
 						の<dfn>Verma加群</dfn><span lang="en">(Verma module)</span>とは，以下のデータのこと：
 						<math display="block">
@@ -23558,6 +24357,85 @@
 								</mrow>
 							</mrow>
 							<mo>≔</mo>
+							<mrow>
+								<mrow>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>∕</mo>
+								<mrow>
+									<mo>(</mo>
+									<mrow>
+										<mrow>
+											<munder intent=":largeop">
+												<mo>∑</mo>
+												<mrow>
+													<mi>ℎ</mi>
+													<mo>∈</mo>
+													<msub>
+														<mi>𝔤</mi><mn>0</mn>
+													</msub>
+												</mrow>
+											</munder>
+											<mo>&af;</mo>
+											<mrow>
+												<mrow>
+													<mi>𝑈</mi>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+													</mrow>
+												</mrow>
+												<mo>&it;</mo>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<mi>ℎ</mi>
+														<mo>−</mo>
+														<mrow>
+															<mi>𝜆</mi>
+															<mo>&af;</mo>
+															<mrow>
+																<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+															</mrow>
+														</mrow>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+										</mrow>
+										<mo>+</mo>
+										<mrow>
+											<munder intent=":largeop">
+												<mo>∑</mo>
+												<mrow>
+													<mi>𝑥</mi>
+													<mo>∈</mo>
+													<msub>
+														<mi>𝔤</mi><mi>+</mi>
+													</msub>
+												</mrow>
+											</munder>
+											<mo>&af;</mo>
+											<mrow>
+												<mrow>
+													<mi>𝑈</mi>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+													</mrow>
+												</mrow>
+												<mo>&it;</mo>
+												<mi>𝑥</mi>
+											</mrow>
+										</mrow>
+									</mrow>
+									<mo>)</mo>
+								</mrow>
+							</mrow>
 						</math>
 					</p>
 					<article id="Verma加群の性質" class="thm">
@@ -23716,13 +24594,336 @@
 								</math>
 								に同型．
 							</li>
+							<li>
+								<math><mi>𝔤</mi></math> の全ての<a href="#ルート">ルート空間</a>が<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>ならば，<math><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math> の<a href="#指標">指標</a>は，
+								<math display="block">
+									<mrow>
+										<mi>ch</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑀</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>=</mo>
+									<mfrac>
+										<mn>1</mn>
+										<mrow>
+											<munder intent=":largeop">
+												<mo>∏</mo>
+												<mrow>
+													<mi>𝛼</mi>
+													<mo>∈</mo>
+													<msub>
+														<mi>𝛬</mi><mi>+</mi>
+													</msub>
+												</mrow>
+											</munder>
+											<mo>&af;</mo>
+											<msup>
+												<mrow>
+													<mo>(</mo>
+													<mrow>
+														<mn>1</mn>
+														<mo>−</mo>
+														<msup>
+															<mi>𝑒</mi>
+															<mrow>
+																<mo>−</mo><mi>𝛼</mi>
+															</mrow>
+														</msup>
+													</mrow>
+													<mo>)</mo>
+												</mrow>
+												<mrow>
+													<mi>dim</mi>
+													<mo>&af;</mo>
+													<msub>
+														<mi>𝔤</mi><mi>𝛼</mi>
+													</msub>
+												</mrow>
+											</msup>
+										</mrow>
+									</mfrac>
+								</math>
+							</li>
+							<li>
+								以下は同値：
+								<ul>
+									<li><math><mrow><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></mrow><mo>∈</mo><mi>𝒪</mi></math></li>
+									<li><math><mi>𝔤</mi></math> の全ての<a href="#ルート">ルート空間</a>が<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a></li>
+								</ul>
+							</li>
 						</ul>
 					</article>
 				</article>
 				<article class="proof">
 					<h4>証明</h4>
 					<ul>
-						<li class~"future-work"></li>
+						<li>
+							<math display="block">
+								<mtable intent=":system-of-equations">
+									<mtr>
+										<mtd><mi>𝐼</mi></mtd>
+										<mtd><mo>≔</mo></mtd>
+										<mtd>
+											<mrow>
+												<munder intent=":largeop">
+													<mo>∑</mo>
+													<mrow>
+														<mi>ℎ</mi>
+														<mo>∈</mo>
+														<msub>
+															<mi>𝔤</mi><mn>0</mn>
+														</msub>
+													</mrow>
+												</munder>
+												<mo>&af;</mo>
+												<mrow>
+													<mrow>
+														<mi>𝑈</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>&it;</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mi>ℎ</mi>
+															<mo>−</mo>
+															<mrow>
+																<mi>𝜆</mi>
+																<mo>&af;</mo>
+																<mrow>
+																	<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+																</mrow>
+															</mrow>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+											</mrow>
+											<mo>+</mo>
+											<mrow>
+												<munder intent=":largeop">
+													<mo>∑</mo>
+													<mrow>
+														<mi>𝑥</mi>
+														<mo>∈</mo>
+														<msub>
+															<mi>𝔤</mi><mi>+</mi>
+														</msub>
+													</mrow>
+												</munder>
+												<mo>&af;</mo>
+												<mrow>
+													<mrow>
+														<mi>𝑈</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>&it;</mo>
+													<mi>𝑥</mi>
+												</mrow>
+											</mrow>
+										</mtd>
+									</mtr>
+									<mtr>
+										<mi>𝐽</mi>
+										<mtd><mo>≔</mo></mtd>
+										<mtd>
+											<mrow>
+												<munder intent=":largeop">
+													<mo>∑</mo>
+													<mrow>
+														<mi>ℎ</mi>
+														<mo>∈</mo>
+														<msub>
+															<mi>𝔤</mi><mn>0</mn>
+														</msub>
+													</mrow>
+												</munder>
+												<mo>&af;</mo>
+												<mrow>
+													<mrow>
+														<mi>𝑈</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo>
+															<msub>
+																<mi>𝔤</mi><mo>≥</mo>
+															</msub>
+															<mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>&it;</mo>
+													<mrow>
+														<mo>(</mo>
+														<mrow>
+															<mi>ℎ</mi>
+															<mo>−</mo>
+															<mrow>
+																<mi>𝜆</mi>
+																<mo>&af;</mo>
+																<mrow>
+																	<mo>(</mo><mi>ℎ</mi><mo>)</mo>
+																</mrow>
+															</mrow>
+														</mrow>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+											</mrow>
+											<mo>+</mo>
+											<mrow>
+												<munder intent=":largeop">
+													<mo>∑</mo>
+													<mrow>
+														<mi>𝑥</mi>
+														<mo>∈</mo>
+														<msub>
+															<mi>𝔤</mi><mi>+</mi>
+														</msub>
+													</mrow>
+												</munder>
+												<mo>&af;</mo>
+												<mrow>
+													<mrow>
+														<mi>𝑈</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo>
+															<msub>
+																<mi>𝔤</mi><mo>≥</mo>
+															</msub>
+															<mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>&it;</mo>
+													<mi>𝑥</mi>
+												</mrow>
+											</mrow>
+										</mtd>
+									</mtr>
+								</mtable>
+							</math>
+							とおくと，明らかに<a href="../../module/linear-algebra/index.html#直和">線型空間の直和</a> として <math>
+								<mrow>
+									<mi>𝑈</mi
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msub>
+											<mi>𝔤</mi><mo>≥</mo>
+										</msub>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mi>𝕂</mi><mo>⊕</mo><mi>𝐽</mi>
+								</mrow>
+							</math> ．<span class="future-work">PBW定理の系</span> より，<math>
+								<mrow>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔤</mi><mi>−</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>&it;</mo>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔤</mi><mo>≥</mo>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> なので，<math>
+								<mrow>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝔤</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔤</mi><mi>−</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>⊕</mo>
+									<mrow>
+										<mrow>
+											<mi>𝑈</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<msub>
+													<mi>𝔤</mi><mi>−</mi>
+												</msub>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>&it;</mo>
+										<mi>𝐽</mi>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔤</mi><mi>−</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>⊕</mo>
+									<mi>𝐼</mi>
+								</mrow>
+							</math> となる．
+						</li>
 						<li>
 							以上より，
 							<math>
@@ -24075,6 +25276,265 @@
 							</math>
 						</li>
 						<li>極大<a href="#部分加群">部分加群</a>で割った<a href="#商加群">商加群</a>は，<a href="#単純加群">単純加群</a>であることと，既に示した<a href="#Verma加群の性質">Verma加群の基本性質</a>より自明．</li>
+						<li>
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝛼</mi>
+									<mo>∈</mo>
+									<msub>
+										<mi>𝛬</mi><mi>+</mi>
+									</msub>
+								</mrow>
+							</math> に対し，<a href="#指標">指標</a>のような形式和を考えると，
+							<math display="block">
+								<mrow>
+									<mi>ch</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mi>𝑈</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo>
+												<msub>
+													<mi>𝔤</mi>
+													<mrow>
+														<mo>−</mo><mi>𝛼</mi>
+													</mrow>
+												</msub>
+												<mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<msup>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<munder intent=":largeop">
+												<mo>∑</mo>
+												<mrow>
+													<mi>𝑘</mi>
+													<mo>∈</mo>
+													<msub>
+														<mi>ℕ</mi><mn>0</mn>
+													</msub>
+												</mrow>
+											</munder>
+											<msup>
+												<mi>𝑒</mi>
+												<mrow>
+													<mo>−</mo>
+													<mrow>
+														<mi>𝑘</mi><mo>&it;</mo><mi>𝛼</mi>
+													</mrow>
+												</mrow>
+											</msup>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+									<mrow>
+										<mi>dim</mi>
+										<mo>&af;</mo>
+										<msub>
+											<mi>𝔤</mi>
+											<mrow>
+												<mo>−</mo><mi>𝛼</mi>
+											</mrow>
+										</msub>
+									</mrow>
+								</msup>
+								<mo>=</mo>
+								<mfrac>
+									<mn>1</mn>
+									<msup>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mn>1</mn>
+												<mo>−</mo>
+												<msup>
+													<mi>𝑒</mi>
+													<mrow>
+														<mo>−</mo><mi>𝛼</mi>
+													</mrow>
+												</msup>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+										<mrow>
+											<mi>dim</mi>
+											<mo>&af;</mo>
+											<msub>
+												<mi>𝔤</mi><mi>𝛼</mi>
+											</msub>
+										</mrow>
+									</msup>
+								</mfrac>
+							</math>
+							となる．異なる<a href="#ルート">ルート空間</a>は<a href="../../module/linear-algebra/index.html#線型独立">線型独立</a>だから，
+							<math display="block">
+								<mrow>
+									<mi>ch</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mi>𝑀</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<msup>
+										<mi>𝑒</mi><mi>𝜆</mi>
+									</msup>
+									<mo>&it;</mo>
+									<mrow>
+										<mi>ch</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<mrow>
+												<mi>𝑈</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<msub>
+														<mi>𝔤</mi><mo>−</mo>
+													</msub>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mfrac>
+									<msup>
+										<mi>𝑒</mi><mi>𝜆</mi>
+									</msup>
+									<mrow>
+										<munder intent=":largeop">
+											<mo>∏</mo>
+											<mrow>
+												<mi>𝛼</mi>
+												<mo>∈</mo>
+												<msub>
+													<mi>𝛬</mi><mi>+</mi>
+												</msub>
+											</mrow>
+										</munder>
+										<mo>&af;</mo>
+										<msup>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<mn>1</mn>
+													<mo>−</mo>
+													<msup>
+														<mi>𝑒</mi>
+														<mrow>
+															<mo>−</mo><mi>𝛼</mi>
+														</mrow>
+													</msup>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mrow>
+												<mi>dim</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mi>𝔤</mi><mi>𝛼</mi>
+												</msub>
+											</mrow>
+										</msup>
+									</mrow>
+								</mfrac>
+							</math>
+						</li>
+						<li>
+							<ul>
+								<li>
+									<math>
+										<mrow>
+											<mo>∀</mo>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>𝛼</mi>
+												<mo>∈</mo>
+												<msub>
+													<mi>𝛬</mi><mi>+</mi>
+												</msub>
+											</mrow>
+										</mrow>
+										<mo>,</mo>
+										<mrow>
+											<mrow>
+												<mi>dim</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mrow>
+														<mi>𝛭</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+														</mrow>
+													</mrow>
+													<mrow>
+														<mi>𝜆</mi><mo>−</mo><mi>𝛼</mi>
+													</mrow>
+												</msub>
+											</mrow>
+											<mo>=</mo>
+											<mrow>
+												<mi>dim</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mrow>
+														<mi>𝑈</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo>
+															<msub>
+																<mi>𝔤</mi><mi>−</mi>
+															</msub>
+															<mo>)</mo>
+														</mrow>
+													</mrow>
+													<mrow>
+														<mo>−</mo><mi>𝛼</mi>
+													</mrow>
+												</msub>
+											</mrow>
+											<mo>≤</mo>
+											<mrow>
+												<mi>dim</mi>
+												<mo>&af;</mo>
+												<msub>
+													<mi>𝔤</mi>
+													<mrow>
+														<mo>−</mo><mi>𝛼</mi>
+													</mrow>
+												</msub>
+											</mrow>
+										</mrow>
+									</math> より明らか．
+								</li>
+								<li><a href="#指標">指標</a>が定義されることから，明らか．</li>
+							</ul>
+						</li>
 					</ul>
 				</article>
 			</section>
@@ -24112,12 +25572,12 @@
 										<mrow>
 											<mo>{</mo>
 											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
+												<mi>𝛼</mi><mi>𝑖</mi>
 											</msub>
 											<mo>}</mo>
 										</mrow>
 										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 										</mrow>
 									</msub>
 									<mo>,</mo>
@@ -24137,7 +25597,7 @@
 								<mo>∀</mo>
 								<mo>&af;</mo>
 								<mrow>
-									<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+									<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 								</mrow>
 							</math> に対し，<a href="#加群"><math><msub><mi>𝔤</mi><mrow><mo>±</mo><msub><mi>𝛼</mi><mi>𝑖</mi></msub></mrow></msub></math>-加群</a> として局所冪零
 						</li>
@@ -24146,432 +25606,12 @@
 								<mo>∀</mo>
 								<mo>&af;</mo>
 								<mrow>
-									<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
+									<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
 								</mrow>
 							</math> に対し，<a href="#加群"><math><msub><mi>𝔤</mi><mrow><mi>−</mi><msub><mi>𝛼</mi><mi>𝑖</mi></msub></mrow></msub><mo>⊕</mo><msub><mi>𝔤</mi><mn>0</mn></msub><mo>⊕</mo><msub><mi>𝔤</mi><msub><mi>𝛼</mi><mi>𝑖</mi></msub></msub></math>-加群</a> として<a href="#局所有限加群">局所有限</a>
 						</li>
 					</ul>
 				</article>
-			</section>
-			<section>
-				<h3><abbr>BGG</abbr>圏 <math><mi>𝒪</mi></math></h3>
-				<article id="BGG圏" class="dfn">
-					<h4>BGG圏</h4>
-					<ul>
-						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
-						<li>
-							<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
-							<math>
-								<mo>(</mo>
-								<mrow>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<msub>
-												<mi>𝔤</mi><mo>−</mo>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝔤</mi><mn>0</mn>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝔤</mi><mo>+</mo>
-											</msub>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-									<mo>,</mo>
-									<msub>
-										<mrow>
-											<mo>{</mo>
-											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
-											</msub>
-											<mo>}</mo>
-										</mrow>
-										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
-										</mrow>
-									</msub>
-									<mo>,</mo>
-									<mi>𝜎</mi>
-								</mrow>
-								<mo>)</mo>
-							</math>
-						</li>
-					</ul>
-					<p>を与える．</p>
-					<ul>
-						<li>
-							<dfn>圏 <math><mi>𝒪</mi></math></dfn><span lang="en">(category <math><mi>𝒪</mi></math>)</span> とは，<a href="../../../../category/index.html#圏">対象</a> を <a href="#加群"><math><mi>𝔤</mi></math>-加群</a> であって，以下の全てを満たすものの集まりとする，<math><mi>𝔤</mi></math>-加群の圏の<a href="../../../../category/index.html#部分圏">充満部分圏</a>のこと：
-							<ul>
-								<li><math><msub><mi>𝔤</mi><mn>0</mn></msub></math> に関する<a href="#ウェイト">ウェイト加群</a></li>
-								<li><math><mi>𝑉</mi></math> の全ての<a href="#ウェイト">ウェイト空間</a>は<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>．</li>
-								<li>
-									有限集合
-									<math>
-										<mo>∃</mo>
-										<mo>&af;</mo>
-										<mrow>
-											<msup>
-												<mi>𝛬</mi><mo>′</mo>
-											</msup>
-											<mo>⊆</mo>
-											<msup>
-												<msub>
-													<mi>𝔤</mi><mn>0</mn>
-												</msub>
-												<mo>∗</mo>
-											</msup>
-										</mrow>
-									</math> に対し，<math><mi>𝑉</mi></math> の<a href="#ウェイト">ウェイト</a>の集合は，
-									<math>
-										<munder intent=":largeop">
-											<mo>∐</mo>
-											<mrow>
-												<mi>𝜆</mi>
-												<mo>∈</mo>
-												<msup>
-													<mi>𝛬</mi><mo>′</mo>
-												</msup>
-											</mrow>
-										</munder>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝜆</mi>
-												<mo>−</mo>
-												<msub>
-													<mi>𝛬</mi><mo>+</mo>
-												</msub>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</math>
-									に含まれる．
-								</li>
-							</ul>
-						</li>
-						<li>
-							<dfn><abbr>BGG</abbr>（Bernstein-Gel’fand-Gel’fand）圏</dfn><span lang="en">(<abbr>BGG</abbr> category)</span> <math><msub><mi>𝒪</mi><mi>BGG</mi></msub></math> とは，<a href="../../../../category/index.html#圏">対象</a> を <a href="#加群"><math><mi>𝔤</mi></math>-加群</a> であって，以下の全てを満たすものの集まりとする，<math><mi>𝔤</mi></math>-加群の圏の<a href="../../../../category/index.html#部分圏">充満部分圏</a>のこと：
-							<ul>
-								<li>有限生成 <math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math>-加群</li>
-								<li><math><msub><mi>𝔤</mi><mn>0</mn></msub></math> に関する<a href="#ウェイト">ウェイト加群</a></li>
-								<li><a href="#局所有限加群">局所有限 <math><msub><mi>𝔤</mi><mo>+</mo></msub></math>-加群</a></li>
-							</ul>
-						</li>
-					</ul>
-					<article id="BGG圏の性質" class="thm">
-						<h5>BGG圏の基本性質</h5>
-						<ul>
-							<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-							<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
-							<li>
-								<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
-								<math>
-									<mo>(</mo>
-									<mrow>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<msub>
-													<mi>𝔤</mi><mo>−</mo>
-												</msub>
-												<mo>,</mo>
-												<msub>
-													<mi>𝔤</mi><mn>0</mn>
-												</msub>
-												<mo>,</mo>
-												<msub>
-													<mi>𝔤</mi><mo>+</mo>
-												</msub>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-										<mo>,</mo>
-										<msub>
-											<mrow>
-												<mo>{</mo>
-												<msub>
-													<mi>𝛼</mi><mi>𝑗</mi>
-												</msub>
-												<mo>}</mo>
-											</mrow>
-											<mrow>
-												<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
-											</mrow>
-										</msub>
-										<mo>,</mo>
-										<mi>𝜎</mi>
-									</mrow>
-									<mo>)</mo>
-								</math>
-							</li>
-							<li><a href="#BGG圏">BGG圏</a> <math><mi>𝒪</mi></math></li>
-							<li><math><mi>𝑉</mi><mo>∈</mo><mi>𝒪</mi></math></li>
-						</ul>
-						<p>を与えると，以下が成り立つ：</p>
-						<ul>
-								<li><a href="#局所有限加群">局所有限 <math><msub><mi>𝔤</mi><mo>+</mo></msub></math>-加群</a></li>
-							<li>
-								<math>
-									<mi>𝑈</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<msup>
-												<mi>𝔤</mi><mo>−</mo>
-											</msup>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</math>-加群として有限生成．
-							</li>
-							<li><math><mi>𝒪</mi></math> はNoether圏</li>
-							<li><math><mi>𝒪</mi></math> は部分加群，商加群，直和を取る操作に対して閉じる．</li>
-							<li><math><mi>𝒪</mi></math> はAbel圏</li>
-							<li></li>
-							<li>
-								<math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math> の<a href="#中心">中心</a> <math>
-									<mi>𝑍</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mi>𝑈</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>𝔤</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</math> 上の加群として局所有限．
-							</li>
-						</ul>
-					</article>
-				</article>
-				<article id="指標" class="dfn">
-					<h4>ウェイト加群の指標</h4>
-					<ul>
-						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
-						<li>
-							<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
-							<math>
-								<mo>(</mo>
-								<mrow>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<msub>
-												<mi>𝔤</mi><mo>−</mo>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝔤</mi><mn>0</mn>
-											</msub>
-											<mo>,</mo>
-											<msub>
-												<mi>𝔤</mi><mo>+</mo>
-											</msub>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-									<mo>,</mo>
-									<msub>
-										<mrow>
-											<mo>{</mo>
-											<msub>
-												<mi>𝛼</mi><mi>𝑗</mi>
-											</msub>
-											<mo>}</mo>
-										</mrow>
-										<mrow>
-											<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
-										</mrow>
-									</msub>
-									<mo>,</mo>
-									<mi>𝜎</mi>
-								</mrow>
-								<mo>)</mo>
-							</math>
-						</li>
-						<li><a href="#BGG圏">BGG圏</a> <math><mi>𝒪</mi></math></li>
-					</ul>
-					<p>を与える．</p>
-					<p>
-						<math><mi>𝑉</mi></math> の<dfn>指標</dfn><span lang="en">(character)</span>とは，以下の <math><msub><mi>ℕ</mi><mn>0</mn></msub></math> 値の形式和のなす可換環のこと：
-						<math display="block">
-							<mrow>
-								<mi>ch</mi><mo>&af;</mo><mi>𝑉</mi>
-							</mrow>
-							<mo>≔</mo>
-							<mrow>
-								<munder intent=":largeop">
-									<mo>∑</mo>
-									<mrow>
-										<mi>𝜆</mi>
-										<mo>∈</mo>
-										<msubsup>
-											<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
-										</msubsup>
-									</mrow>
-								</munder>
-								<mo>&af;</mo>
-								<mrow>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mi>dim</mi>
-											<mo>&af;</mo>
-											<msub>
-												<mi>𝑉</mi><mi>𝜆</mi>
-											</msub>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-									<mo>&it;</mo>
-									<msup>
-										<mi>𝑒</mi><mi>𝜆</mi>
-									</msup>
-								</mrow>
-							</mrow>
-						</math>
-					</p>
-					<article id="指標の性質" class="thm">
-						<h5>指標の性質</h5>
-						<ul>
-							<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-							<li><math><mi>𝕂</mi></math> 上の<a href="#Lie代数">Lie代数</a> <math><mi>𝔤</mi></math></li>
-							<li>
-								<math><mi>𝔤</mi></math>の<a href="#三角分解">三角分解</a>
-								<math>
-									<mo>(</mo>
-									<mrow>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<msub>
-													<mi>𝔤</mi><mo>−</mo>
-												</msub>
-												<mo>,</mo>
-												<msub>
-													<mi>𝔤</mi><mn>0</mn>
-												</msub>
-												<mo>,</mo>
-												<msub>
-													<mi>𝔤</mi><mo>+</mo>
-												</msub>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-										<mo>,</mo>
-										<msub>
-											<mrow>
-												<mo>{</mo>
-												<msub>
-													<mi>𝛼</mi><mi>𝑗</mi>
-												</msub>
-												<mo>}</mo>
-											</mrow>
-											<mrow>
-												<mi>𝑗</mi><mo>∈</mo><mi>𝐽</mi>
-											</mrow>
-										</msub>
-										<mo>,</mo>
-										<mi>𝜎</mi>
-									</mrow>
-									<mo>)</mo>
-								</math>
-							</li>
-							<li><a href="#BGG圏">BGG圏</a> <math><mi>𝒪</mi></math></li>
-							<li>
-								<math>
-									<mrow>
-										<mi>𝑉</mi><mo></mo><mi>𝑊</mi>
-									</mrow>
-									<mo>∈</mo>
-									<mi>𝒪</mi>
-								</math>
-							</li>
-						</ul>
-						<p>を与えると，以下が成り立つ：</p>
-						<ul>
-							<li>
-								<math>
-									<mrow>
-										<mi>ch</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑉</mi><mo>⊕</mo><mi>𝑊</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>=</mo>
-									<mrow>
-										<mrow>
-											<mi>ch</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>𝑉</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-										<mo>+</mo>
-										<mrow>
-											<mi>ch</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>𝑊</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-									</mrow>
-								</math>
-							</li>
-							<li>
-								<math>
-									<mrow>
-										<mi>ch</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑉</mi><mo>⊗</mo><mi>𝑊</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>=</mo>
-									<mrow>
-										<mrow>
-											<mi>ch</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>𝑉</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-										<mo>&it;</mo>
-										<mrow>
-											<mi>ch</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>𝑊</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-									</mrow>
-								</math>
-							</li>
-						</ul>
-					</article>
-				</article>
-				<p class="future-work">有限生成 <math><mi>𝑈</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝔤</mi><mo>)</mo></mrow></math>-加群である条件を課すと，利点もあるが，テンソル積が閉じなくなる．</p>
 			</section>
 		</section>
 		<section>
@@ -28029,8 +29069,7 @@
 				</article>
 				<article class="proof">
 					<h4>証明</h4>
-					<p>
-					</p>
+					<p class="future-work">実は <math><msub><mi>𝔯</mi><mn>0</mn></msub><mo>=</mo><mi>𝔯</mi></math> だという主張のプレプリントが出てた（<a href="https://doi.org/10.48550/arXiv.2612.20953">doi:10.48550/arXiv.2612.20953</a>）．つまり ．合ってるならそっちの方が証明することが減るので，査読を待ち．<math><mi>𝕂</mi><mo>=</mo><mi>ℂ</mi></math> だけでやってるけど他もいけそう．</p>
 				</article>
 				<article id="Kac-Moody代数" class="dfn">
 					<h4>Kac-Moody代数</h4>
@@ -29549,7 +30588,212 @@
 								<mo>}</mo>
 							</math> は<a href="#2次元特殊線型Lie代数の性質"><math><mi>𝔰𝔩</mi><mo>&af;</mo><mrow><mo>(</mo><msup><mi>𝕂</mi><mn>2</mn></msup><mo>)</mo></mrow></math> の標準基底の交換関係</a>を満たすから，その<a href="#標数0の体上の2次元特殊線型Lie代数の有限次元加群">有限次元加群の固有値に相当する <math><mi>𝜆</mi><mo>&af;</mo><mrow><mo>(</mo><msub><mi>ℎ</mi><mi>𝑖</mi></msub><mo>)</mo></mrow></math> は整数</a>．
 						</li>
-						<li class="future-work">
+						<li>
+							<math><mi>𝑛</mi><mo>∈</mo><mi>ℤ</mi></math> を，<math>
+								<mrow>
+									<mrow>
+										<mi>𝜆</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>ℎ</mi><mi>𝑖</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>+</mo>
+									<mrow>
+										<mn>2</mn><mo>&it;</mo><mi>𝑛</mi>
+									</mrow>
+								</mrow>
+								<mo>∈</mo>
+								<mrow>
+									<mo>{</mo>
+									<mrow>
+										<mn>0</mn><mo>,</mo><mn>1</mn>
+									</mrow>
+									<mo>}</mo>
+								</mrow>
+							</math> となるようにとる．<a href="#部分加群">部分 <math><msub><mi>𝔞</mi><mi>𝑖</mi></msub></math>-加群</a> <math>
+								<mrow>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msub>
+											<mi>𝔞</mi><mi>𝑖</mi>
+										</msub>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>&af;</mo>
+								<msub>
+									<mi>𝑉</mi>
+									<mrow>
+										<mi>𝜆</mi>
+										<mo>+</mo>
+										<mrow>
+											<mi>𝑛</mi>
+											<mo>&it;</mo>
+											<msub>
+												<mi>𝛼</mi><mi>𝑖</mi>
+											</msub>
+										</mrow>
+									</mrow>
+								</msub>
+							</math> は，<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>なので，<a href="#標数0の体上の2次元特殊線型Lie代数の有限次元加群"><math><mi>dim</mi><mo>&af;</mo><msub><mi>𝑉</mi><mrow><mi>𝜆</mi><mo>+</mo><mrow><mi>𝑛</mi><mo>&it;</mo><msub><mi>𝛼</mi><mi>𝑖</mi></msub></mrow></mrow></msub></math> 個の有限次元単純加群の直和</a>となる．<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝑣</mi>
+									<mo>∈</mo>
+									<mrow>
+										<mi>𝑊</mi>
+										<mo>∖</mo>
+										<mrow>
+											<mrow>
+												<mi>𝑈</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<msub>
+														<mi>𝔞</mi><mi>𝑖</mi>
+													</msub>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>&af;</mo>
+											<msub>
+												<mi>𝑉</mi>
+												<mrow>
+													<mi>𝜆</mi>
+													<mo>+</mo>
+													<mrow>
+														<mi>𝑛</mi>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝛼</mi><mi>𝑖</mi>
+														</msub>
+													</mrow>
+												</mrow>
+											</msub>
+										</mrow>
+									</mrow>
+								</mrow>
+							</math> に対し，<a href="#部分加群">部分 <math><msub><mi>𝔞</mi><mi>𝑖</mi></msub></math>-加群</a> は<math>
+								<mrow>
+									<mi>𝑈</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msub>
+											<mi>𝔞</mi><mi>𝑖</mi>
+										</msub>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>&af;</mo>
+								<mi>𝑣</mi>
+							</math> も<a href="#標数0の体上の2次元特殊線型Lie代数の有限次元加群">有限次元なので，<math>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔞</mi><mi>𝑖</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mrow>
+												<mrow>
+													<mi>𝑈</mi>
+													<mo>&af;</mo>
+													<mrow>
+														<mo>(</mo>
+														<msub>
+															<mi>𝔞</mi><mi>𝑖</mi>
+														</msub>
+														<mo>)</mo>
+													</mrow>
+												</mrow>
+												<mo>&af;</mo>
+												<mi>𝑣</mi>
+											</mrow>
+											<mo>∩</mo>
+											<msub>
+												<mi>𝑉</mi>
+												<mrow>
+													<mi>𝜆</mi>
+													<mo>+</mo>
+													<mrow>
+														<mi>𝑛</mi>
+														<mo>&it;</mo>
+														<msub>
+															<mi>𝛼</mi><mi>𝑖</mi>
+														</msub>
+													</mrow>
+												</mrow>
+											</msub>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔞</mi><mi>𝑖</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>&af;</mo>
+									<mi>𝑣</mi>
+								</mrow>
+							</math> となる</a>．よって，このような <math><mi>𝑣</mi></math> が存在すると矛盾するので，<math>
+								<mi>𝑊</mi>
+								<mo>=</mo>
+								<mrow>
+									<mrow>
+										<mi>𝑈</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo>
+											<msub>
+												<mi>𝔞</mi><mi>𝑖</mi>
+											</msub>
+											<mo>)</mo>
+										</mrow>
+									</mrow>
+									<mo>&af;</mo>
+									<msub>
+										<mi>𝑉</mi>
+										<mrow>
+											<mi>𝜆</mi>
+											<mo>+</mo>
+											<mrow>
+												<mi>𝑛</mi>
+												<mo>&it;</mo>
+												<msub>
+													<mi>𝛼</mi><mi>𝑖</mi>
+												</msub>
+											</mrow>
+										</mrow>
+									</msub>
+								</mrow>
+							</math> ．特に，<a href="../../module/linear-algebra/index.html#有限次元">有限次元</a>．
 						</li>
 						<li>
 							<a href="#標数0の体上の2次元特殊線型Lie代数の有限次元加群">ゆえに，<math><mi>𝑊</mi></math> の固有値は整数</a>なので最大値 <math>
@@ -30483,6 +31727,25 @@
 										</msub>
 									</math>
 									と表す．
+								</li>
+								<li>
+									つまり，<math>
+										<mi>𝛷</mi>
+										<mo>=</mo>
+										<mrow>
+											<msub>
+												<mi>𝛷</mi><mi>re</mi>
+											</msub>
+											<mo>⨿</mo>
+											<mrow>
+												<mo>{</mo><mn>0</mn><mo>}</mo>
+											</mrow>
+											<mo>⨿</mo>
+											<msub>
+												<mi>𝛷</mi><mi>im</mi>
+											</msub>
+										</mrow>
+									</math>
 								</li>
 							</ul>
 						</li>
@@ -33479,7 +34742,7 @@
 			<section>
 				<h3>標準形式</h3>
 				<article id="対称化可能Cartan行列" class="dfn">
-					<h4>対称化可能Cartan行列</h4>
+					<h4>対称化可能Cartan行列・標準形式</h4>
 					<ul>
 						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
 						<li><math><mi>𝑛</mi><mo>∈</mo><mi>ℕ</mi></math> 次の<a href="#Cartan行列">Cartan行列</a> <math><mi>𝐴</mi></math></li>
@@ -33556,106 +34819,37 @@
 								</msup>
 							</math>
 						</li>
+						<li>
+							<math>
+								<mi>𝔥</mi>
+								<mo>≔</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>∑</mo>
+										<mrow>
+											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<mi>𝕂</mi>
+										<mo>&it;</mo>
+										<msub>
+											<mi>ℎ</mi><mi>𝑖</mi>
+										</msub>
+									</mrow>
+								</mrow>
+								<mo>⊆</mo>
+								<msub>
+									<mi>𝔤</mi><mn>0</mn>
+								</msub>
+							</math>
+						</li>
 					</ul>
 					<p>を与える．</p>
 					<ul>
 						<li>
-							<a href="#Cartan行列">Cartan行列</a> <math><mi>𝐴</mi></math> が<dfn>対称化可能</dfn><span lang="en">(symmetrizable)</span>であるとは，以下の同値な条件のいずれか（ゆえに全て）を満たすことを言う：
-							<ul>
-								<li><math><mi>𝑛</mi></math> 次の正有理数成分の対角行列 <math><mi>𝐷</mi></math> が存在し，<math><mi>𝐷</mi><mo>&it;</mo><mi>𝐴</mi></math> は対称行列．</li>
-								<li>
-									<math><mi>𝔼</mi></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>対称双線型形式 <math>
-										<mrow>
-											<mo>(</mo><mo>,</mo><mo>)</mo>
-										</mrow>
-										<mo>:</mo>
-										<mrow>
-											<mrow>
-												<mi>𝔼</mi><mo>⊗</mo><mi>𝔼</mi>
-											</mrow>
-											<mo>→</mo>
-											<mi>𝕂</mi>
-										</mrow>
-									</math>
-									が存在し，<math><mi>𝑊</mi></math>-不変かつ <math>
-										<mrow>
-											<mo>∀</mo>
-											<mo>&af;</mo>
-											<mrow>
-												<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
-											</mrow>
-										</mrow>
-										<mo>,</mo>
-										<mrow>
-											<mrow>
-												<mo>(</mo>
-												<mrow>
-													<msub>
-														<mi>𝛼</mi><mi>𝑖</mi>
-													</msub>
-													<mo>,</mo>
-													<msub>
-														<mi>𝛼</mi><mi>𝑖</mi>
-													</msub>
-												</mrow>
-												<mo>)</mo>
-											</mrow>
-											<mo>∈</mo>
-											<msub>
-												<mi>ℚ</mi>
-												<mrow>
-													<mo>&gt;</mo><mn>0</mn>
-												</mrow>
-											</msub>
-										</mrow>
-									</math> を満たす．
-								</li>
-								<li>
-									<math><mi>𝔼</mi></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>対称双線型形式 <math>
-										<mrow>
-											<mo>(</mo><mo>,</mo><mo>)</mo>
-										</mrow>
-										<mo>:</mo>
-										<mrow>
-											<mrow>
-												<mi>𝔼</mi><mo>⊗</mo><mi>𝔼</mi>
-											</mrow>
-											<mo>→</mo>
-											<mi>𝕂</mi>
-										</mrow>
-									</math> が存在し，<math><mi>𝑊</mi></math>-不変かつ <math>
-										<mrow>
-											<mo>∀</mo>
-											<mo>&af;</mo>
-											<mrow>
-												<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
-											</mrow>
-										</mrow>
-										<mo>,</mo>
-										<mrow>
-											<mrow>
-												<mo>(</mo>
-												<mrow>
-													<msub>
-														<mi>𝛼</mi><mi>𝑖</mi>
-													</msub>
-													<mo>,</mo>
-													<msub>
-														<mi>𝛼</mi><mi>𝑖</mi>
-													</msub>
-												</mrow>
-												<mo>)</mo>
-											</mrow>
-											<mo>≠</mo>
-											<mn>0</mn>
-										</mrow>
-									</math> を満たす．
-								</li>
-								<li><math><mi>𝔤</mi></math> 上の<a href="#不変形式">不変形式</a> <math><mi>𝜅</mi><mo>:</mo><mrow><mrow><mi>𝔤</mi><mo>⊗</mo><mi>𝔤</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math> が存在する．</li>
-							</ul>
-						</li>
-						<li>
-							対称化可能Cartan行列 <math><mi>𝐴</mi></math> の<dfn>標準形式</dfn><span lang="en">()</span>とは，<math><mi>𝔼</mi></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>対称双線型形式 <math>
+							<math><mi>𝔤</mi></math> の<dfn>標準形式</dfn><span lang="en">()</span>とは，<math><mi>𝔼</mi></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>対称双線型形式 <math>
 								<mrow>
 									<mo>(</mo><mo>,</mo><mo>)</mo>
 								</mrow>
@@ -33701,7 +34895,7 @@
 							</math> を満たすものを言う．
 						</li>
 						<li>
-							対称化可能Cartan行列 <math><mi>𝐴</mi></math> の<dfn>標準不変形式</dfn><span lang="en">()</span>とは，<math><mi>𝔤</mi></math> 上の<a href="#不変形式">不変形式</a> <math>
+							<math><mi>𝔤</mi></math> の<dfn>標準不変形式</dfn><span lang="en">()</span>とは，<math><mi>𝔤</mi></math> 上の<a href="#不変形式">不変形式</a> <math>
 								<mi>𝜅</mi>
 								<mo>:</mo>
 								<mrow>
@@ -33749,11 +34943,53 @@
 							</math> を満たすものを言う．
 						</li>
 						<li>
-							特に，<math><mi>𝐷</mi><mo>&it;</mo><mi>𝐴</mi></math> が
+							<a href="#Cartan行列">Cartan行列</a> <math><mi>𝐴</mi></math> が<dfn>対称化可能</dfn><span lang="en">(symmetrizable)</span>であるとは，以下の同値な条件のいずれか（ゆえに全て）を満たすことを言う：
 							<ul>
-								<li>正定値のとき，<dfn>有限型</dfn><span lang="en">(finite type)</span>と呼ぶ．</li>
-								<li>半正定値のとき，<dfn>アフィン型</dfn><span lang="en">(affine type)</span>と呼ぶ．</li>
-								<li>不定値かつ主小行列が有限型またはアフィン型のとき，<dfn>双曲型</dfn><span lang="en">(hyperbolic type)</span>と呼ぶ．</li>
+								<li><math><mi>𝑛</mi></math> 次の正有理数成分の対角行列 <math><mi>𝐷</mi></math> が存在し，<math><mi>𝐷</mi><mo>&it;</mo><mi>𝐴</mi></math> は対称行列．</li>
+								<li>
+									<math><mi>𝔼</mi></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化</a>対称双線型形式 <math>
+										<mrow>
+											<mo>(</mo><mo>,</mo><mo>)</mo>
+										</mrow>
+										<mo>:</mo>
+										<mrow>
+											<mrow>
+												<mi>𝔼</mi><mo>⊗</mo><mi>𝔼</mi>
+											</mrow>
+											<mo>→</mo>
+											<mi>𝕂</mi>
+										</mrow>
+									</math> が存在し，<math><mi>𝑊</mi></math>-不変かつ <math>
+										<mrow>
+											<mo>∀</mo>
+											<mo>&af;</mo>
+											<mrow>
+												<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
+											</mrow>
+										</mrow>
+										<mo>,</mo>
+										<mrow>
+											<mrow>
+												<mo>(</mo>
+												<mrow>
+													<msub>
+														<mi>𝛼</mi><mi>𝑖</mi>
+													</msub>
+													<mo>,</mo>
+													<msub>
+														<mi>𝛼</mi><mi>𝑖</mi>
+													</msub>
+												</mrow>
+												<mo>)</mo>
+											</mrow>
+											<mo>≠</mo>
+											<mn>0</mn>
+										</mrow>
+									</math> を満たす．
+								</li>
+								<li><math><mi>𝔤</mi></math> の標準形式が <math><msup><mi>𝕂</mi><mi>×</mi></msup></math> による同型を除いて一意的に存在する．</li>
+								<li><math><mi>𝔤</mi></math> 上の<a href="#不変形式">不変形式</a> <math><mi>𝜅</mi><mo>:</mo><mrow><mrow><mi>𝔤</mi><mo>⊗</mo><mi>𝔤</mi></mrow><mo>→</mo><mi>𝕂</mi></mrow></math> が存在する．</li>
+								<li><math><mi>𝔤</mi></math> の標準不変形式が <math><msup><mi>𝕂</mi><mi>×</mi></msup></math> によるスカラー倍と，<math><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∕</mo><mi>𝔥</mi></math> 上の対称双線型形式の和による同型を除いて一意的に存在する．</li>
 							</ul>
 						</li>
 					</ul>
@@ -35214,566 +36450,6 @@
 						</li>
 					</ul>
 				</article>
-				<article id="標準不変形式の性質" class="thm">
-					<h4>標準不変形式の性質</h4>
-					<ul>
-						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝑛</mi><mo>∈</mo><mi>ℕ</mi></math> 次の<a href="#対称化可能Cartan行列">対称化可能Cartan行列</a> <math><mi>𝐴</mi></math></li>
-						<li><math><mi>𝐴</mi></math> に関する<a href="#Kac-Moody代数">Kac-Moody代数</a> <math><mi>𝔤</mi></math></li>
-						<li><a href="#Weyl群">Weyl群</a> <math><mi>𝑊</mi></math></li>
-						<li>
-							<math>
-								<mi>𝔼</mi>
-								<mo>≔</mo>
-								<mrow>
-									<munder intent=":largeop">
-										<mo>∑</mo>
-										<mrow>
-											<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
-										</mrow>
-									</munder>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>𝕂</mi>
-										<mo>&it;</mo>
-										<msub>
-											<mi>𝛼</mi><mi>𝑖</mi>
-										</msub>
-									</mrow>
-								</mrow>
-								<mo>⊆</mo>
-								<msup>
-									<msub>
-										<mi>𝔤</mi><mn>0</mn>
-									</msub>
-									<mo>∗</mo>
-								</msup>
-							</math>
-						</li>
-						<li>
-							<math><mi>𝔤</mi></math> の<a href="#対称化可能Cartan行列">標準不変形式</a> <math>
-								<mi>𝜅</mi>
-								<mo>:</mo>
-								<mrow>
-									<mrow>
-										<mi>𝔤</mi><mo>⊗</mo><mi>𝔤</mi>
-									</mrow>
-									<mo>→</mo>
-									<mi>𝕂</mi>
-								</mrow>
-							</math>
-						</li>
-						<li>
-							<a href="#対称化可能Cartan行列"><math><mi>𝜅</mi></math> が誘導する線型同型</a> <math>
-								<mrow>
-									<msup>
-										<msub>
-											<mi>𝔤</mi><mn>0</mn>
-										</msub>
-										<mo>∗</mo>
-									</msup>
-									<mo>→</mo>
-									<msub>
-										<mi>𝔤</mi><mn>0</mn>
-									</msub>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mi>𝜆</mi>
-									<mo>↦</mo>
-									<msub>
-										<mi>𝑡</mi><mi>𝜆</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-					</ul>
-					<p>を与えると，以下が成り立つ：</p>
-					<ul>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mrow>
-										<mi>𝛼</mi><mo>,</mo><mi>𝛽</mi>
-									</mrow>
-									<mo>∈</mo>
-									<msubsup>
-										<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
-									</msubsup>
-								</mrow>
-							</math>
-							と
-							<math>
-								<mrow>
-									<mo>∀</mo>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>𝑥</mi>
-										<mo>∈</mo>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-									</mrow>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mo>∀</mo>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>𝑦</mi>
-										<mo>∈</mo>
-										<msub>
-											<mi>𝔤</mi><mi>𝛽</mi>
-										</msub>
-									</mrow>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mo>∀</mo>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>ℎ</mi>
-										<mo>∈</mo>
-										<msub>
-											<mi>𝔤</mi><mn>0</mn>
-										</msub>
-									</mrow>
-								</mrow>
-							</math>
-							に対し，以下を満たす：
-							<math display="block">
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<msub>
-										<mi>𝛿</mi>
-										<mrow>
-											<mi>𝛼</mi><mo>+</mo><mi>𝛽</mi>
-										</mrow>
-									</msub>
-									<mo>&it;</mo>
-									<msub>
-										<mrow>
-											<mi>𝛼</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>ℎ</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-									</msub>
-									<mo>&it;</mo>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-								</mrow>
-							</math>
-						</li>
-						<li>
-							<math>
-								<mo>∀</mo>
-								<mo>&af;</mo>
-								<mrow>
-									<mi>𝛼</mi>
-									<mo>∈</mo>
-									<msubsup>
-										<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
-									</msubsup>
-								</mrow>
-							</math>
-							に対し，以下を満たす：
-							<math display="block">
-								<mrow>
-									<mo>[</mo>
-									<mrow>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-										<mo>,</mo>
-										<msub>
-											<mi>𝔤</mi>
-											<mrow>
-												<mo>−</mo><mi>𝛼</mi>
-											</mrow>
-										</msub>
-									</mrow>
-									<mo>]</mo>
-								</mrow>
-								<mo>⊆</mo>
-								<mrow>
-									<mi>𝕂</mi>
-									<mo>&it;</mo>
-									<msub>
-										<mi>𝑡</mi><mi>𝛼</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-					</ul>
-				</article>
-				<article class="proof">
-					<h4>証明</h4>
-					<ul>
-						<li>
-							<math><mi>𝜅</mi></math> は<a href="#不変形式">不変形式</a>なので，
-							<math display="block">
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mi>𝑥</mi>
-											<mo>,</mo>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑦</mi><mo>,</mo><mi>ℎ</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mo>−</mo>
-									<mrow>
-										<mrow>
-											<mi>𝛽</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo><mi>ℎ</mi><mo>)</mo>
-											</mrow>
-										</mrow>
-										<mo>&it;</mo>
-										<mrow>
-											<mi>𝜅</mi>
-											<mo>&af;</mo>
-											<mrow>
-												<mo>(</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>)</mo>
-											</mrow>
-										</mrow>
-									</mrow>
-								</mrow>
-							</math>
-							<a href="#Lie括弧の反交換律">Lie括弧の反交換律</a>より，
-							<math>
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mrow>
-										<mi>𝛼</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo><mi>ℎ</mi><mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>&it;</mo>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-								</mrow>
-							</math>
-							も成り立つ．
-							<math>
-								<mi>𝜆</mi>
-								<mo>∈</mo>
-								<msubsup>
-									<mi>𝔤</mi><mn>0</mn><mo>∗</mo>
-								</msubsup>
-							</math>
-							に対し，
-							<math>
-								<mrow>
-									<mrow>
-										<mi>ker</mi><mo>&af;</mo><mi>𝜆</mi>
-									</mrow>
-									<mo>=</mo>
-									<mn>0</mn>
-								</mrow>
-								<mo>⇔</mo>
-								<mrow>
-									<mi>𝜆</mi><mo>=</mo><mn>0</mn>
-								</mrow>
-							</math>
-							より，
-							<math>
-								<mi>𝛼</mi>
-								<mo>≠</mo>
-								<mrow>
-									<mo>−</mo><mi>𝛽</mi>
-								</mrow>
-							</math>
-							のとき，
-							<math display="block">
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mn>0</mn>
-							</math>
-							となる．
-						</li>
-						<li>
-							ゆえに，
-							<math>
-								<mrow>
-									<mo>∀</mo>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>𝑥</mi>
-										<mo>∈</mo>
-										<msub>
-											<mi>𝔤</mi><mi>𝛼</mi>
-										</msub>
-									</mrow>
-								</mrow>
-								<mo>,</mo>
-								<mrow>
-									<mo>∀</mo>
-									<mo>&af;</mo>
-									<mrow>
-										<mi>𝑦</mi>
-										<mo>∈</mo>
-										<msub>
-											<mi>𝔤</mi>
-											<mrow>
-												<mo>−</mo><mi>𝛼</mi>
-											</mrow>
-										</msub>
-									</mrow>
-								</mrow>
-							</math>
-							に対し，
-							<math display="block">
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mo>[</mo>
-												<mrow>
-													<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-												</mrow>
-												<mo>]</mo>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mrow>
-										<mi>𝛼</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo><mi>ℎ</mi><mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>&it;</mo>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<msub>
-													<mi>𝑡</mi><mi>𝛼</mi>
-												</msub>
-												<mo>,</mo>
-												<mi>ℎ</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>&it;</mo>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mi>𝜅</mi>
-									<mo>&af;</mo>
-									<mrow>
-										<mo>(</mo>
-										<mrow>
-											<mrow>
-												<mrow>
-													<mi>𝜅</mi>
-													<mo>&af;</mo>
-													<mrow>
-														<mo>(</mo>
-														<mrow>
-															<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-														</mrow>
-														<mo>)</mo>
-													</mrow>
-												</mrow>
-												<mo>&it;</mo>
-												<msub>
-													<mi>𝑡</mi><mi>𝛼</mi>
-												</msub>
-											</mrow>
-											<mo>,</mo>
-											<mi>ℎ</mi>
-										</mrow>
-										<mo>)</mo>
-									</mrow>
-								</mrow>
-							</math>
-							となる．<math><mi>𝜅</mi></math> の双線型性と <math><msub><mi>𝔤</mi><mn>0</mn></msub></math> 上の<a href="../../module/linear-algebra/index.html#非退化形式">非退化性</a>より，
-							<math display="block">
-								<mrow>
-									<mo>[</mo>
-									<mrow>
-										<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-									</mrow>
-									<mo>]</mo>
-								</mrow>
-								<mo>=</mo>
-								<mrow>
-									<mrow>
-										<mi>𝜅</mi>
-										<mo>&af;</mo>
-										<mrow>
-											<mo>(</mo>
-											<mrow>
-												<mi>𝑥</mi><mo>,</mo><mi>𝑦</mi>
-											</mrow>
-											<mo>)</mo>
-										</mrow>
-									</mrow>
-									<mo>&it;</mo>
-									<msub>
-										<mi>𝑡</mi><mi>𝛼</mi>
-									</msub>
-								</mrow>
-							</math>
-						</li>
-					</ul>
-				</article>
 			</section>
 			<section>
 				<h3>自己同型の分類</h3>
@@ -36742,57 +37418,263 @@
 						</li>
 					</ul>
 				</article>
-				<article id="Kac-Moody代数のVerma加群の指標" class="thm">
-					<h4>Kac-Moody代数のVerma加群の指標</h4>
+				<article id="Kac-Moody代数の最高ウェイト加群" class="thm">
+					<h4>Kac-Moody代数の最高ウェイト加群</h4>
 					<ul>
 						<li>標数 <math><mn>0</mn></math> の<a href="../../ring-like/field/index.html#体">体</a> <math><mi>𝕂</mi></math></li>
-						<li><math><mi>𝑛</mi><mo>∈</mo><mi>ℕ</mi></math> 次の<a href="#対称化可能Cartan行列">対称化可能Cartan行列</a> <math><mi>𝐴</mi></math></li>
+						<li><math><mi>𝑙</mi><mo>∈</mo><mi>ℕ</mi></math> 次の<a href="#対称化可能Cartan行列">対称化可能Cartan行列</a> <math><mi>𝐴</mi></math></li>
+						<li><math><mi>𝐴</mi></math> に関する<a href="#Kac-Moody代数">Kac-Moody代数</a> <math><mi>𝔤</mi></math></li>
+						<li><a href="#最高ウェイト加群">最高ウェイト</a> <math><mi>𝜆</mi><mo>∈</mo><msup><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∗</mo></msup></math> の<a href="#Verma加群">Verma加群</a> <math><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math></li>
 						<li>
-							<math><mi>𝐴</mi></math> を<a href="#Cartan行列">Cartan行列</a>とする<a href="#基本ルートデータ">基本ルートデータ</a>
-							<math>
-								<mi>𝛷</mi>
-								<mo>=</mo>
+							Kostantの分割函数
+							<math display="block">
+								<mi>𝑃</mi>
+								<mo>:</mo>
 								<mrow>
-									<mo>(</mo>
 									<mrow>
-										<msub>
-											<mi>𝔤</mi><mn>0</mn>
-										</msub>
-										<mo>,</mo>
-										<msub>
-											<mrow>
-												<mo>{</mo>
-												<msub>
-													<mi>ℎ</mi><mi>𝑖</mi>
-												</msub>
-												<mo>}</mo>
-											</mrow>
-											<mrow>
-												<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
-											</mrow>
-										</msub>
-										<mo>,</mo>
-										<msub>
-											<mrow>
-												<mo>{</mo>
-												<msub>
-													<mi>𝛼</mi><mi>𝑖</mi>
-												</msub>
-												<mo>}</mo>
-											</mrow>
-											<mrow>
-												<mi>𝑖</mi><mo>∈</mo><mi>𝑛</mi>
-											</mrow>
-										</msub>
+										migg
 									</mrow>
-									<mo>)</mo>
 								</mrow>
 							</math>
 						</li>
-						<li><math><mi>𝛷</mi></math> に関する<a href="#Kac-Moody代数">Kac-Moody代数</a> <math><mi>𝔤</mi></math></li>
-						<li><a href="#最高ウェイト加群">最高ウェイト</a> <math><mi>𝜆</mi><mo>∈</mo><msubsup><mi>𝔤</mi><mn>0</mn><mo>∗</mo></msubsup></math> の<a href="#Verma加群">Verma加群</a> <math><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math></li>
+						<li>
+							<a href="#Verma加群の性質"><math><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math> の最大真部分加群</a> <math>
+								<mi>𝐾</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+								</mrow>
+							</math>
+							<math display="block">
+						</li>
+						<li>
+							<a href="#Verma加群の性質">最高ウェイト <math><mi>𝜆</mi></math> の単純 <math><mi>𝔤</mi></math>-加群</a> <math>
+								<mi>𝐿</mi>
+								<mo>&af;</mo>
+								<mrow>
+									<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+								</mrow>
+							</math>
+							<math display="block">
+						</li>
+						<li></li>
 					</ul>
-					<p>を与える．</p>
+					<p>を与えると，以下が成り立つ：</p>
+					<ul>
+						<li><math><mi>𝑀</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math> の<a href="#指標">指標</a>は
+							<math display="block">
+								<mrow>
+									<mi>ch</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<mrow>
+											<mi>𝑀</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mrow>
+									<munder intent=":largeop">
+										<mo>∑</mo>
+										<mrow>
+											<mi>𝛼</mi>
+											<mo>∈</mo>
+											<msub>
+												<mi>𝛬</mi><mi>+</mi>
+											</msub>
+										</mrow>
+									</munder>
+									<mo>&af;</mo>
+									<mrow>
+										<mrow>
+											<mi>𝑃</mi>
+											<mo>&af;</mo>
+											<mrow>
+												<mo>(</mo><mi>𝛼</mi><mo>)</mo>
+											</mrow>
+										</mrow>
+										<mo>&it;</mo>
+										<msup>
+											<mi>𝑒</mi>
+											<mrow>
+												<mi>𝜆</mi><mo>−</mo><mi>𝛼</mi>
+											</mrow>
+										</msup>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+								</mrow>
+							</math> に対し，<math>
+								<mrow>
+									<mi>𝜆</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msub>
+											<mi>ℎ</mi><mi>𝑖</mi>
+										</msub>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>∈</mo>
+								<mi>ℤ</mi>
+							</math> ならば，<math>
+								<mrow>
+									<msup>
+										<msub>
+											<mi>ℎ</mi>
+											<mrow>
+												<mi>𝑖</mi><mo>,</mo><mi>−</mi>
+											</mrow>
+										</msub>
+										<mrow>
+											<mrow>
+												<mi>𝜆</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<msub>
+														<mi>ℎ</mi><mi>𝑖</mi>
+													</msub>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>+</mo>
+											<mn>1</mn>
+										</mrow>
+									</msup>
+									<msub>
+										<mn>1</mn><mi>𝜆</mi>
+									</msub>
+								</mrow>
+								<mo>∈</mo>
+								<mrow>
+									<mi>𝐾</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+									</mrow>
+								</mrow>
+							</math>
+						</li>
+						<li>
+							<math>
+								<mo>∀</mo>
+								<mo>&af;</mo>
+								<mrow>
+									<mi>𝑖</mi><mo>∈</mo><mi>𝑙</mi>
+								</mrow>
+							</math> に対し，<math>
+								<mrow>
+									<mi>𝜆</mi>
+									<mo>&af;</mo>
+									<mrow>
+										<mo>(</mo>
+										<msub>
+											<mi>ℎ</mi><mi>𝑖</mi>
+										</msub>
+										<mo>)</mo>
+									</mrow>
+								</mrow>
+								<mo>∈</mo>
+								<mi>ℤ</mi>
+							</math> ならば，<math>
+								<mrow>
+									<msup>
+										<msub>
+											<mi>ℎ</mi>
+											<mrow>
+												<mi>𝑖</mi><mo>,</mo><mi>−</mi>
+											</mrow>
+										</msub>
+										<mrow>
+											<mrow>
+												<mi>𝜆</mi>
+												<mo>&af;</mo>
+												<mrow>
+													<mo>(</mo>
+													<msub>
+														<mi>ℎ</mi><mi>𝑖</mi>
+													</msub>
+													<mo>)</mo>
+												</mrow>
+											</mrow>
+											<mo>+</mo>
+											<mn>1</mn>
+										</mrow>
+									</msup>
+									<mrow>
+										<mi>𝐿</mi>
+										<mo>&af;</mo>
+										<mrow>
+											<mo>(</mo><mi>𝜆</mi><mo>)</mo>
+										</mrow>
+									</mrow>
+								</mrow>
+								<mo>=</mo>
+								<mn>0</mn>
+							</math>
+						</li>
+						<li>
+							<a href="#最高ウェイト加群">最高ウェイト <math><mi>𝜆</mi><mo>∈</mo><msup><msub><mi>𝔤</mi><mn>0</mn></msub><mo>∗</mo></msup></math>，最高ウェイトベクトル <math><mi>𝑣</mi></math> の最高ウェイト加群</a> <math><mi>𝑉</mi></math> に対し，以下は同値：
+							<ul>
+								<li><math><mi>𝑉</mi></math> が<a href="#可積分表現">可積分</a></li>
+								<li>
+									<math><mi>𝜆</mi></math> が<a href="#整ウェイト">整ウェイト</a>かつ，<math>
+										<mrow>
+											<msup>
+												<msub>
+													<mi>ℎ</mi>
+													<mrow>
+														<mi>𝑖</mi><mo>,</mo><mi>−</mi>
+													</mrow>
+												</msub>
+												<mrow>
+													<mrow>
+														<mi>𝜆</mi>
+														<mo>&af;</mo>
+														<mrow>
+															<mo>(</mo>
+															<msub>
+																<mi>ℎ</mi><mi>𝑖</mi>
+															</msub>
+															<mo>)</mo>
+														</mrow>
+													</mrow>
+													<mo>+</mo>
+													<mn>1</mn>
+												</mrow>
+											</msup>
+											<mo>&af;</mo>
+											<mi>𝑣</mi>
+										</mrow>
+										<mo>=</mo>
+										<mn>0</mn>
+									</math>
+								</li>
+							</ul>
+						</li>
+						<li>
+							以下は同値：
+							<ul>
+								<li><math><mi>𝐿</mi><mo>&af;</mo><mrow><mo>(</mo><mi>𝜆</mi><mo>)</mo></mrow></math> が<a href="#可積分表現">可積分</a></li>
+								<li><math><mi>𝜆</mi></math> が<a href="#整ウェイト">整ウェイト</a></li>
+							</ul>
+						</li>
+					</ul>
 				</article>
 				<article id="Kac-Moody代数のCasimir元" class="dfn">
 					<h4>Kac-Moody代数のCasimir元</h4>
